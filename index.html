@@ -1904,8 +1904,8 @@
                 if (game.speed === '14.3mhz' || game.speed === '16mhz') return true;
                 const name = (game.name || '').toLowerCase();
                 const id = (game.id || '').toLowerCase();
-                if (name.includes('space ace') || name.includes("dragon's lair") || name.includes('doom') || name.includes('silky') || name.includes('alter ego') || name.includes('wolfenstein') || name.includes('galaga')) return true;
-                if (id.includes('doom') || id.includes('alter-ego') || id.includes('spaceace') || id.includes('dragons-lair') || id.includes('silky') || id.includes('wolfenstein') || id.includes('galaga')) return true;
+                if (name.includes('space ace') || name.includes("dragon's lair") || name.includes('doom') || name.includes('silky') || name.includes('alter ego') || name.includes('wolfenstein') || name.includes('galaga') || name.includes('grand theft apple') || name.includes("ghosts'n goblins") || name.includes('pole position') || name.includes('gs/os95')) return true;
+                if (id.includes('doom') || id.includes('alter-ego') || id.includes('spaceace') || id.includes('dragons-lair') || id.includes('silky') || id.includes('wolfenstein') || id.includes('galaga') || id.includes('gtapple') || id.includes('ghosts-n-goblins') || id.includes('pole-position') || id.includes('gsos95')) return true;
                 return false;
             }
 
@@ -2557,6 +2557,76 @@
                 return `${SERVER_URL}/proxy/game/${gameId}/${filename}?t=${timestamp}`;
             }
 
+            // 動態解析版本會變動的 GitHub 磁碟映像（如 GS/OS95、Conquer-GS），失敗時回退原預設路徑
+            async function resolveLatestDiskPath(sourcePath) {
+                if (!sourcePath || typeof sourcePath !== 'string') return sourcePath;
+                try {
+                    if (sourcePath.includes('8-Bit-Shack/gsos95/')) {
+                        try {
+                            const verRes = await fetch('https://raw.githubusercontent.com/8-Bit-Shack/gsos95/main/GSOS95-VERSION.txt', {
+                                cache: 'no-store',
+                                signal: AbortSignal.timeout(3500)
+                            });
+                            if (verRes.ok) {
+                                const verText = (await verRes.text()).trim();
+                                const m = /^(\d+)\.(\d+)\.(\d+)/.exec(verText);
+                                if (m) {
+                                    const candidate = `https://raw.githubusercontent.com/8-Bit-Shack/gsos95/main/image/GSOS95_v${m[1]}${m[2]}${m[3]}_System.hdv`;
+                                    const headRes = await fetch(candidate, { method: 'HEAD', signal: AbortSignal.timeout(3000) });
+                                    if (headRes.ok) {
+                                        console.log(`🔄 GS/OS95 版本自動解析成功: v${m[1]}.${m[2]}.${m[3]} -> ${candidate}`);
+                                        return candidate;
+                                    }
+                                }
+                            }
+                        } catch (_) {}
+                        const apiRes = await fetch('https://api.github.com/repos/8-Bit-Shack/gsos95/contents/image', {
+                            signal: AbortSignal.timeout(3500)
+                        });
+                        if (apiRes.ok) {
+                            const files = await apiRes.json();
+                            const hdv = Array.isArray(files) && files.find(f => /\.hdv$/i.test(f.name) && f.download_url);
+                            if (hdv) {
+                                console.log(`🔄 GS/OS95 GitHub 目錄解析成功: ${hdv.download_url}`);
+                                return hdv.download_url;
+                            }
+                        }
+                    } else if (sourcePath.includes('portwally/Conquer-GS/releases/latest/download/')) {
+                        const relRes = await fetch('https://api.github.com/repos/portwally/Conquer-GS/releases/latest', {
+                            signal: AbortSignal.timeout(3500)
+                        });
+                        if (relRes.ok) {
+                            const rel = await relRes.json();
+                            const poAsset = Array.isArray(rel.assets) && rel.assets.find(a => /\.po$/i.test(a.name) && a.browser_download_url);
+                            if (poAsset) {
+                                console.log(`🔄 Conquer GS 最新版本解析成功 (${rel.tag_name}): ${poAsset.browser_download_url}`);
+                                return poAsset.browser_download_url;
+                            }
+                        }
+                    }
+                } catch (e) {
+                    console.warn('⚠️ 動態版本解析失敗，使用預設路徑:', sourcePath, e && e.message);
+                }
+                return sourcePath;
+            }
+
+            async function prepareDisks(disks, gameId) {
+                for (const d of disks) {
+                    if (!d.archiveEntry && d.sourcePath) {
+                        const resolvedPath = await resolveLatestDiskPath(d.sourcePath);
+                        if (resolvedPath !== d.sourcePath) {
+                            d.sourcePath = resolvedPath;
+                            d.name = decodeURIComponent(baseName(resolvedPath));
+                            d.url = buildFileUrl(gameId, resolvedPath);
+                        }
+                    }
+                    d.bytes = await downloadWithRetry(d.url, d.name);
+                    if (d.archiveEntry) {
+                        d.bytes = await extractZipEntry(d.bytes, d.archiveEntry, d.name);
+                    }
+                }
+            }
+
             // GS² 核心就緒（SDL runtime 完成初始化）
             function onGs2Ready(game, canvas) {
                 if (gs2Ready) return;
@@ -2718,6 +2788,7 @@
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
                         disks.push({
                             label,
+                            sourcePath,
                             name: archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)),
                             url: buildFileUrl(game.id, sourcePath),
                             archiveEntry: archiveMatch ? decodeURIComponent(archiveMatch[2]) : null
@@ -2731,13 +2802,8 @@
 
                     if (!disks.length) throw new Error('找不到可掛載的遊戲磁碟檔');
 
-                    // 2. 預先下載並解壓所有磁碟
-                    for (const d of disks) {
-                        d.bytes = await downloadWithRetry(d.url, d.name);
-                        if (d.archiveEntry) {
-                            d.bytes = await extractZipEntry(d.bytes, d.archiveEntry, d.name);
-                        }
-                    }
+                    // 2. 預先解析最新版網址並下載/解壓所有磁碟
+                    await prepareDisks(disks, game.id);
 
                     // 3. 下載 BIOS 與 MAME WASM 核心（記憶體快取，初次載入後免重複下載）
                     const biosUrl = `${SERVER_URL}/proxy/bios/apple2gs.zip`;
@@ -2922,6 +2988,7 @@
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
                         disks.push({
                             slot, drive,
+                            sourcePath,
                             name: archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)),
                             url: buildFileUrl(game.id, sourcePath),
                             archiveEntry: archiveMatch ? decodeURIComponent(archiveMatch[2]) : null
@@ -2944,11 +3011,8 @@
                     pushDisk(7, 2, game.hard2);
                     if (!disks.length) throw new Error('找不到可掛載的遊戲磁碟檔');
 
-                    // 2. 先下載完所有磁碟再載入核心（避免 async preRun 時序問題）
-                    for (const d of disks) {
-                        d.bytes = await downloadWithRetry(d.url, d.name);
-                        if (d.archiveEntry) d.bytes = await extractZipEntry(d.bytes, d.archiveEntry, d.name);
-                    }
+                    // 2. 先解析最新版網址並下載完所有磁碟再載入核心（避免 async preRun 時序問題）
+                    await prepareDisks(disks, game.id);
 
                     // 3. Use the supplied IIgs.gs2 profile unchanged. ROM 3's
                     // built-in slot 5/6 drives handle normal floppy boot; its
@@ -3023,7 +3087,7 @@
                                     console.log('Inserted Second Sight card for Cogito Return');
                                 }
                                 const targetSpeed = game.speed || (
-                                    (game.name && (game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("Wolfenstein") || game.name.includes("Galaga")))
+                                    (game.name && (game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("Wolfenstein") || game.name.includes("Galaga") || game.name.includes("Grand Theft Apple") || game.name.includes("Ghosts'n Goblins") || game.name.includes("Pole Position") || game.name.includes("GS/OS95")))
                                         ? "14.3mhz"
                                         : null
                                 );

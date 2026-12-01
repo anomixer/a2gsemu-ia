@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 183 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 194 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (183 games with English/Chinese names)
+- **Game Database**: `games.js` (194 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript)
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (183 games)
+- `games.js` - Game database (194 games)
 - `package.json` - Dependencies and scripts
 
 ### GS² branch (in-repo core + disk images)
@@ -790,9 +790,27 @@ unless a regression investigation specifically requires it.
   - Configured with Archive.org item `nd11_20221223` (`file: "nd11.po"`, `screenshot: "00_coverscreenshot.png"`, `diskSlots: ["s7d1"]`). ProDOS 8 self-booting with key customization support.
 
 - **v2.4 Game Library Additions: Milestones 2000 (1990) and Flatline: The Shiba Circuit (2026)**:
-  - Added Ken Franklin's classic card game and CoGS Project's fighting game to `games.js` (total: 183 games):
+  - Added Ken Franklin's classic card game and CoGS Project's fighting game to `games.js`:
     - **Milestones 2000 (1990)**: Acclaimed mouse-driven Mille Bornes card adaptation by Ken Franklin. Dual-disk S7 setup: `file: "/roms/SystemDisk.2mg"`, `file2: "https://archive.org/download/a2gs_Milestones_2000_1990_Franklin_Ken_FW/Milestones_2000_1990_Franklin_Ken_FW.2mg"`, `diskSlots: ["s7d1", "s7d2"]`.
     - **Flatline: The Shiba Circuit (2026)** (`絕命快打：柴犬格鬥場`): Groundbreaking cyberpunk 1-on-1 fighting game released in November 2026 by CoGS Project / Marais-Rand. Motion-captured animations compiled to native 65816 machine code, dynamic scanline palettes, 30-tick physics, and Ensoniq DOC audio with 11 tracks and voice. Configured with 32 MB ProDOS boot volume: `file: "https://disks.a2cogs.com/disks/flatline.po"`, `screenshot: "https://a2cogs.com/flatline/img/screens/special-ice-break.png"`, and `diskSlots: ["s7d1"]` (standard clock speed). Cloudflare Pages Functions & local proxy updated with automatic root-domain `Referer` to support `disks.a2cogs.com`.
+
+- **v2.4 Update: SilkyGS v0.0.3 Asset Rename (`Classics.2mg`) & 10 Community Entries Added**:
+  - Updated `SilkyGS` `file2` in `games.js` from `SilkyGS.2mg` to `https://github.com/lscharen/silky-gs/releases/latest/download/Classics.2mg` following the v0.0.3 release (November 2026), and updated descriptions to include *Duck Hunt*, mouse-based Zapper support, and Turbo button support (12 games total).
+  - Added 10 curated community port & original entries (11 games) to `games.js` (total: 193 games):
+    - **Grand Theft Apple (2026)** (`俠盜蘋果`): Walter Tengler's top-down GTA-style 65816 crime & driving game; self-booting ZIP entry `GrandTheftApple.po` (`s7d1`), auto-accelerated (`speed: "14.3mhz"` / MAME 16MHz).
+    - **Conquer GS (2026)** (`終極動員令 GS`): Walter Tengler's 65816 C&C-style RTS; self-booting `ConquerGS-1.3.po` (`s7d1`) from GitHub releases/latest.
+    - **TileTown (2026)** (`方塊小鎮`): Walter Tengler's 65816 city-building sim; self-booting ZIP entry `TileTown.po` (`s7d1`).
+    - **Ghosts'n Goblins GS (2026)** (`魔界村 GS`): Michele Di Paola's native NES port on `silky-gs`; dual-disk S7 (`SystemDisk.2mg` + `GhostsGS.zip/GhostsGS.2mg`), auto-accelerated (`speed: "14.3mhz"` / MAME 16MHz).
+    - **Maniac Mansion / Zak McKracken (SCUMM v2, 2026)** (`瘋狂大樓 / 扎克·麥克萊肯 (SCUMM v2)`): Michele Di Paola's native 65816 SCUMM v2 interpreter (`SCUMM.GS`) packaging both games (`MM/L00.LFL` and `ZAK/L00.LFL`) on one disk; dual-disk S7 (`SystemDisk.2mg` + `SCUMM-IIGS.zip/SCUMM-IIGS.2mg`).
+    - **Pole Position (2026)** (`竿位賽車`): Namco arcade racer 65816 conversion; self-booting `polepos.po` (`s7d1`), auto-accelerated (`speed: "14.3mhz"` / MAME 16MHz).
+    - **Mad Max GS (2026)** (`瘋狂麥斯 GS`): 8-Bit Shack's Nov 2026 IIgs remake; self-booting ZIP entry `game_mad_max_gs/MadMaxGS.po` (`s7d1`) from GitHub releases/latest.
+    - **Orphée: voyage aux enfers (2026)** (`奧菲斯：地獄之旅`): Brutal Deluxe Software's Nov 2026 French adventure port; dual-disk S7 (`SystemDisk.2mg` + `orphee_fr.po`).
+    - **Sokoban (2025)** (`倉庫番 GS`): Chris Vavruska's Tool160 XSokoban port; dual-disk S7 (`SystemDisk.2mg` + GitHub releases/latest `sokobanv10.po`).
+    - **Rick Dangerous (2019)** (`危險瑞克`): Jason Andersen's `xrick2gs` port; self-booting `xrick800k.po` (`s7d1`).
+
+- **v2.4 Addition: GS/OS95 (2026) & Dynamic GitHub Version Resolution (`resolveLatestDiskPath`)**:
+  - Added Marc A. Golombeck / 8-Bit Shack's **GS/OS95** (`type: "special"`, total: 194 entries), a 65816 assembly Windows 95-style desktop environment for GS/OS System 6.0.4 featuring Start Menu, Explorer, Paint, Notepad, MS-DOS prompt, and built-in Solitaire, FreeCell, Hearts, Spider Solitaire, Pinball, Ski, and Minesweeper; self-booting 32 MB ProDOS `.hdv` on `s7d1` with auto-acceleration (`speed: "14.3mhz"` / MAME 16MHz).
+  - Added `resolveLatestDiskPath()` and shared `prepareDisks()` in `index.html` (used by both GS² and MAME): dynamically resolves live versioned filenames at launch — reading `GSOS95-VERSION.txt` (with GitHub `contents/image` fallback) for `GS/OS95` and `releases/latest` API for `Conquer-GS`, falling back to pinned URLs on error/timeout.
 
 ---
 

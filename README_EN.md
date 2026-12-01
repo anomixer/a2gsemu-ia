@@ -17,7 +17,7 @@
 ## ✨ Key Features
 
 - ⚡ **Dual-Kernel Architecture (GS² + MAME)** - Powered by default by the lightweight and blazingly fast **GS² (GSSquared)** kernel; includes intuitive top-right MAME / GS² logo switchers (active kernel in color with glow, inactive in grayscale) to switch to the classic and fully featured **MAME** kernel (with TAB config menu, F7 save/load states, and ZipGS 16MHz acceleration). Kernel preference is saved automatically via localStorage and URL parameters!
-- 🎯 **183 Selected Games** - Including classic RPGs, action, puzzle games, and modern community homebrews/ports such as *Flatline: The Shiba Circuit (2026)*, *Galaga GS (2026)*, *Wolfenstein 3D (2026)*, *Milestones 2000*, *Ms. Pac-Man*, and *Night Driver GS (2022)*
+- 🎯 **194 Selected Games** - Including classic RPGs, action, puzzle games, and modern community homebrews/ports such as *Grand Theft Apple (2026)*, *Conquer GS (2026)*, *TileTown (2026)*, *Ghosts'n Goblins GS (2026)*, *Maniac Mansion / Zak McKracken (SCUMM v2)*, and *GS/OS95*
 - 🔊 **Full Audio Support** - Complete sound output via proxy backend (Cloudflare Pages / local server.js)
 - 📱 **Responsive Design & Dual Side-Drawers** - Full mobile and desktop compatibility; redesigned dual sliding drawers supporting mouse width resizing and auto-collapse threshold for smaller desktop viewports (< 1200px)
 - 🔍 **Screen Scale Toggle** - Integrated "Switch to Native 1x / Switch to Scale to Fit" button next to mute control, with memory persistence and dynamic aspect ratio scaling
@@ -40,7 +40,7 @@ This project features a fully integrated **Dual-Kernel architecture**, giving us
 #### ⚡ Dual-Kernel Edition (`main` branch / GS² default + MAME switchable / Highly Recommended)
 - 🚀 **Default GS² Kernel**:
   - Extremely compact: ~5MB wasm + ~3MB data, loads in seconds with minimal memory usage.
-  - **Automatic 14.3MHz Acceleration**: High-demand titles (e.g. Galaga GS, Wolfenstein 3D, DOOM IIgs, SilkyGS, Alter Ego, Space Ace series, Dragon's Lair series) automatically boot at 14.3MHz for a significantly smoother gameplay experience.
+  - **Automatic 14.3MHz Acceleration**: High-demand titles (e.g. GS/OS95, Grand Theft Apple, Pole Position, Ghosts'n Goblins GS, Galaga GS, Wolfenstein 3D, DOOM IIgs, SilkyGS, Alter Ego, Space Ace series, Dragon's Lair series) automatically boot at 14.3MHz for a significantly smoother gameplay experience.
   - **S7 Hard Disk Optimization**: Over 90% of the library has been optimized to boot via the Slot 7 SmartPort hard drive, offering significantly faster read/write speeds than traditional S5 floppies.
   - **Direct WOZ / 2MG / PO Support**: Direct browser virtual filesystem mounting.
 - 🕹️ **Switchable MAME Kernel**:
@@ -146,7 +146,7 @@ python -m http.server 8000
 - **Simulation** - Pirates!, Balance of Power, etc.
 
 ### 📊 Statistics
-- **Total**: 183 games and software
+- **Total**: 194 games and software
 - **Era**: 1986-2026
 - **Language**: Complete bilingual interface with one-click switching
 - **Descriptions**: Each game has detailed 400-word descriptions
@@ -210,7 +210,7 @@ a2gsemu-ia/
 ├── 📄 Core Files
 │   ├── index.html              # Main application (full functionality)
 │   ├── server.js               # Node.js backend server (proxy service)
-│   ├── games.js               # Game database (183 games)
+│   ├── games.js               # Game database (194 games)
 │   └── package.json           # Project configuration and dependencies
 │
 ├── 🎮 GS² Core (`main` branch)
@@ -275,7 +275,7 @@ a2gsemu-ia/
 #### 🎯 Main Files
 - **`index.html`** - Main application, full functionality with a proxy backend
 - **`server.js`** - Node.js backend server providing `/proxy/*` proxy services and full functionality
-- **`games.js`** - Game database containing complete information for 183 games
+- **`games.js`** - Game database containing complete information for 194 games
 - **Simple Version (no backend)** - lives on the separate `OneHtmlFile` branch, pure static hosting
 
 #### 🔧 Technical Files
