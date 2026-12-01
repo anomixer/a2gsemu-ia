@@ -423,6 +423,20 @@
             opacity: 0.35;
         }
 
+        .slot7-toggle.pack-drawer-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2px 5px;
+            border-radius: 4px;
+            transition: transform 0.15s ease, filter 0.15s ease;
+        }
+
+        .slot7-toggle.pack-drawer-toggle:hover {
+            transform: scale(1.12);
+            filter: drop-shadow(0 0 6px rgba(244, 211, 94, 0.7));
+        }
+
         .slot7-toggle.locked {
             cursor: default;
             filter: grayscale(1);
@@ -1385,7 +1399,7 @@
                         '<span class="key-combo">F1</span> 捕捉/釋放滑鼠',
                         '<span class="key-combo">F2</span> 切換顯示模式',
                         '<span class="key-combo">F3</span> 全螢幕',
-                        '<span class="key-combo">F4</span> 槽位管理',
+                        '<span class="key-combo">F4</span> 槽位與換片管理',
                         '<span class="key-combo">F6</span> 搖桿模式',
                         '<span class="key-combo">F7</span> CRT 陰極射線管效果',
                         '<span class="key-combo">F9</span> 切換速度',
@@ -1396,7 +1410,7 @@
                     gs2MachineList: [
                         '<strong>Apple 鍵:</strong> 左/右 Alt = Open / Closed Apple',
                         '<strong>重開機 (IIgs):</strong> Ctrl + F12 + 左 Alt',
-                        '<strong>槽位管理:</strong> <span class="key-combo">F4</span> 設定磁碟機與插槽'
+                        '<strong>槽位與換片管理:</strong> <span class="key-combo">F4</span>（或點左側 <span class="key-combo">&gt;</span>）開左抽屜 → 點兩下 <code>S5 D1</code>（第 1 下退片 → 第 2 下選待命磁片）'
                     ],
                     // MAME 控制
                     mameBasicTitle: '📋 MAME 快速鍵',
@@ -1422,7 +1436,7 @@
                         '<span class="key-combo">F1</span> 捕捉/釋放滑鼠',
                         '<span class="key-combo">F2</span> 切換顯示模式',
                         '<span class="key-combo">F3</span> 全螢幕',
-                        '<span class="key-combo">F4</span> 槽位管理',
+                        '<span class="key-combo">F4</span> 槽位與換片管理',
                         '<span class="key-combo">F6</span> 搖桿模式',
                         '<span class="key-combo">F7</span> CRT 陰極射線管效果',
                         '<span class="key-combo">F9</span> 切換速度',
@@ -1433,7 +1447,7 @@
                     mameMachineList_legacy: [
                         '<strong>Apple 鍵:</strong> 左/右 Alt = Open / Closed Apple',
                         '<strong>重開機 (IIgs):</strong> Ctrl + F12 + 左 Alt',
-                        '<strong>槽位管理:</strong> <span class="key-combo">F4</span> 設定磁碟機與插槽'
+                        '<strong>槽位與換片管理:</strong> <span class="key-combo">F4</span>（或點左側 <span class="key-combo">&gt;</span>）開左抽屜 → 點兩下 <code>S5 D1</code>（第 1 下退片 → 第 2 下選待命磁片）'
                     ],
                     // 關於 Apple IIgs
                     aboutDesc1: 'Apple IIgs 是 Apple Computer 於 1986 年 9 月推出的 16 位元個人電腦,是 Apple II 系列的最後一款產品。',
@@ -1451,7 +1465,9 @@
                     slot7FixedHint: '固定使用 Slot 7 硬碟',
                     slot7To5Hint: '目前 Slot 7；點擊改用 Slot 5',
                     slot5To7Hint: '目前 Slot 5；點擊改用 Slot 7',
-                    slotToggleLabel: '切換 Slot 5/7'
+                    slotToggleLabel: '切換 Slot 5/7',
+                    gs2Drawer: '多片換片抽屜 (F4)',
+                    gs2DrawerHint: '開啟或關閉 GS² 左側換片抽屜 (等同按 F4；抽屜內對 S5 D1 點第 1 下退片 → 第 2 下選待命磁片)'
                 },
                 en: {
                     title: 'Apple IIgs Online Emulator v2.4 Dual-Kernel Edition ⚡',
@@ -1542,7 +1558,7 @@
                         '<span class="key-combo">F1</span> Capture / release mouse',
                         '<span class="key-combo">F2</span> Toggle monitor mode',
                         '<span class="key-combo">F3</span> Fullscreen',
-                        '<span class="key-combo">F4</span> Slot manager',
+                        '<span class="key-combo">F4</span> Slot manager / Disk swap',
                         '<span class="key-combo">F6</span> Joystick mode',
                         '<span class="key-combo">F7</span> CRT shader on/off',
                         '<span class="key-combo">F9</span> Speed toggle',
@@ -1553,7 +1569,7 @@
                     gs2MachineList: [
                         '<strong>Apple Keys:</strong> Left / Right Alt = Open / Closed Apple',
                         '<strong>Reboot (IIgs):</strong> Ctrl + F12 + Left Alt',
-                        '<strong>Slot Manager:</strong> <span class="key-combo">F4</span> to configure drives & slots'
+                        '<strong>Slot Manager & Swap:</strong> Press <span class="key-combo">F4</span> (or click <span class="key-combo">&gt;</span> on canvas left) → click <code>S5 D1</code> twice (1st ejects, 2nd opens standby disk list)'
                     ],
                     // MAME Controls
                     mameBasicTitle: '📋 MAME Shortcuts',
@@ -1579,7 +1595,7 @@
                         '<span class="key-combo">F1</span> Capture / release mouse',
                         '<span class="key-combo">F2</span> Toggle monitor mode',
                         '<span class="key-combo">F3</span> Fullscreen',
-                        '<span class="key-combo">F4</span> Slot manager',
+                        '<span class="key-combo">F4</span> Slot manager / Disk swap',
                         '<span class="key-combo">F6</span> Joystick mode',
                         '<span class="key-combo">F7</span> CRT shader on/off',
                         '<span class="key-combo">F9</span> Speed toggle',
@@ -1590,7 +1606,7 @@
                     mameMachineList_legacy: [
                         '<strong>Apple Keys:</strong> Left / Right Alt = Open / Closed Apple',
                         '<strong>Reboot (IIgs):</strong> Ctrl + F12 + Left Alt',
-                        '<strong>Slot Manager:</strong> <span class="key-combo">F4</span> to configure drives & slots'
+                        '<strong>Slot Manager & Swap:</strong> Press <span class="key-combo">F4</span> (or click <span class="key-combo">&gt;</span> on canvas left) → click <code>S5 D1</code> twice (1st ejects, 2nd opens standby disk list)'
                     ],
                     // About Apple IIgs
                     aboutDesc1: 'Apple IIgs is a 16-bit personal computer released by Apple Computer in September 1986, the last product in the Apple II series.',
@@ -1608,7 +1624,9 @@
                     slot7FixedHint: 'Fixed to Slot 7 hard disk',
                     slot7To5Hint: 'Currently Slot 7; click to use Slot 5',
                     slot5To7Hint: 'Currently Slot 5; click to use Slot 7',
-                    slotToggleLabel: 'Switch Slot 5/7'
+                    slotToggleLabel: 'Switch Slot 5/7',
+                    gs2Drawer: 'Multi-Disk Drawer (F4)',
+                    gs2DrawerHint: 'Toggle GS² left control drawer (same as F4; click S5 D1 twice inside to eject and pick standby disk)'
                 }
             };
 
@@ -1848,11 +1866,36 @@
                 // 更新遊戲詳細資訊
                 const gameDetails = document.getElementById('gameDetails');
                 if (gameDetails) {
+                    const packDiskItems = [];
+                    const diskLabel = (p) => decodeURIComponent(String(p || '').split('/').pop().split('?')[0]);
+                    const hasPack = Boolean(game.useGs2Pack || (Array.isArray(game.standbyFiles) && game.standbyFiles.length > 0));
+                    if (hasPack) {
+                        const slots = Array.isArray(game.diskSlots) ? game.diskSlots : ['s5d1', 's5d2'];
+                        if (game.file) packDiskItems.push(`<li><code>${(slots[0] || 's5d1').toUpperCase()}</code>: ${diskLabel(game.file)}</li>`);
+                        if (game.file2) packDiskItems.push(`<li><code>${(slots[1] || 's5d2').toUpperCase()}</code>: ${diskLabel(game.file2)}</li>`);
+                        if (game.file3) packDiskItems.push(`<li><code>${(slots[2] || 's7d3').toUpperCase()}</code>: ${diskLabel(game.file3)}</li>`);
+                        if (Array.isArray(game.standbyFiles)) {
+                            game.standbyFiles.forEach((p, idx) => {
+                                packDiskItems.push(`<li><code>${currentLanguage === 'zh' ? '待命' : 'Standby'} #${idx + 1}</code>: ${diskLabel(p)}</li>`);
+                            });
+                        }
+                    }
+                    const packBlock = packDiskItems.length ? `
+                        <li style="margin-top: 8px; padding-top: 8px; border-top: 1px solid #333;">
+                            <strong>📦 ${currentLanguage === 'zh' ? `.gs2pack 多片包 (共 ${packDiskItems.length} 片)` : `.gs2pack Disks (${packDiskItems.length} total)`}:</strong>
+                            <ul style="margin: 4px 0 0 14px; font-size: 12px; color: #ccc;">${packDiskItems.join('')}</ul>
+                            <div style="font-size: 11px; color: #ffd54f; margin-top: 4px;">
+                                ${currentLanguage === 'zh'
+                                    ? '💡 F4 抽屜僅顯示 2 個實體槽位；請對 S5 D1 <strong>點第 1 下退片 → 再點第 2 下</strong>，即彈出完整換片視窗。'
+                                    : '💡 F4 drawer only shows the 2 drive slots; click S5 D1 <strong>once to eject → click a 2nd time</strong> to pop up all disks.'}
+                            </div>
+                        </li>` : '';
                     gameDetails.innerHTML = `
                         <li><strong>${t('year')}:</strong> ${game.year}</li>
                         <li><strong>${t('developer')}:</strong> ${game.developer}</li>
                         <li><strong>${t('publisher')}:</strong> ${game.publisher}</li>
                         <li><strong>${t('type')}:</strong> ${getBadgeText(game.type)}</li>
+                        ${packBlock}
                     `;
                 }
             }
@@ -2146,6 +2189,10 @@
                         if (uiMuted) ctx.suspend();
                         else ctx.resume();
                     }
+                    if (currentCore !== 'mame') {
+                        const canvas = document.getElementById('canvas');
+                        if (canvas && canvas.focus) canvas.focus();
+                    }
                 };
                 updateMuteButton();
             }
@@ -2163,8 +2210,25 @@
                             canvas.style.height = '';
                         }
                         window.dispatchEvent(new Event('resize'));
+                        if (currentCore !== 'mame' && canvas.focus) canvas.focus();
                     }
                 };
+            }
+
+            function triggerGs2Drawer() {
+                if (currentCore === 'mame') return;
+                const canvas = document.getElementById('canvas');
+                if (!canvas) return;
+                if (document.pointerLockElement === canvas && document.exitPointerLock) {
+                    try { document.exitPointerLock(); } catch (e) { }
+                }
+                canvas.focus();
+                // GS² OSD::event toggles the left control drawer on SDL_EVENT_KEY_UP for SDLK_F4
+                const evInit = { key: 'F4', code: 'F4', keyCode: 115, which: 115, bubbles: true, cancelable: true };
+                canvas.dispatchEvent(new KeyboardEvent('keydown', evInit));
+                setTimeout(() => {
+                    canvas.dispatchEvent(new KeyboardEvent('keyup', evInit));
+                }, 30);
             }
 
             function getBadge(type) {
@@ -2308,12 +2372,15 @@
 
             const slotPreferenceKey = 'gs2.diskSlots';
             function restoreSlotPreference(game) {
-                if (!game || game.hard1 || game.hard2) return;
+                if (!game || !gameCanUseSlot7(game) || game.hard1 || game.hard2) return;
                 try {
                     const saved = JSON.parse(localStorage.getItem(slotPreferenceKey) || '{}');
                     const slots = saved[game.id];
-                    if (Array.isArray(slots) && slots.every(spec => /^s[57]d[12]$/i.test(spec))) {
-                        game.diskSlots = slots;
+                    if (Array.isArray(slots) && slots.every(spec => /^(?:s7d[1-8]|s[56]d[12])$/i.test(spec))) {
+                        const expectedLen = game.file3 ? 3 : 2;
+                        if (!game.file3 || slots.length >= expectedLen) {
+                            game.diskSlots = slots;
+                        }
                     }
                 } catch (e) {
                     console.warn('GS² slot 設定讀取失敗:', e);
@@ -2435,23 +2502,33 @@
             }
 
             function gameCanUseSlot7(game) {
-                if (!game || game.hard1 || game.hard2 || game.poLarge) return true;
-                return [game.file, game.file2].some(isBlockImagePath);
+                if (!game) return false;
+                // Multi-disk swappers (standbyFiles / useGs2Pack) and custom floppy-only images must stay on S5 floppies (hide Slot 5/7 toggle)
+                if (game.floppyOnly || game.useGs2Pack || (Array.isArray(game.standbyFiles) && game.standbyFiles.length > 0)) return false;
+                if (game.hard1 || game.hard2 || game.poLarge) return true;
+                return [game.file, game.file2, game.file3].some(isBlockImagePath);
             }
 
             function gameUsesSlot7(game) {
-                return Array.isArray(game && game.diskSlots) &&
-                    game.diskSlots.some(spec => /^s7d[12]$/i.test(spec));
+                if (!Array.isArray(game && game.diskSlots)) return false;
+                if (game.file3) {
+                    // 3-disk non-swappers keep SystemDisk on s7d1 in both modes; Slot 7 mode uses s7d2/s7d3, Slot 5 mode uses s5d1/s5d2
+                    return game.diskSlots.some(spec => /^s7d[2-8]$/i.test(spec));
+                }
+                return game.diskSlots.some(spec => /^s7d[1-8]$/i.test(spec));
             }
 
             function toggleGameSlot(game) {
-                if (!game || game.hard1 || game.hard2 || game.poLarge) return;
+                if (!game || !gameCanUseSlot7(game) || game.hard1 || game.hard2 || game.poLarge || game.file4 || game.file5 || game.file6) return;
                 const useSlot7 = !gameUsesSlot7(game);
-                const files = [game.file, game.file2];
-                game.diskSlots = files.map((path, index) =>
-                    path ? 's' + (useSlot7 ? 7 : 5) + 'd' + (index + 1)
-                         : 's' + (useSlot7 ? 7 : 5) + 'd' + (index + 1)
-                );
+                if (game.file3) {
+                    game.diskSlots = useSlot7 ? ['s7d1', 's7d2', 's7d3'] : ['s7d1', 's5d1', 's5d2'];
+                } else {
+                    const files = [game.file, game.file2];
+                    game.diskSlots = files.map((path, index) =>
+                        's' + (useSlot7 ? 7 : 5) + 'd' + (index + 1)
+                    );
+                }
                 try {
                     const saved = JSON.parse(localStorage.getItem(slotPreferenceKey) || '{}');
                     saved[game.id] = game.diskSlots;
@@ -2473,15 +2550,36 @@
                 if (!gameTitleBar || !currentGame) return;
                 const originalTitle = `${currentGame.name} (${currentGame.nameCh})`;
                 const hasHardDisk = Boolean(currentGame.hard1 || currentGame.hard2);
-                const slotLocked = Boolean(currentGame.poLarge);
+                const slotLocked = Boolean(currentGame.poLarge || currentGame.file4 || currentGame.file5 || currentGame.file6);
+                const isPackGame = Boolean(currentGame.useGs2Pack || (Array.isArray(currentGame.standbyFiles) && currentGame.standbyFiles.length > 0));
                 const showSlotIcon = gameCanUseSlot7(currentGame);
                 const slot7 = gameUsesSlot7(currentGame);
-                const icon = showSlotIcon ?
-                    `<button class="slot7-toggle ${slot7 ? '' : 'slot5'} ${(hasHardDisk || slotLocked) ? 'locked' : ''}" ` +
-                    `title="${(hasHardDisk || slotLocked) ? t('slot7FixedHint') : (slot7 ? t('slot7To5Hint') : t('slot5To7Hint'))}" ` +
-                    `aria-label="${(hasHardDisk || slotLocked) ? t('slot7FixedHint') : t('slotToggleLabel')}" ${(hasHardDisk || slotLocked) ? 'disabled' : ''}>💽</button>` : '';
+                let icon = '';
+                if (isPackGame && currentCore !== 'mame') {
+                    const stackedDisksSvg =
+                        `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">` +
+                        `<rect x="6" y="2" width="14" height="14" rx="2" fill="#3a6ea5" stroke="#90caf9" stroke-width="1.2"/>` +
+                        `<rect x="10" y="2" width="6" height="4" fill="#cfd8dc"/>` +
+                        `<rect x="4" y="5" width="14" height="14" rx="2" fill="#2e7d32" stroke="#a5d6a7" stroke-width="1.2"/>` +
+                        `<rect x="8" y="5" width="6" height="4" fill="#eceff1"/>` +
+                        `<rect x="2" y="8" width="14" height="14" rx="2" fill="#d49b27" stroke="#ffe082" stroke-width="1.3"/>` +
+                        `<rect x="6" y="8" width="6" height="4.5" fill="#fff8e1"/>` +
+                        `<rect x="5" y="15" width="8" height="5" rx="0.8" fill="#fffde7" opacity="0.9"/>` +
+                        `</svg>`;
+                    icon = `<button class="slot7-toggle pack-drawer-toggle" title="${t('gs2DrawerHint')}" aria-label="${t('gs2Drawer')}">${stackedDisksSvg}</button>`;
+                } else if (showSlotIcon) {
+                    icon = `<button class="slot7-toggle ${slot7 ? '' : 'slot5'} ${(hasHardDisk || slotLocked) ? 'locked' : ''}" ` +
+                        `title="${(hasHardDisk || slotLocked) ? t('slot7FixedHint') : (slot7 ? t('slot7To5Hint') : t('slot5To7Hint'))}" ` +
+                        `aria-label="${(hasHardDisk || slotLocked) ? t('slot7FixedHint') : t('slotToggleLabel')}" ${(hasHardDisk || slotLocked) ? 'disabled' : ''}>💽</button>`;
+                }
                 gameTitleBar.innerHTML = `<span class="game-title-text">${originalTitle}</span>${icon}`;
-                const toggle = gameTitleBar.querySelector('.slot7-toggle:not([disabled])');
+                const packBtn = gameTitleBar.querySelector('.pack-drawer-toggle');
+                if (packBtn) packBtn.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    triggerGs2Drawer();
+                });
+                const toggle = gameTitleBar.querySelector('.slot7-toggle:not(.pack-drawer-toggle):not([disabled])');
                 if (toggle) toggle.addEventListener('click', (event) => {
                     event.preventDefault();
                     event.stopPropagation();
@@ -2611,6 +2709,7 @@
             }
 
             async function prepareDisks(disks, gameId) {
+                const downloadedArchives = new Map();
                 for (const d of disks) {
                     if (!d.archiveEntry && d.sourcePath) {
                         const resolvedPath = await resolveLatestDiskPath(d.sourcePath);
@@ -2620,17 +2719,163 @@
                             d.url = buildFileUrl(gameId, resolvedPath);
                         }
                     }
-                    d.bytes = await downloadWithRetry(d.url, d.name);
-                    if (d.archiveEntry) {
-                        d.bytes = await extractZipEntry(d.bytes, d.archiveEntry, d.name);
+                    if (d.archiveEntry && d.sourcePath) {
+                        // Reuse already-downloaded ZIP archive bytes when multiple disks come from one archive
+                        let archiveBytes = downloadedArchives.get(d.sourcePath);
+                        if (!archiveBytes) {
+                            archiveBytes = await downloadWithRetry(d.url, decodeURIComponent(baseName(d.sourcePath)));
+                            downloadedArchives.set(d.sourcePath, archiveBytes);
+                        }
+                        d.bytes = await extractZipEntry(archiveBytes, d.archiveEntry, d.name);
+                    } else {
+                        d.bytes = await downloadWithRetry(d.url, d.name);
                     }
                 }
+            }
+
+            // Produce a ustar-safe disk filename unique within a .gs2pack disks/ directory
+            function sanitizePackDiskName(rawName, usedNames) {
+                let clean = String(rawName || 'disk.2mg')
+                    .replace(/^[./\\]+/, '')
+                    .replace(/[\\/:*?"<>|]/g, '_')
+                    .trim() || 'disk.2mg';
+                const encoder = new TextEncoder();
+                const dotIdx = clean.lastIndexOf('.');
+                const ext = dotIdx > 0 ? clean.slice(dotIdx) : '';
+                let stem = dotIdx > 0 ? clean.slice(0, dotIdx) : clean;
+
+                const fitLength = (s) => {
+                    let candidate = s + ext;
+                    while (encoder.encode('disks/' + candidate).length > 99 && s.length > 1) {
+                        s = s.slice(0, -1);
+                        candidate = s + ext;
+                    }
+                    return candidate;
+                };
+
+                let candidate = fitLength(stem);
+                let suffix = 2;
+                while (usedNames.has(candidate.toLowerCase())) {
+                    candidate = fitLength(`${stem}_${suffix++}`);
+                }
+                usedNames.add(candidate.toLowerCase());
+                return candidate;
+            }
+
+            // Build IIgs machine.gs2 TOML config (injecting Second Sight, targetSpeed, and optional [[storage]] mounts)
+            function buildGs2ConfigContent(baseConfig, game, mountedPackDisks = null) {
+                let content = baseConfig;
+                if (game.platform) {
+                    if (/^platform\s*=/m.test(content)) {
+                        content = content.replace(/^platform\s*=\s*"[^"]*"/m, `platform = "${game.platform}"`);
+                    } else {
+                        content = `platform = "${game.platform}"\n` + content;
+                    }
+                    console.log(`🖥️ 已切換 GS² 機型 ROM: ${game.platform} (${game.name})`);
+                }
+                if (game.name === 'Cogito Return' || (game.name && game.name.includes('Cogito Return'))) {
+                    content += '\n[[cards]]\nslot = 3\ncard = "second_sight"\n';
+                    console.log('Inserted Second Sight card for Cogito Return');
+                }
+                const targetSpeed = game.speed || (
+                    (game.name && (game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("Wolfenstein") || game.name.includes("Galaga") || game.name.includes("Grand Theft Apple") || game.name.includes("Ghosts'n Goblins") || game.name.includes("Pole Position") || game.name.includes("GS/OS95")))
+                        ? "14.3mhz"
+                        : null
+                );
+                if (targetSpeed) {
+                    if (/^speed\s*=/m.test(content)) {
+                        content = content.replace(/speed\s*=\s*"[^"]*"/, `speed = "${targetSpeed}"`);
+                    } else if (content.includes('scanner =')) {
+                        content = content.replace(/(scanner\s*=\s*"[^"]*")/, `$1\nspeed = "${targetSpeed}"`);
+                    } else {
+                        content = `speed = "${targetSpeed}"\n` + content;
+                    }
+                    console.log(`⚡ 已設定 GS² 運行速度: ${targetSpeed} (${game.name})`);
+                }
+                if (Array.isArray(mountedPackDisks) && mountedPackDisks.length > 0) {
+                    const storageBlocks = mountedPackDisks.map(d =>
+                        `\n[[storage]]\nslot = ${d.slot}\ndrive = ${d.drive}\nimage = "disks/${d.packName}"`
+                    ).join('\n');
+                    content = content.trimEnd() + '\n' + storageBlocks + '\n';
+                }
+                return content;
+            }
+
+            // Encode an uncompressed POSIX ustar archive (.gs2pack) for GS² gs2pack::extract & PackDiskBrowser
+            function buildGs2PackUstar(machineGs2Text, packDisks) {
+                const encoder = new TextEncoder();
+                const mtimeOctal = Math.floor(Date.now() / 1000).toString(8).padStart(11, '0');
+                const entries = [
+                    { path: 'machine.gs2', bytes: encoder.encode(machineGs2Text) }
+                ];
+                const seenPaths = new Set();
+                for (const d of packDisks) {
+                    const entryPath = 'disks/' + d.packName;
+                    if (seenPaths.has(entryPath.toLowerCase())) continue;
+                    seenPaths.add(entryPath.toLowerCase());
+                    entries.push({ path: entryPath, bytes: d.bytes });
+                }
+
+                const chunks = [];
+                let totalSize = 0;
+
+                const writeAscii = (buf, offset, str) => {
+                    for (let i = 0; i < str.length; i++) {
+                        buf[offset + i] = str.charCodeAt(i) & 0xff;
+                    }
+                };
+
+                for (const entry of entries) {
+                    const pathBytes = encoder.encode(entry.path);
+                    if (pathBytes.length === 0 || pathBytes.length > 99) {
+                        throw new Error(`GS² pack 檔案路徑長度超出 ustar 限制: ${entry.path}`);
+                    }
+                    const payload = entry.bytes instanceof Uint8Array ? entry.bytes : new Uint8Array(entry.bytes);
+                    const header = new Uint8Array(512);
+                    header.set(pathBytes, 0);
+                    writeAscii(header, 100, '0000644\0');
+                    writeAscii(header, 108, '0000000\0');
+                    writeAscii(header, 116, '0000000\0');
+                    writeAscii(header, 124, payload.length.toString(8).padStart(11, '0') + '\0');
+                    writeAscii(header, 136, mtimeOctal + '\0');
+                    writeAscii(header, 148, '        '); // 8 spaces while computing header checksum
+                    writeAscii(header, 156, '0');        // typeflag '0' (regular file)
+                    writeAscii(header, 257, 'ustar\0');
+                    writeAscii(header, 263, '00');
+
+                    let sum = 0;
+                    for (let i = 0; i < 512; i++) sum += header[i];
+                    writeAscii(header, 148, (sum & 0x3ffff).toString(8).padStart(6, '0') + '\0 ');
+
+                    chunks.push(header);
+                    chunks.push(payload);
+                    const padLen = (512 - (payload.length % 512)) % 512;
+                    if (padLen > 0) chunks.push(new Uint8Array(padLen));
+                    totalSize += 512 + payload.length + padLen;
+                }
+
+                // POSIX ustar end-of-archive marker: two 512-byte zero blocks
+                chunks.push(new Uint8Array(1024));
+                totalSize += 1024;
+
+                if (totalSize > 200 * 1024 * 1024) {
+                    throw new Error(`GS² pack 大小超過 200 MB 上限 (${totalSize} bytes)`);
+                }
+
+                const out = new Uint8Array(totalSize);
+                let offset = 0;
+                for (const c of chunks) {
+                    out.set(c, offset);
+                    offset += c.length;
+                }
+                return out;
             }
 
             // GS² 核心就緒（SDL runtime 完成初始化）
             function onGs2Ready(game, canvas) {
                 if (gs2Ready) return;
                 gs2Ready = true;
+                gs2Launching = false;
                 console.log('✅ GS² 就緒！');
 
                 // Apply the same layout pass as the scale button on first boot.
@@ -2799,6 +3044,10 @@
                     const secondaryPath = game.file2 || game.hard2;
                     pushDisk(primaryPath, 'Game Disk');
                     pushDisk(secondaryPath, 'Game Disk 2');
+                    if (game.file3) pushDisk(game.file3, 'Game Disk 3');
+                    if (Array.isArray(game.standbyFiles)) {
+                        game.standbyFiles.forEach((p, idx) => pushDisk(p, `Standby Disk ${idx + 1}`));
+                    }
 
                     if (!disks.length) throw new Error('找不到可掛載的遊戲磁碟檔');
 
@@ -2880,6 +3129,14 @@
                         }
                     }
 
+                    if (game.file3 && disks[2]) {
+                        if (!extraArgs.includes('-flop3')) {
+                            extraArgs.push('-flop3', '/emulator/' + disks[2].name);
+                        } else if (!extraArgs.includes('-flop4')) {
+                            extraArgs.push('-flop4', '/emulator/' + disks[2].name);
+                        }
+                    }
+
                     // 取得或設定目前 MAME 運行速度
                     const currentSpeed = getGameMameSpeed(game);
                     const speedVal = getMameSpeedConfigValue(currentSpeed);
@@ -2900,6 +3157,11 @@
                     if (disks[1]) {
                         loaderArgs.push(
                             window.JSMAMELoader.mountFile(f2Name, { title: 'Game Disk 2', data: disks[1].bytes })
+                        );
+                    }
+                    for (let i = 2; i < disks.length; i++) {
+                        loaderArgs.push(
+                            window.JSMAMELoader.mountFile(disks[i].name, { title: disks[i].label || `Game Disk ${i + 1}`, data: disks[i].bytes })
                         );
                     }
 
@@ -2982,50 +3244,80 @@
                 try {
                     // 1. 組裝磁碟清單（IIgs slot 對應：slot 5 = 3.5" 800K, slot 6 = 5.25" 140K, slot 7 = 硬碟）
                     const disks = [];
-                    const pushDisk = (slot, drive, path) => {
+                    const usedPackNames = new Set();
+                    const pushDisk = (slot, drive, path, standby = false) => {
                         if (!path) return;
                         const archiveMatch = typeof path === 'string' && /^(.*\.zip)\/(.+)$/i.exec(path);
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
+                        const name = archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path));
                         disks.push({
-                            slot, drive,
+                            slot,
+                            drive,
+                            standby,
                             sourcePath,
-                            name: archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)),
+                            name,
+                            packName: sanitizePackDiskName(name, usedPackNames),
                             url: buildFileUrl(game.id, sourcePath),
                             archiveEntry: archiveMatch ? decodeURIComponent(archiveMatch[2]) : null
                         });
                     };
                     const mountSpec = (spec, path) => {
                         if (!path) return;
-                        const match = typeof spec === 'string' && /^s([567])d([12])$/i.exec(spec);
+                        const match = typeof spec === 'string' && /^(?:s(7)d([1-8])|s([56])d([12]))$/i.exec(spec);
                         if (!match) throw new Error(`無效的 GS² 磁碟掛載位置: ${spec}`);
-                        pushDisk(Number(match[1]), Number(match[2]), path);
+                        const slot = Number(match[1] || match[3]);
+                        const drive = Number(match[2] || match[4]);
+                        pushDisk(slot, drive, path, false);
                     };
-                    // diskSlots aligns with file/file2.  games.js supplies an
-                    // explicit tested override or defaults PO to accelerated S7
-                    // and WOZ/other floppy formats to compatible S5.
-                    const diskSlots = Array.isArray(game.diskSlots) ? game.diskSlots : ['s5d1', 's5d2'];
-                    mountSpec(diskSlots[0] || 's5d1', game.file);
-                    mountSpec(diskSlots[1] || 's5d2', game.file2);
+                    // diskSlots aligns with file/file2/file3/... (GS² bazfast3 on Slot 7 supports d1..d6).
+                    const diskSlots = Array.isArray(game.diskSlots) ? game.diskSlots : ['s5d1', 's5d2', 's7d3', 's7d4', 's7d5', 's7d6'];
+                    ['file', 'file2', 'file3', 'file4', 'file5', 'file6'].forEach((field, idx) => {
+                        if (game[field]) {
+                            const defaultSlot = idx < 2 ? `s5d${idx + 1}` : `s7d${idx + 1}`;
+                            mountSpec(diskSlots[idx] || defaultSlot, game[field]);
+                        }
+                    });
                     // Hard-disk images are always SmartPort devices.
-                    pushDisk(7, 1, game.hard1);
-                    pushDisk(7, 2, game.hard2);
-                    if (!disks.length) throw new Error('找不到可掛載的遊戲磁碟檔');
+                    pushDisk(7, 1, game.hard1, false);
+                    pushDisk(7, 2, game.hard2, false);
+                    // Standby disks are bundled into .gs2pack disks/ for F4 live swapping.
+                    if (Array.isArray(game.standbyFiles)) {
+                        game.standbyFiles.forEach(p => pushDisk(null, null, p, true));
+                    }
+                    const mountedDisks = disks.filter(d => !d.standby);
+                    if (!mountedDisks.length) throw new Error('找不到可掛載的遊戲磁碟檔');
 
                     // 2. 先解析最新版網址並下載完所有磁碟再載入核心（避免 async preRun 時序問題）
                     await prepareDisks(disks, game.id);
 
-                    // 3. Use the supplied IIgs.gs2 profile unchanged. ROM 3's
+                    // 3. Use the supplied IIgs.gs2 profile as base. ROM 3's
                     // built-in slot 5/6 drives handle normal floppy boot; its
                     // slot 7 bazfast3 remains available for hard disks.
                     const configPath = '/uploads/IIgs.gs2';
+                    const packPath = '/uploads/game.gs2pack';
                     const configUrl = `${SERVER_URL}/gs2/resources/gs2/IIgs.gs2?t=${Date.now()}`;
                     const configResponse = await fetch(configUrl);
                     if (!configResponse.ok) throw new Error(`系統組態下載失敗: HTTP ${configResponse.status}`);
                     const configContent = await configResponse.text();
 
-                    // 4. 組裝 GS² 啟動參數（自訂組態 + 磁碟掛載）
-                    const args = [configPath];
-                    disks.forEach(d => args.push(`-ds${d.slot}d${d.drive}=/uploads/${d.name}`));
+                    const usePack = Boolean(game.useGs2Pack || disks.some(d => d.standby));
+                    let finalConfigContent = null;
+                    let packBytes = null;
+                    let args;
+
+                    if (usePack) {
+                        finalConfigContent = buildGs2ConfigContent(configContent, game, mountedDisks);
+                        if (!finalConfigContent.includes('card = "bazfast3"') || !finalConfigContent.includes('slot = 7')) {
+                            throw new Error('GS² pack 組態驗證失敗: slot 7 bazfast3');
+                        }
+                        packBytes = buildGs2PackUstar(finalConfigContent, disks);
+                        args = [packPath];
+                        console.log(`📦 GS² multi-disk pack 建立完成: ${disks.length} 片 (${mountedDisks.length} 已掛載, ${disks.length - mountedDisks.length} 待命換片), ${(packBytes.length / 1048576).toFixed(2)} MB`);
+                    } else {
+                        // 4. 組裝 GS² 啟動參數（自訂組態 + 磁碟掛載）
+                        args = [configPath];
+                        mountedDisks.forEach(d => args.push(`-ds${d.slot}d${d.drive}=/uploads/${d.name}`));
+                    }
                     console.log('🚀 GS² 參數:', args.join(' '));
 
                     // 5. 定義全域 Module 並載入 GS² 核心
@@ -3070,43 +3362,43 @@
                             }
                             try {
                                 FS.mkdir('/uploads');
-                                // Keep the browser HUD unobtrusive on startup. The
-                                // Drives from Display > HUD during the session.
-                                disks.forEach(d => {
-                                    const fsPath = '/uploads/' + d.name;
-                                    FS.writeFile(fsPath, d.bytes);
-                                    const stored = FS.readFile(fsPath);
-                                    if (stored.length !== d.bytes.length) {
-                                        throw new Error(`磁碟寫入驗證失敗: ${d.name} (${stored.length}/${d.bytes.length})`);
+                                // Ensure GS² drives HUD is enabled cleanly on startup (especially for multi-disk .gs2pack swapping).
+                                try { FS.mkdir('/persistent'); } catch (e) {
+                                    if (!e || (e.errno !== 20 && e.errno !== 17)) throw e;
+                                }
+                                FS.writeFile('/persistent/system_settings.toml', [
+                                    'gs2_settings_version = 1',
+                                    '',
+                                    '[hud]',
+                                    'stats = false',
+                                    'drives = true',
+                                    ''
+                                ].join('\n'));
+                                if (usePack) {
+                                    FS.writeFile(packPath, packBytes);
+                                    const storedPack = FS.readFile(packPath);
+                                    if (storedPack.length !== packBytes.length) {
+                                        throw new Error(`GS² pack 寫入驗證失敗 (${storedPack.length}/${packBytes.length})`);
                                     }
-                                    console.log(`✅ browser virtual FS: ${d.name} -> ${fsPath} (${stored.length} bytes, boot byte $${stored[0].toString(16).padStart(2, '0')})`);
-                                });
-                                let finalConfigContent = configContent;
-                                if (game.name === 'Cogito Return' || game.name.includes('Cogito Return')) {
-                                    finalConfigContent += '\n[[cards]]\nslot = 3\ncard = "second_sight"\n';
-                                    console.log('Inserted Second Sight card for Cogito Return');
-                                }
-                                const targetSpeed = game.speed || (
-                                    (game.name && (game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("Wolfenstein") || game.name.includes("Galaga") || game.name.includes("Grand Theft Apple") || game.name.includes("Ghosts'n Goblins") || game.name.includes("Pole Position") || game.name.includes("GS/OS95")))
-                                        ? "14.3mhz"
-                                        : null
-                                );
-                                if (targetSpeed) {
-                                    if (finalConfigContent.includes('speed =')) {
-                                        finalConfigContent = finalConfigContent.replace(/speed\s*=\s*"[^"]*"/, `speed = "${targetSpeed}"`);
-                                    } else if (finalConfigContent.includes('scanner =')) {
-                                        finalConfigContent = finalConfigContent.replace(/(scanner\s*=\s*"[^"]*")/, `$1\nspeed = "${targetSpeed}"`);
-                                    } else {
-                                        finalConfigContent = `speed = "${targetSpeed}"\n` + finalConfigContent;
+                                    console.log(`✅ browser virtual FS (.gs2pack): ${packPath} (${storedPack.length} bytes, ${disks.length} 磁碟已封裝待命)`);
+                                } else {
+                                    disks.forEach(d => {
+                                        const fsPath = '/uploads/' + d.name;
+                                        FS.writeFile(fsPath, d.bytes);
+                                        const stored = FS.readFile(fsPath);
+                                        if (stored.length !== d.bytes.length) {
+                                            throw new Error(`磁碟寫入驗證失敗: ${d.name} (${stored.length}/${d.bytes.length})`);
+                                        }
+                                        console.log(`✅ browser virtual FS: ${d.name} -> ${fsPath} (${stored.length} bytes, boot byte $${stored[0].toString(16).padStart(2, '0')})`);
+                                    });
+                                    finalConfigContent = buildGs2ConfigContent(configContent, game);
+                                    FS.writeFile(configPath, finalConfigContent);
+                                    const storedConfig = FS.readFile(configPath, { encoding: 'utf8' });
+                                    if (!storedConfig.includes('card = "bazfast3"') || !storedConfig.includes('slot = 7')) {
+                                        throw new Error('GS² 組態寫入驗證失敗: slot 7 bazfast3');
                                     }
-                                    console.log(`⚡ 已設定 GS² 運行速度: ${targetSpeed} (${game.name})`);
+                                    console.log('✅ 磁碟 + 組態已寫入 GS² 檔案系統');
                                 }
-                                FS.writeFile(configPath, finalConfigContent);
-                                const storedConfig = FS.readFile(configPath, { encoding: 'utf8' });
-                                if (!storedConfig.includes('card = "bazfast3"') || !storedConfig.includes('slot = 7')) {
-                                    throw new Error('GS² 組態寫入驗證失敗: slot 7 bazfast3');
-                                }
-                                console.log('✅ 磁碟 + 組態已寫入 GS² 檔案系統');
                             } catch (e) {
                                 console.error('寫入磁碟/組態失敗:', e);
                                 // Do not let GS² continue with an empty / partial

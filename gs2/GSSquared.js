@@ -85,7 +85,7 @@ if (ENVIRONMENT_IS_NODE) {
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\USER\AppData\Local\Temp\tmpliwqnsy8.js
+// include: C:\Users\USER\AppData\Local\Temp\tmps96d3cg4.js
 if (!Module["expectedDataFileDownloads"]) Module["expectedDataFileDownloads"] = 0;
 
 Module["expectedDataFileDownloads"]++;
@@ -539,71 +539,87 @@ Module["expectedDataFileDownloads"]++;
       "start": 4297320,
       "end": 4299548
     }, {
-      "filename": "/resources/shaders/gscomposite.frag.hlsl",
+      "filename": "/resources/shaders/gscomposite.frag.dxil",
       "start": 4299548,
-      "end": 4302657
+      "end": 4319096
+    }, {
+      "filename": "/resources/shaders/gscomposite.frag.hlsl",
+      "start": 4319096,
+      "end": 4322310
     }, {
       "filename": "/resources/shaders/gscomposite.frag.metal",
-      "start": 4302657,
-      "end": 4304768
+      "start": 4322310,
+      "end": 4324421
+    }, {
+      "filename": "/resources/shaders/gscomposite.frag.spv",
+      "start": 4324421,
+      "end": 4329377
+    }, {
+      "filename": "/resources/shaders/ntsc.frag.dxil",
+      "start": 4329377,
+      "end": 4336657
     }, {
       "filename": "/resources/shaders/ntsc.frag.hlsl",
-      "start": 4304768,
-      "end": 4308180
+      "start": 4336657,
+      "end": 4340167
     }, {
       "filename": "/resources/shaders/ntsc.frag.metal",
-      "start": 4308180,
-      "end": 4315357
+      "start": 4340167,
+      "end": 4347344
+    }, {
+      "filename": "/resources/shaders/ntsc.frag.spv",
+      "start": 4347344,
+      "end": 4358712
     }, {
       "filename": "/resources/sounds/.assembled.stamp",
-      "start": 4315357,
-      "end": 4315357
+      "start": 4358712,
+      "end": 4358712
     }, {
       "filename": "/resources/sounds/shugart-close.wav",
-      "start": 4315357,
-      "end": 4353707
+      "start": 4358712,
+      "end": 4397062
     }, {
       "filename": "/resources/sounds/shugart-drive.wav",
-      "start": 4353707,
-      "end": 4508793
+      "start": 4397062,
+      "end": 4552148
     }, {
       "filename": "/resources/sounds/shugart-head.wav",
-      "start": 4508793,
-      "end": 4545479
+      "start": 4552148,
+      "end": 4588834
     }, {
       "filename": "/resources/sounds/shugart-open.wav",
-      "start": 4545479,
-      "end": 4589717
+      "start": 4588834,
+      "end": 4633072
     }, {
       "filename": "/resources/sounds/shugart-stop.wav",
-      "start": 4589717,
-      "end": 4599395
+      "start": 4633072,
+      "end": 4642750
     }, {
       "filename": "/resources/vdisk/drivers.hdv",
-      "start": 4599395,
-      "end": 5647971
+      "start": 4642750,
+      "end": 5691326
     } ],
-    "remote_package_size": 5647971
+    "remote_package_size": 5691326
   });
 })();
 
-// end include: C:\Users\USER\AppData\Local\Temp\tmpliwqnsy8.js
-// include: C:\Users\USER\AppData\Local\Temp\tmp0p4kjpqw.js
+// end include: C:\Users\USER\AppData\Local\Temp\tmps96d3cg4.js
+// include: C:\Users\USER\AppData\Local\Temp\tmpr5csylot.js
 // All the pre-js content up to here must remain later on, we need to run
 // it.
 if ((typeof ENVIRONMENT_IS_WASM_WORKER != "undefined" && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD != "undefined" && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET != "undefined" && ENVIRONMENT_IS_AUDIO_WORKLET)) Module["preRun"] = [];
 
 var necessaryPreJSTasks = Module["preRun"].slice();
 
-// end include: C:\Users\USER\AppData\Local\Temp\tmp0p4kjpqw.js
-// include: C:\Users\USER\AppData\Local\Temp\tmp5yemeu0h.js
+// end include: C:\Users\USER\AppData\Local\Temp\tmpr5csylot.js
+// include: C:\Users\USER\AppData\Local\Temp\tmpm5lf51dn.js
 if (!Module["preRun"]) throw "Module.preRun should exist because file support used it; did a pre-js delete it?";
 
 necessaryPreJSTasks.forEach(task => {
   if (Module["preRun"].indexOf(task) < 0) throw "All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?";
 });
 
-// end include: C:\Users\USER\AppData\Local\Temp\tmp5yemeu0h.js
+// end include: C:\Users\USER\AppData\Local\Temp\tmpm5lf51dn.js
 var arguments_ = [];
 
 var thisProgram = "./this.program";
@@ -10207,12 +10223,12 @@ function checkIncomingModuleAPI() {
 }
 
 var ASM_CONSTS = {
-  559028: $0 => {
+  563828: $0 => {
     if (window.gssquaredSetStatus) {
       window.gssquaredSetStatus(UTF8ToString($0));
     }
   },
-  559112: () => {
+  563912: () => {
     var c = document.querySelector("#canvas");
     if (c) {
       c.style.aspectRatio = "1288 / 928";
@@ -10223,17 +10239,17 @@ var ASM_CONSTS = {
       var _forceReflow = c.offsetWidth;
     }
   },
-  559382: () => {
+  564182: () => {
     if (window.gssquaredConfirmQuit) {
       window.gssquaredConfirmQuit();
     }
   },
-  559454: () => {
+  564254: () => {
     if (window.gssquaredPrepareCanvasForRestart) {
       window.gssquaredPrepareCanvasForRestart();
     }
   },
-  559550: () => {
+  564350: () => {
     window.dispatchEvent(new Event("resize"));
     setTimeout(function() {
       window.dispatchEvent(new Event("resize"));
@@ -10245,15 +10261,15 @@ var ASM_CONSTS = {
       window.dispatchEvent(new Event("resize"));
     }, 200);
   },
-  559827: ($0, $1) => {
+  564627: ($0, $1) => {
     if (typeof window.__gs2OnPutDone === "function") {
       window.__gs2OnPutDone($0, UTF8ToString($1));
     }
   },
-  559929: () => {
+  564729: () => {
     window.dispatchEvent(new Event("resize"));
   },
-  559976: $0 => {
+  564776: $0 => {
     var want = $0 !== 0;
     window.gssquaredPointerLockPending = want;
     if (!want && document.pointerLockElement) {
@@ -10265,7 +10281,7 @@ var ASM_CONSTS = {
       } catch (e) {}
     }
   },
-  560335: $0 => {
+  565135: $0 => {
     var str = UTF8ToString($0) + "\n\n" + "Abort/Retry/Ignore/AlwaysIgnore? [ariA] :";
     var reply = window.prompt(str, "i");
     if (reply === null) {
@@ -10273,7 +10289,7 @@ var ASM_CONSTS = {
     }
     return reply.length === 1 ? reply.charCodeAt(0) : -1;
   },
-  560550: $0 => {
+  565350: $0 => {
     var parms = new URLSearchParams(window.location.search);
     for (const [key, value] of parms) {
       if (key.startsWith("SDL_")) {
@@ -10287,7 +10303,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  560857: () => {
+  565657: () => {
     if (typeof (AudioContext) !== "undefined") {
       return true;
     } else if (typeof (webkitAudioContext) !== "undefined") {
@@ -10295,7 +10311,7 @@ var ASM_CONSTS = {
     }
     return false;
   },
-  561004: () => {
+  565804: () => {
     if ((typeof (navigator.mediaDevices) !== "undefined") && (typeof (navigator.mediaDevices.getUserMedia) !== "undefined")) {
       return true;
     } else if (typeof (navigator.webkitGetUserMedia) !== "undefined") {
@@ -10303,7 +10319,7 @@ var ASM_CONSTS = {
     }
     return false;
   },
-  561238: $0 => {
+  566038: $0 => {
     if (typeof (Module["SDL3"]) === "undefined") {
       Module["SDL3"] = {};
     }
@@ -10327,8 +10343,8 @@ var ASM_CONSTS = {
     }
     return (SDL3.audioContext !== undefined);
   },
-  561801: () => Module["SDL3"].audioContext.sampleRate,
-  561852: ($0, $1, $2, $3) => {
+  566601: () => Module["SDL3"].audioContext.sampleRate,
+  566652: ($0, $1, $2, $3) => {
     var SDL3 = Module["SDL3"];
     var have_microphone = function(stream) {
       if (SDL3.audio_recording.silenceTimer !== undefined) {
@@ -10370,7 +10386,7 @@ var ASM_CONSTS = {
       }, have_microphone, no_microphone);
     }
   },
-  563693: ($0, $1, $2, $3) => {
+  568493: ($0, $1, $2, $3) => {
     var SDL3 = Module["SDL3"];
     SDL3.audio_playback.scriptProcessorNode = SDL3.audioContext["createScriptProcessor"]($1, 0, $0);
     SDL3.audio_playback.scriptProcessorNode["onaudioprocess"] = function(e) {
@@ -10402,7 +10418,7 @@ var ASM_CONSTS = {
       SDL3.audio_playback.silenceTimer = setInterval(silence_callback, ($1 / SDL3.audioContext.sampleRate) * 1e3);
     }
   },
-  565009: $0 => {
+  569809: $0 => {
     var SDL3 = Module["SDL3"];
     if ($0) {
       if (SDL3.audio_recording.silenceTimer !== undefined) {
@@ -10436,7 +10452,7 @@ var ASM_CONSTS = {
       SDL3.audioContext = undefined;
     }
   },
-  566165: ($0, $1) => {
+  570965: ($0, $1) => {
     var buf = $0 >>> 2;
     var SDL3 = Module["SDL3"];
     var numChannels = SDL3.audio_playback.currentPlaybackBuffer["numberOfChannels"];
@@ -10450,7 +10466,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  566680: ($0, $1) => {
+  571480: ($0, $1) => {
     var SDL3 = Module["SDL3"];
     var numChannels = SDL3.audio_recording.currentRecordingBuffer.numberOfChannels;
     for (var c = 0; c < numChannels; ++c) {
@@ -10469,14 +10485,14 @@ var ASM_CONSTS = {
       }
     }
   },
-  567307: () => {
+  572107: () => {
     if (typeof (Module["SDL3"]) === "undefined") {
       Module["SDL3"] = {};
     }
     Module["SDL3"].camera = {};
   },
-  567408: () => (navigator.mediaDevices === undefined) ? 0 : 1,
-  567467: ($0, $1, $2, $3, $4, $5, $6) => {
+  572208: () => (navigator.mediaDevices === undefined) ? 0 : 1,
+  572267: ($0, $1, $2, $3, $4, $5, $6) => {
     const device = $0;
     const w = $1;
     const h = $2;
@@ -10550,7 +10566,7 @@ var ASM_CONSTS = {
       dynCall("iiiiii", outcome, [ device, 0, 0, 0, 0 ]);
     });
   },
-  569758: () => {
+  574558: () => {
     const SDL3 = Module["SDL3"];
     if ((typeof (SDL3) === "undefined") || (typeof (SDL3.camera) === "undefined") || (typeof (SDL3.camera.stream) === "undefined")) {
       return;
@@ -10558,7 +10574,7 @@ var ASM_CONSTS = {
     SDL3.camera.stream.getTracks().forEach(track => track.stop());
     SDL3.camera = {};
   },
-  570009: ($0, $1, $2) => {
+  574809: ($0, $1, $2) => {
     const w = $0;
     const h = $1;
     const rgba = $2;
@@ -10571,12 +10587,12 @@ var ASM_CONSTS = {
     (growMemViews(), HEAPU8).set(imgrgba, rgba);
     return 1;
   },
-  570387: () => {
+  575187: () => {
     if (typeof (Module["SDL3"]) !== "undefined") {
       Module["SDL3"].camera = undefined;
     }
   },
-  570474: ($0, $1, $2, $3) => {
+  575274: ($0, $1, $2, $3) => {
     var w = $0;
     var h = $1;
     var pixels = $2;
@@ -10635,7 +10651,7 @@ var ASM_CONSTS = {
     }
     SDL3.ctx.putImageData(SDL3.image, 0, 0);
   },
-  571705: () => {
+  576505: () => {
     if (!Module["SDL3"]) {
       Module["SDL3"] = {};
     }
@@ -10664,7 +10680,7 @@ var ASM_CONSTS = {
       }
     });
   },
-  572439: ($0, $1, $2, $3, $4) => {
+  577239: ($0, $1, $2, $3, $4) => {
     var w = $0;
     var h = $1;
     var hot_x = $2;
@@ -10685,20 +10701,20 @@ var ASM_CONSTS = {
     stringToUTF8(url, urlBuf, url.length + 1);
     return urlBuf;
   },
-  573097: $0 => {
+  577897: $0 => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = UTF8ToString($0);
     }
   },
-  573180: () => {
+  577980: () => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = "none";
     }
   },
-  573249: () => Module["SDL3"]["mouse_x"],
-  573287: () => Module["SDL3"]["mouse_y"],
-  573325: $0 => Module["SDL3"]["mouse_buttons"][$0],
-  573373: $0 => {
+  578049: () => Module["SDL3"]["mouse_x"],
+  578087: () => Module["SDL3"]["mouse_y"],
+  578125: $0 => Module["SDL3"]["mouse_buttons"][$0],
+  578173: $0 => {
     var target = document;
     if (target) {
       target.sdlEventHandlerMouseButtonUpGlobal = function(event) {
@@ -10712,7 +10728,7 @@ var ASM_CONSTS = {
       target.addEventListener("pointerup", target.sdlEventHandlerMouseButtonUpGlobal);
     }
   },
-  573716: $0 => {
+  578516: $0 => {
     if (typeof (Module["SDL3"]) === "undefined") {
       Module["SDL3"] = {};
     }
@@ -10752,7 +10768,7 @@ var ASM_CONSTS = {
       };
     }
   },
-  574703: $0 => {
+  579503: $0 => {
     var id = UTF8ToString($0);
     try {
       var canvas = document.querySelector(id);
@@ -10762,14 +10778,14 @@ var ASM_CONSTS = {
     } catch (e) {}
     return false;
   },
-  574869: () => {
+  579669: () => {
     var target = document;
     if (target) {
       target.removeEventListener("pointerup", target.sdlEventHandlerMouseButtonUpGlobal);
       target.sdlEventHandlerMouseButtonUpGlobal = undefined;
     }
   },
-  575051: ($0, $1) => {
+  579851: ($0, $1) => {
     var target = document.querySelector(UTF8ToString($1));
     if (target) {
       var SDL3 = Module["SDL3"];
@@ -10807,7 +10823,7 @@ var ASM_CONSTS = {
       target.addEventListener("pointerup", target.sdlEventHandlerPointerGeneric);
     }
   },
-  576385: ($0, $1, $2) => {
+  581185: ($0, $1, $2) => {
     var target = document.querySelector(UTF8ToString($1));
     if (target) {
       var data = $0;
@@ -10875,7 +10891,7 @@ var ASM_CONSTS = {
       target.addEventListener("dragleave", SDL3.eventHandlerDropDragend);
     }
   },
-  578538: $0 => {
+  583338: $0 => {
     var target = document.querySelector(UTF8ToString($0));
     if (target) {
       var SDL3 = Module["SDL3"];
@@ -10891,7 +10907,7 @@ var ASM_CONSTS = {
       SDL3.eventHandlerDropDragend = undefined;
     }
   },
-  579368: $0 => {
+  584168: $0 => {
     var target = document.querySelector(UTF8ToString($0));
     if (target) {
       target.removeEventListener("pointerenter", target.sdlEventHandlerPointerEnter);
@@ -10906,7 +10922,7 @@ var ASM_CONSTS = {
       target.sdlEventHandlerPointerGeneric = undefined;
     }
   },
-  580102: () => {
+  584902: () => {
     if (!window.matchMedia) {
       return -1;
     }
@@ -10918,7 +10934,7 @@ var ASM_CONSTS = {
     }
     return -1;
   },
-  580311: () => {
+  585111: () => {
     if (typeof (Module["SDL3"]) !== "undefined") {
       var SDL3 = Module["SDL3"];
       SDL3.themeChangedMatchMedia.removeEventListener("change", SDL3.eventHandlerThemeChanged);
@@ -10926,17 +10942,17 @@ var ASM_CONSTS = {
       SDL3.eventHandlerThemeChanged = undefined;
     }
   },
-  580564: () => window.innerWidth,
-  580594: () => window.innerHeight,
-  580625: $0 => {
+  585364: () => window.innerWidth,
+  585394: () => window.innerHeight,
+  585425: $0 => {
     Module["requestFullscreen"] = function(lockPointer, resizeCanvas) {
       _requestFullscreenThroughSDL($0);
     };
   },
-  580734: () => {
+  585534: () => {
     Module["requestFullscreen"] = function(lockPointer, resizeCanvas) {};
   },
-  580808: () => {
+  585608: () => {
     if (window.matchMedia) {
       if (typeof (Module["SDL3"]) === "undefined") {
         Module["SDL3"] = {};
@@ -10949,7 +10965,7 @@ var ASM_CONSTS = {
       SDL3.themeChangedMatchMedia.addEventListener("change", SDL3.eventHandlerThemeChanged);
     }
   },
-  581199: ($0, $1, $2, $3, $4) => {
+  585999: ($0, $1, $2, $3, $4) => {
     var title = UTF8ToString($0);
     var message = UTF8ToString($1);
     var background = UTF8ToString($2);
@@ -10969,7 +10985,7 @@ var ASM_CONSTS = {
     dialog.append(p);
     dialog.showModal();
   },
-  581740: ($0, $1, $2, $3, $4, $5, $6, $7) => {
+  586540: ($0, $1, $2, $3, $4, $5, $6, $7) => {
     var dialog_id = UTF8ToString($0);
     var text = UTF8ToString($1);
     var responseId = $2;
@@ -11010,7 +11026,7 @@ var ASM_CONSTS = {
     dialog.append(button);
     return true;
   },
-  582749: $0 => {
+  587549: $0 => {
     var dialog_id = UTF8ToString($0);
     var dialog = document.getElementById(dialog_id);
     if (!dialog) {
@@ -11018,7 +11034,7 @@ var ASM_CONSTS = {
     }
     return dialog.open;
   },
-  582887: $0 => {
+  587687: $0 => {
     var dialog_id = UTF8ToString($0);
     var dialog = document.getElementById(dialog_id);
     if (!dialog) {
@@ -11030,13 +11046,13 @@ var ASM_CONSTS = {
       return 0;
     }
   },
-  583069: ($0, $1) => {
+  587869: ($0, $1) => {
     alert(UTF8ToString($0) + "\n\n" + UTF8ToString($1));
   },
-  583126: $0 => {
+  587926: $0 => {
     window.open(UTF8ToString($0), "_blank");
   },
-  583166: () => {
+  587966: () => {
     if (window.__gs2FileGestureInstalled) return;
     window.__gs2FileGestureInstalled = true;
     var canvas = (typeof Module !== "undefined" && Module["canvas"]) || document.getElementById("canvas");
@@ -11049,7 +11065,7 @@ var ASM_CONSTS = {
       }
     }, false);
   },
-  583580: ($0, $1) => {
+  588380: ($0, $1) => {
     var accept = UTF8ToString($0);
     var generation = $1;
     try {
@@ -11117,7 +11133,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  585158: ($0, $1, $2, $3) => {
+  589958: ($0, $1, $2, $3) => {
     var url = UTF8ToString($0);
     var path = UTF8ToString($1);
     var token = UTF8ToString($2);
@@ -11144,7 +11160,7 @@ var ASM_CONSTS = {
       ccall("gs2_web_put_done", null, [ "number", "number", "string" ], [ generation, 0, String(err) ]);
     });
   },
-  585834: $0 => {
+  590634: $0 => {
     var c = document.querySelector("#canvas");
     if (!c) {
       return;
@@ -11685,6 +11701,7 @@ function assignWasmImports() {
     /** @export */ invoke_iid,
     /** @export */ invoke_iif,
     /** @export */ invoke_iii,
+    /** @export */ invoke_iiif,
     /** @export */ invoke_iiifii,
     /** @export */ invoke_iiii,
     /** @export */ invoke_iiiif,
@@ -11717,12 +11734,17 @@ function assignWasmImports() {
     /** @export */ invoke_v,
     /** @export */ invoke_vi,
     /** @export */ invoke_viff,
+    /** @export */ invoke_vifffffi,
     /** @export */ invoke_vii,
     /** @export */ invoke_viif,
     /** @export */ invoke_viiffffffi,
     /** @export */ invoke_viiffffi,
     /** @export */ invoke_viifffi,
+    /** @export */ invoke_viiffii,
+    /** @export */ invoke_viififii,
+    /** @export */ invoke_viifiii,
     /** @export */ invoke_viii,
+    /** @export */ invoke_viiif,
     /** @export */ invoke_viiiffffffi,
     /** @export */ invoke_viiiffffi,
     /** @export */ invoke_viiiffi,
@@ -12034,10 +12056,10 @@ function invoke_viiiiii(index, a1, a2, a3, a4, a5, a6) {
   }
 }
 
-function invoke_viij(index, a1, a2, a3) {
+function invoke_iiiiiiii(index, a1, a2, a3, a4, a5, a6, a7) {
   var sp = stackSave();
   try {
-    getWasmTableEntry(index)(a1, a2, a3);
+    return getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -12045,10 +12067,10 @@ function invoke_viij(index, a1, a2, a3) {
   }
 }
 
-function invoke_iiiiiiii(index, a1, a2, a3, a4, a5, a6, a7) {
+function invoke_viij(index, a1, a2, a3) {
   var sp = stackSave();
   try {
-    return getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
+    getWasmTableEntry(index)(a1, a2, a3);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -12071,6 +12093,61 @@ function invoke_iiiif(index, a1, a2, a3, a4) {
   var sp = stackSave();
   try {
     return getWasmTableEntry(index)(a1, a2, a3, a4);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiif(index, a1, a2, a3, a4) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viifiii(index, a1, a2, a3, a4, a5, a6) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiffii(index, a1, a2, a3, a4, a5, a6) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viififii(index, a1, a2, a3, a4, a5, a6, a7) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_vifffffi(index, a1, a2, a3, a4, a5, a6, a7) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -12105,6 +12182,28 @@ function invoke_iiij(index, a1, a2, a3) {
   var sp = stackSave();
   try {
     return getWasmTableEntry(index)(a1, a2, a3);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_iiif(index, a1, a2, a3) {
+  var sp = stackSave();
+  try {
+    return getWasmTableEntry(index)(a1, a2, a3);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viji(index, a1, a2, a3) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -12178,76 +12277,10 @@ function invoke_iiifii(index, a1, a2, a3, a4, a5) {
   }
 }
 
-function invoke_iij(index, a1, a2) {
-  var sp = stackSave();
-  try {
-    return getWasmTableEntry(index)(a1, a2);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
 function invoke_iif(index, a1, a2) {
   var sp = stackSave();
   try {
     return getWasmTableEntry(index)(a1, a2);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_iid(index, a1, a2) {
-  var sp = stackSave();
-  try {
-    return getWasmTableEntry(index)(a1, a2);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_di(index, a1) {
-  var sp = stackSave();
-  try {
-    return getWasmTableEntry(index)(a1);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_viiiiiii(index, a1, a2, a3, a4, a5, a6, a7) {
-  var sp = stackSave();
-  try {
-    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_viiiiiiii(index, a1, a2, a3, a4, a5, a6, a7, a8) {
-  var sp = stackSave();
-  try {
-    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7, a8);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_viji(index, a1, a2, a3) {
-  var sp = stackSave();
-  try {
-    getWasmTableEntry(index)(a1, a2, a3);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;
@@ -12369,6 +12402,61 @@ function invoke_viiiiiiiiii(index, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10) {
   var sp = stackSave();
   try {
     getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7, a8, a9, a10);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiiiiii(index, a1, a2, a3, a4, a5, a6, a7) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_iij(index, a1, a2) {
+  var sp = stackSave();
+  try {
+    return getWasmTableEntry(index)(a1, a2);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_iid(index, a1, a2) {
+  var sp = stackSave();
+  try {
+    return getWasmTableEntry(index)(a1, a2);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_di(index, a1) {
+  var sp = stackSave();
+  try {
+    return getWasmTableEntry(index)(a1);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
+function invoke_viiiiiiii(index, a1, a2, a3, a4, a5, a6, a7, a8) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5, a6, a7, a8);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;

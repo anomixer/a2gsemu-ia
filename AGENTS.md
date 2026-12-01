@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 194 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 204 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (194 games with English/Chinese names)
+- **Game Database**: `games.js` (204 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript)
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (194 games)
+- `games.js` - Game database (204 games)
 - `package.json` - Dependencies and scripts
 
 ### GS² branch (in-repo core + disk images)
@@ -811,6 +811,29 @@ unless a regression investigation specifically requires it.
 - **v2.4 Addition: GS/OS95 (2026) & Dynamic GitHub Version Resolution (`resolveLatestDiskPath`)**:
   - Added Marc A. Golombeck / 8-Bit Shack's **GS/OS95** (`type: "special"`, total: 194 entries), a 65816 assembly Windows 95-style desktop environment for GS/OS System 6.0.4 featuring Start Menu, Explorer, Paint, Notepad, MS-DOS prompt, and built-in Solitaire, FreeCell, Hearts, Spider Solitaire, Pinball, Ski, and Minesweeper; self-booting 32 MB ProDOS `.hdv` on `s7d1` with auto-acceleration (`speed: "14.3mhz"` / MAME 16MHz).
   - Added `resolveLatestDiskPath()` and shared `prepareDisks()` in `index.html` (used by both GS² and MAME): dynamically resolves live versioned filenames at launch — reading `GSOS95-VERSION.txt` (with GitHub `contents/image` fallback) for `GS/OS95` and `releases/latest` API for `Conquer-GS`, falling back to pinned URLs on error/timeout.
+
+- **v2.5 Addition: GS² Multi-Disk Standby (`.gs2pack`) & 10 Classic Titles Added (total: 204 entries)**:
+  - **Multi-Disk `.gs2pack` Launcher (`index.html`)**:
+    - Added `buildGs2PackUstar()`, `buildGs2ConfigContent()`, and `sanitizePackDiskName()`, plus shared ZIP archive byte caching in `prepareDisks()` (so multi-disk archives like *Cryllan_Mission_2088.zip* download only once per launch).
+    - Extended `startGs2Emulator()` and `startMameEmulator()` to support `file3` (`diskSlots[2]`, including `s7d3`..`s7d8` on GS² `bazfast3`) and `standbyFiles[]`.
+    - Updated `gameCanUseSlot7()`, `gameUsesSlot7()`, `toggleGameSlot()`, and `restoreSlotPreference()` in `index.html`:
+      - 3-disk non-swapping titles (`file3`) toggle between `['s7d1', 's7d2', 's7d3']` (fast S7) and `['s7d1', 's5d1', 's5d2']` (keeping `SystemDisk.2mg` on `s7d1` while placing game disks in S5).
+      - Multi-disk swappers (`standbyFiles`, `useGs2Pack`) and `floppyOnly` titles (3+ disks, custom floppy boot sectors, and volume-colliding multi-disk swappers) stay on `S5` and hide the `💽` Slot 5/7 toggle icon.
+    - When `game.useGs2Pack` or `standbyFiles` is present, `startGs2Emulator()` packs `machine.gs2` (with 1-based `[[storage]]` slot/drive entries) and all mounted/standby disk images under `disks/` into an uncompressed POSIX ustar `/uploads/game.gs2pack` and passes `['/uploads/game.gs2pack']` to GS². Pressing **F4** and clicking any drive (e.g. `S5 D1`) opens GS²'s native `PackDiskBrowser_t` ("Disks in this pack") for live disk swapping.
+  - **10 Classic IIgs Titles Appended to `games.js`** (total: 204):
+    - **Out of This World (1992)** (`out_of_this_world`): `SystemDisk.2mg` (`s7d1`) + `Dk1.2mg` (`s7d2`, `/OOTW1`) + `Dk2.2mg` (`s7d3`, `/OOTW2`); togglable to `['s7d1', 's5d1', 's5d2']`.
+    - **Immortal, The (1990)** (`the_immortal`): `Dk1.2mg` (`s5d1`) + `standbyFiles: [Dk2.2mg]` (`floppyOnly: true`; both disks share `/DISK` vol name).
+    - **Kaboom! (1995)** (`kaboom_gs`): self-booting `KABOOM v1.02.2mg` (`s7d1`).
+    - **Bouncing Bluster II (1990)** (`bouncing_bluster_ii`): `SystemDisk.2mg` (`s7d1`) + `Dk 1.2mg` (`s7d2`, `/BB.PROGRAMS`) + `Dk 2.2mg` (`s7d3`, `/BB.DATA`); togglable to `['s7d1', 's5d1', 's5d2']`.
+    - **Space Harrier (FTA Preview, 1990)** (`space_harrier_fta`): custom boot-sector floppy `SPACE_HARRIER.2MG` (`s5d1`, `floppyOnly: true`).
+    - **Defender of the Crown / 保皇騎士 (1989)** (`defender_of_the_crown`): `Dk1.2mg` (`s5d1`) + `standbyFiles: [Dk2.2mg]` (`floppyOnly: true`; both disks share `/DOTC` vol name).
+    - **Test Drive II: The Duel (1989)** (`test_drive_ii`): `www.whatisthe2gs.apple2.org.za/.../Test_Drive_2.zip` using ROM 01 (`platform: "apple2gs"`) as a 5-disk `.gs2pack` (`Test Drive II (LoGo crack).po` on `s5d1` — standalone `SELECT.DAT` without `/PLAYDISK` prompt — plus `TD2 California.2mg` on `s5d2`, and `standbyFiles`: `TD2 European.2mg`, `TD2 Muscle Cars.2mg`, `TD2 Super Cars.2mg`; `floppyOnly: true`).
+    - **Déjà Vu: A Nightmare Comes True (1988)** (`deja_vu_gs`): `SystemDisk.2mg` (`s7d1`) + `Deja Vu.2mg` (`s7d2`).
+    - **Cryllan Mission 2088 (1989)** (`cryllan_mission_2088`): 4-disk WOZ2 `.gs2pack` from `wozaday_2088_The_Cryllan_Mission_IIgs` (`Disk 1 System` `s5d1` + `Disk 2 Program` `s5d2` + `standbyFiles: [Disk 3 Indoors, Disk 4 Outdoors]`, `floppyOnly: true`).
+    - **Spirit of Excalibur (1991)** (`spirit_of_excalibur`): `Dk1` (`s5d1`) + `Dk2` (`s5d2`) + `standbyFiles: [Dk3]` (`floppyOnly: true`, `.gs2pack`).
+  - **GS² `v1.1.2111` Core Update & OSD Status Fix**:
+    - Rebuilt `gs2/GSSquared.{js,wasm,data}` from `c:\dev\gssquared` (`1191ecfd`, merged `upstream/main` at `aa80828e`), fixing `Floppy35_woz.cpp`: `case 0x1001:` → `case 0b1001:` (`CONT35 $03` resetDiskSwitched) and `disk_switched = (clock && clock->get_vid_cycles() > 0);` in `mount()` so runtime F4 `.gs2pack` swaps on S5 3.5" drives are detected by ROM 03 / ProDOS / GS/OS.
+    - Updated `onGs2Ready()` in `index.html` to clear `gs2Launching = false` once the emulator boots so subsequent in-session `EVENT_SHOW_MESSAGE` notifications (e.g., `"Display Engine Set to RGB"`) fade via GS²'s on-canvas `StatusMessage` without re-opening `#loadingTip`.
 
 ---
 
