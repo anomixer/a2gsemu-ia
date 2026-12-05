@@ -1867,7 +1867,10 @@
                 const gameDetails = document.getElementById('gameDetails');
                 if (gameDetails) {
                     const packDiskItems = [];
-                    const diskLabel = (p) => decodeURIComponent(String(p || '').split('/').pop().split('?')[0]);
+                    const diskLabel = (p) => {
+                        const { path: cleanPath, hintName } = parseDiskPath(p);
+                        return hintName || decodeURIComponent(cleanPath.split('/').pop().split('?')[0]);
+                    };
                     const hasPack = Boolean(game.useGs2Pack || (Array.isArray(game.standbyFiles) && game.standbyFiles.length > 0));
                     if (hasPack) {
                         const slots = Array.isArray(game.diskSlots) ? game.diskSlots : ['s5d1', 's5d2'];
@@ -1944,7 +1947,7 @@
             // 判斷是否為高速/高效能需求遊戲（預設 16MHz）
             function isFastGame(game) {
                 if (!game) return false;
-                if (game.speed === '14.3mhz' || game.speed === '16mhz') return true;
+                if (game.speed === '14.3mhz' || game.speed === '16mhz' || game.speed === 'ludicrous') return true;
                 const name = (game.name || '').toLowerCase();
                 const id = (game.id || '').toLowerCase();
                 if (name.includes('space ace') || name.includes("dragon's lair") || name.includes('doom') || name.includes('silky') || name.includes('alter ego') || name.includes('wolfenstein') || name.includes('galaga') || name.includes('grand theft apple') || name.includes("ghosts'n goblins") || name.includes('pole position') || name.includes('gs/os95')) return true;
@@ -2614,7 +2617,17 @@
             // ===== GS² (GSSquared) 引擎啟動 =====
 
             function baseName(p) {
-                return (p || '').split('/').pop() || (p || '');
+                return (p || '').split('#')[0].split('/').pop() || (p || '');
+            }
+
+            // Strip optional #filename hint used for query-based download URLs (e.g. download.php?f=jeu#disk.2mg)
+            function parseDiskPath(rawPath) {
+                if (typeof rawPath !== 'string') return { path: '', hintName: null };
+                const hashIdx = rawPath.indexOf('#');
+                if (hashIdx === -1) return { path: rawPath, hintName: null };
+                const path = rawPath.slice(0, hashIdx);
+                const hintName = rawPath.slice(hashIdx + 1).trim();
+                return { path, hintName: hintName ? decodeURIComponent(hintName) : null };
             }
 
             function showLoadStatus(text) {
@@ -3027,14 +3040,15 @@
 
                     // 1. 組裝磁碟清單（同 GS² 解析方式：支援 .zip 內嵌映像自動抽取）
                     const disks = [];
-                    const pushDisk = (path, label) => {
-                        if (!path) return;
+                    const pushDisk = (rawPath, label) => {
+                        if (!rawPath) return;
+                        const { path, hintName } = parseDiskPath(rawPath);
                         const archiveMatch = typeof path === 'string' && /^(.*\.zip)\/(.+)$/i.exec(path);
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
                         disks.push({
                             label,
                             sourcePath,
-                            name: archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)),
+                            name: hintName || (archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path))),
                             url: buildFileUrl(game.id, sourcePath),
                             archiveEntry: archiveMatch ? decodeURIComponent(archiveMatch[2]) : null
                         });
@@ -3245,11 +3259,12 @@
                     // 1. 組裝磁碟清單（IIgs slot 對應：slot 5 = 3.5" 800K, slot 6 = 5.25" 140K, slot 7 = 硬碟）
                     const disks = [];
                     const usedPackNames = new Set();
-                    const pushDisk = (slot, drive, path, standby = false) => {
-                        if (!path) return;
+                    const pushDisk = (slot, drive, rawPath, standby = false) => {
+                        if (!rawPath) return;
+                        const { path, hintName } = parseDiskPath(rawPath);
                         const archiveMatch = typeof path === 'string' && /^(.*\.zip)\/(.+)$/i.exec(path);
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
-                        const name = archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path));
+                        const name = hintName || (archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)));
                         disks.push({
                             slot,
                             drive,

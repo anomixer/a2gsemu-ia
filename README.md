@@ -17,7 +17,7 @@
 ## ✨ 特色功能
 
 - ⚡ **雙核心切換架構 Dual-Kernel (GS² + MAME)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 MAME / GS² 品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速）。核心設定自動以 localStorage 與 URL 參數持久化！
-- 🎯 **204款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
+- 🎯 **210款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
 - 📱 **響應式設計 & 雙側滑動抽屜** - 支援桌面和行動裝置；全新設計的左右側邊欄抽屜佈局，支援滑鼠拖曳調整寬度、桌面小螢幕（寬度 < 1200px）自動收合優化
 - 🔍 **畫面比例切換** - 右上方控制列新增「切到原生模式1x / 切到縮放適應」一鍵切換，支援設定記憶持久化與完美的 RWD 比例縮放
@@ -40,7 +40,7 @@
 #### ⚡ 雙核心版 (`main` 分支 / GS² 預設 + MAME 可切換 / 極推薦)
 - 🚀 **預設 GS² 核心**：
   - 核心檔案僅 ~5MB wasm + ~3MB data，啟動快如閃電，資源佔用極低。
-  - **14.3MHz 自動超頻加速**：針對 GS/OS95、Grand Theft Apple、Pole Position、Ghosts'n Goblins GS、Galaga GS、Wolfenstein 3D、DOOM IIgs、SilkyGS、Alter Ego、Space Ace 系列、Dragon's Lair 系列等高需求作品，開機自動啟用 14.3MHz 高速運行。
+  - **14.3MHz / Ludicrous 自動超頻加速**：針對 *XT/GS* 自動啟用 GS² `Ludicrous`（自校準 N×14.3MHz，超越 14MHz / MAME 16MHz），並針對 GS/OS95、Grand Theft Apple、Pole Position、Ghosts'n Goblins GS、Galaga GS、Wolfenstein 3D、DOOM IIgs、SilkyGS、猴島小英雄 Remix、創世紀6 Remix、Alter Ego、Space Ace 系列、Dragon's Lair 系列等高需求作品，開機自動啟用 14.3MHz 高速運行。
   - **S7 硬碟極速載入**：超過 90% 遊戲最佳化為 Slot 7 SmartPort 硬碟開機，讀寫流暢。
   - **`.gs2pack` 多片待命與即時換片**：針對 *Test Drive II*（5 片）、*Cryllan Mission 2088*（4 片）、*Spirit of Excalibur*（3 片）、*保皇騎士 (Defender of the Crown)*（2 片）與 *The Immortal*（2 片）等多磁片換片遊戲，瀏覽器即時封裝 `.gs2pack` (ustar) 套件並將所有待命磁片置入 `disks/`；遊戲要求換片時按 **F4**（或點標題旁堆疊磁片圖示）再點兩下磁碟機（如 `S5 D1`）即可開啟待命清單換片（GS² `v1.1.2111` 核心已修復 S5 3.5" 軟碟動態換片偵測）。
   - **直接支援 WOZ / 2MG / PO**：原生磁碟映像掛載。
@@ -211,7 +211,7 @@ a2gsemu-ia/
 ├── 📄 核心檔案
 │   ├── index.html              # 主應用程式 (完整功能)
 │   ├── server.js               # Node.js 後端伺服器 (代理服務)
-│   ├── games.js               # 遊戲資料庫 (204 款遊戲)
+│   ├── games.js               # 遊戲資料庫 (210 款遊戲)
 │   └── package.json           # 專案配置與依賴
 │
 ├── 🎮 GS² 核心 (`main` 分支)
@@ -226,9 +226,10 @@ a2gsemu-ia/
 │   └── loader.js              # Emularity 載入器（MAME/Emularity）
 │   (MAME 核心與 BIOS 透過 /proxy/ 代理自 Internet Archive 載入，不自帶於 repo)
 │
-├── 💾 硬碟映像
+├── 💾 硬碟映像與本機縮圖
 │   ├── roms/GSOS601.zip       # 壓縮後的 ProDOS 硬碟映像（載入時解壓）
-│   └── roms/SpaceAce2.po      # GS² 可用的遊戲硬碟映像
+│   ├── roms/SystemDisk.2mg    # ProDOS / GS/OS 系統開機磁碟
+│   └── screenshots/           # 本機託管的遊戲縮圖（Double Dragon II、Combat Chess、Monkey Island、Ultima VI、XT/GS、Flashback）
 │
 ├── ☁️ Cloudflare Pages (根目錄)
 │   ├── functions/proxy/[[path]].js  # Pages Functions 代理服務
@@ -276,7 +277,7 @@ a2gsemu-ia/
 #### 🎯 主要檔案
 - **`index.html`** - 主應用程式，搭配代理後端提供完整功能
 - **`server.js`** - Node.js 後端伺服器，提供 `/proxy/*` 代理服務和完整功能
-- **`games.js`** - 遊戲資料庫，包含 204 款遊戲的完整資訊
+- **`games.js`** - 遊戲資料庫，包含 210 款遊戲的完整資訊
 - **簡易版 (無後端)** - 位於獨立的 `OneHtmlFile` 分支，純靜態部署
 
 #### 🔧 技術檔案

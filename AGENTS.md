@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 204 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 210 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (204 games with English/Chinese names)
+- **Game Database**: `games.js` (210 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript)
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (204 games)
+- `games.js` - Game database (210 games)
 - `package.json` - Dependencies and scripts
 
 ### GS² branch (in-repo core + disk images)
@@ -809,7 +809,7 @@ unless a regression investigation specifically requires it.
     - **Rick Dangerous (2019)** (`危險瑞克`): Jason Andersen's `xrick2gs` port; self-booting `xrick800k.po` (`s7d1`).
 
 - **v2.4 Addition: GS/OS95 (2026) & Dynamic GitHub Version Resolution (`resolveLatestDiskPath`)**:
-  - Added Marc A. Golombeck / 8-Bit Shack's **GS/OS95** (`type: "special"`, total: 194 entries), a 65816 assembly Windows 95-style desktop environment for GS/OS System 6.0.4 featuring Start Menu, Explorer, Paint, Notepad, MS-DOS prompt, and built-in Solitaire, FreeCell, Hearts, Spider Solitaire, Pinball, Ski, and Minesweeper; self-booting 32 MB ProDOS `.hdv` on `s7d1` with auto-acceleration (`speed: "14.3mhz"` / MAME 16MHz).
+  - Added Marc A. Golombeck / 8-Bit Shack's **GS/OS95** (`type: "tool"`, total: 194 entries), a 65816 assembly Windows 95-style desktop environment for GS/OS System 6.0.4 featuring Start Menu, Explorer, Paint, Notepad, MS-DOS prompt, and built-in Solitaire, FreeCell, Hearts, Spider Solitaire, Pinball, Ski, and Minesweeper; self-booting 32 MB ProDOS `.hdv` on `s7d1` with auto-acceleration (`speed: "14.3mhz"` / MAME 16MHz).
   - Added `resolveLatestDiskPath()` and shared `prepareDisks()` in `index.html` (used by both GS² and MAME): dynamically resolves live versioned filenames at launch — reading `GSOS95-VERSION.txt` (with GitHub `contents/image` fallback) for `GS/OS95` and `releases/latest` API for `Conquer-GS`, falling back to pinned URLs on error/timeout.
 
 - **v2.5 Addition: GS² Multi-Disk Standby (`.gs2pack`) & 10 Classic Titles Added (total: 204 entries)**:
@@ -834,6 +834,20 @@ unless a regression investigation specifically requires it.
   - **GS² `v1.1.2111` Core Update & OSD Status Fix**:
     - Rebuilt `gs2/GSSquared.{js,wasm,data}` from `c:\dev\gssquared` (`1191ecfd`, merged `upstream/main` at `aa80828e`), fixing `Floppy35_woz.cpp`: `case 0x1001:` → `case 0b1001:` (`CONT35 $03` resetDiskSwitched) and `disk_switched = (clock && clock->get_vid_cycles() > 0);` in `mount()` so runtime F4 `.gs2pack` swaps on S5 3.5" drives are detected by ROM 03 / ProDOS / GS/OS.
     - Updated `onGs2Ready()` in `index.html` to clear `gs2Launching = false` once the emulator boots so subsequent in-session `EVENT_SHOW_MESSAGE` notifications (e.g., `"Display Engine Set to RGB"`) fade via GS²'s on-canvas `StatusMessage` without re-opening `#loadingTip`.
+
+- **v2.6 Addition: 5 Apple IIGS Volume II Releases from Ballmerpeak (`cshepherd`, total: 209 entries)**:
+  - Added all 5 2026 releases from `https://ballmerpeak.org/` with local screenshots stored under `screenshots/`:
+    - **Double Dragon II (Demo)** (`double_dragon_ii`, `/ddiigs/ddiigs.po`, 2.81 MB, `s7d1`, `/screenshots/double_dragon_ii.png`).
+    - **Combat Chess** (`combat_chess`, `/combatchess/combatchess.po`, 800 KB, `s7d1`, `/screenshots/combat_chess.png`).
+    - **Secret of Monkey Island, The (Remix)** (`secret_of_monkey_island`, `/monkey/monkey.po`, 32 MB, `s7d1`, `speed: "14.3mhz"`, `/screenshots/secret_of_monkey_island.jpg`).
+    - **Ultima VI: The False Prophet (Remix)** (`ultima_vi`, `/roms/SystemDisk.2mg` on `s7d1` + `/ultima6/ultima6.po` 8 MB on `s7d2`, `speed: "14.3mhz"`, `/screenshots/ultima_vi.jpg`). Note: `ultima6.po` lacks root `PRODOS` (boots GS/OS `ULTIMA6` via SystemDisk); optional 169 MB HFS `u6speech.hdv` is omitted to stay within Cloudflare Workers' 128 MB buffer limit.
+    - **XT/GS (PC XT Emulator v1.1)** (`xtgs`, `type: "tool"`, `/xtgs/xtgs.po`, 16 MB, `s7d1`, `speed: "ludicrous"`, `/screenshots/xtgs.png`).
+  - **Ludicrous Speed Support**: Updated `isFastGame()` in `index.html` to recognize `game.speed === 'ludicrous'` (mapping MAME fallback to `16MHz` while GS² runs `speed = "ludicrous"` auto-calibrated `N × 14.3MHz` above 14MHz).
+  - **Metadata Polish**: Added a compact Mixnmojo Dial-A-Pirate code-wheel link (`點這裡` / `Click here` → `https://funzone.mixnmojo.com/MI1Wheel/`) in `secret_of_monkey_island`, kept `Battle Chess` `nameCh` as `"戰鬥西洋棋"` and named `Combat Chess` `"戰棋"`, and categorized both `GS/OS95` and `XT/GS` under `type: "tool"`.
+
+- **v2.7 Addition: Flashback IIgs (2026) & URL Filename Hint Support (total: 210 entries)**:
+  - Added Eric Donadieu's **Flashback: The Quest for Identity** (`flashback`, `/roms/SystemDisk.2mg` on `s7d1` + `https://ericdonadieu.fr/flashback/download.php?f=jeu#FLASHBACK-FINAL.2mg` 32 MB on `s7d2`, native 2.8 MHz ROM 3, `/screenshots/flashback.png`).
+  - Added `parseDiskPath()` in `index.html` (stripping optional `#filename` hints before `buildFileUrl()` proxy encoding while preserving the `.2mg` filename for GS² `identify_media()` and MAME `isBlockImage()`).
 
 ---
 

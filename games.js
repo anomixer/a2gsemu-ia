@@ -2896,7 +2896,7 @@ window.games = [
     "file": "https://raw.githubusercontent.com/8-Bit-Shack/gsos95/main/image/GSOS95_v2163_System.hdv",
     "name": "GS/OS95",
     "year": "2026",
-    "type": "special",
+    "type": "tool",
     "desc": "GS/OS95 is Marc A. Golombeck's (8-Bit Shack) astonishing 2026 Windows 95-inspired desktop environment written in over 110,000 lines of native 65816 assembly for the Apple IIgs (running on GS/OS System 6.0.4). Developed and tested with GSSquared (ROM 3), it transforms the Apple IIgs into a 1995 PC desktop complete with a Start menu, taskbar, Explorer with folder trees, Recycle Bin, system-wide theme extension, MS-DOS prompt, Paint, Notepad, ShrinkIt archive extraction, and classic built-in games including Solitaire, FreeCell (Microsoft deals #1–32000), Hearts, Spider Solitaire, Pinball (with 8.8 fixed-point physics), a SkiFree-style ski game, and Minesweeper! Boots directly from the 32 MB ProDOS hard drive image (auto-resolves the latest GitHub build via GSOS95-VERSION.txt).",
     "descCh": "《GS/OS95 (Win95 桌面系統)》是由 Marc A. Golombeck (8-Bit Shack) 於 2026 年以超過 11 萬行純 65816 組合語言為 Apple IIgs 打造的夢幻級 Windows 95 風格桌面環境（基於 GS/OS 6.0.4），並專為 GS² 核心調校測試！系統具備完整的開始功能表、工作列、檔案總管（Explorer）、資源回收筒、MS-DOS 命令提示字元、小畫家、記事本與 ShrinkIt 解壓工具，更直接內建了經典「接龍 (Solitaire)」、「新接龍 (FreeCell)」、「傷心小棧 (Hearts)」、「連環新接龍」、「立體彈珠台 (Pinball)」、「滑雪 (Ski)」與「踩地雷」等豐富小遊戲！採 32 MB ProDOS 自開機硬碟映像（支援啟動時自動偵測 GitHub 最新版本）。",
     "developer": "Marc A. Golombeck (8-Bit Shack)",
@@ -3088,12 +3088,110 @@ window.games = [
     "nameCh": "圓桌武士1",
     "diskSlots": ["s5d1", "s5d2"],
     "floppyOnly": true
+  },
+  {
+    "id": "double_dragon_ii",
+    "emu": "apple2gs",
+    "file": "https://ballmerpeak.org/ddiigs/ddiigs.po",
+    "name": "Double Dragon II (Demo)",
+    "year": "2026",
+    "type": "game",
+    "desc": "Double Dragon II (Single Level Demo, 2026) is a native 65816 Apple IIgs recreation of the classic NES beat-'em-up by cshepherd. Hand-assembled without GTE, it features custom palette-locked Super Hi-Res artwork, VGM-to-MOD music playback, two-player co-op support (Control-J enables P2 joystick), and SNES MAX controller support (Control-N).",
+    "descCh": "《雙截龍2 (試玩版)》(Double Dragon II Single Level Demo) 是開發者 cshepherd 於 2026 年以純 65816 組合語言打造的 Apple IIgs 原創重製單關卡 Demo（取自 NES 版風格）！採用鎖定調色盤的精細 Super Hi-Res 繪圖與 VGM 轉 MOD 配樂，並支援雙人協力（`Ctrl-J` 切換 P2 搖桿、`Ctrl-N` 切換 SNES MAX 控制器）。",
+    "developer": "cshepherd",
+    "publisher": "Ballmerpeak",
+    "screenshot": "/screenshots/double_dragon_ii.png",
+    "nameCh": "雙截龍2 (試玩版)",
+    "diskSlots": ["s7d1"]
+  },
+  {
+    "id": "combat_chess",
+    "emu": "apple2gs",
+    "file": "https://ballmerpeak.org/combatchess/combatchess.po",
+    "name": "Combat Chess",
+    "year": "2026",
+    "type": "game",
+    "desc": "Combat Chess (2026) by cshepherd is a faithful 65816 Merlin32 port of Avalon Hill's 1984 Atari 8-bit tactical board/action game to the Apple IIgs. Every board and unit matches the original, with Atari POKEY audio recreated using Ensoniq squarewave samples and bonus Uthernet II network play support (press N on the title screen).",
+    "descCh": "《戰棋》(Combat Chess) 是 cshepherd 於 2026 年以 65816 組合語言完整移植自 1984 年 Atari 800 經典戰棋動作遊戲的 Apple IIgs 版！完整重現十大地形棋盤與即時動作對決機制，將原版 POKEY 音效忠實轉化為 Ensoniq 方波取樣播放，並支援 Uthernet II 網路對戰（標題畫面按 `N`）。",
+    "developer": "cshepherd",
+    "publisher": "Ballmerpeak",
+    "screenshot": "/screenshots/combat_chess.png",
+    "nameCh": "戰棋",
+    "diskSlots": ["s7d1"]
+  },
+  {
+    "id": "secret_of_monkey_island",
+    "emu": "apple2gs",
+    "file": "https://ballmerpeak.org/monkey/monkey.po",
+    "name": "Secret of Monkey Island, The (Remix)",
+    "year": "2026",
+    "type": "game",
+    "desc": "The Secret of Monkey Island: Apple IIGS Remix Edition (2026) by cshepherd is a native 65816 SCUMM v4 port combining the Atari ST's 16-color Super Hi-Res art, disk-streamed 11KHz PC CD-ROM music played on the Ensoniq DOC, and Amiga PCM sound effects into a complete 32 MB ProDOS edition. Esc skips cutscenes, Open-Apple-5 opens Save/Load, Ctrl-S/B/E toggle sound/BGM/SFX.<br><br>🔑 <strong>Dial-A-Pirate Code Wheel:</strong> <a href=\"https://funzone.mixnmojo.com/MI1Wheel/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #64b5f6; text-decoration: underline;\">Click here</a>",
+    "descCh": "《猴島小英雄 (Remix版)》(The Secret of Monkey Island: Apple IIGS Remix Edition) 是 cshepherd 於 2026 年推出的 32 MB 原生 65816 夢幻強化移植版！融合 Atari ST 版經典 16 色畫面、PC CD-ROM 11KHz 串流音樂（由 Ensoniq 晶片演繹）與 Amiga 版 PCM 音效，完整從頭到尾可通關。支援 `Esc` 跳過過場動畫、`Open-Apple + 5` 存/讀檔、`Ctrl-S/B/E` 開關音效與音樂。<br><br>🔑 <strong>防拷密碼盤 (Dial-A-Pirate)：</strong> <a href=\"https://funzone.mixnmojo.com/MI1Wheel/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #64b5f6; text-decoration: underline;\">點這裡</a>",
+    "developer": "cshepherd",
+    "publisher": "Ballmerpeak",
+    "screenshot": "/screenshots/secret_of_monkey_island.jpg",
+    "nameCh": "猴島小英雄 (Remix版)",
+    "diskSlots": ["s7d1"],
+    "speed": "14.3mhz"
+  },
+  {
+    "id": "ultima_vi",
+    "emu": "apple2gs",
+    "file": "/roms/SystemDisk.2mg",
+    "file2": "https://ballmerpeak.org/ultima6/ultima6.po",
+    "name": "Ultima VI: The False Prophet (Remix)",
+    "year": "2026",
+    "type": "game",
+    "desc": "Ultima VI: The False Prophet (Apple IIGS Remix Edition, 2026) by cshepherd is a full native GS/OS port of Origin's classic RPG, uniting the rich PC-98 16-color tile palettes, Atari ST gameplay engine, and trackerized MT-32 BGM (with optional OA-N/S/V audio toggles, Control-S/R save/restore). Boots /roms/SystemDisk.2mg on S7D1; double-click ULTIMA6 inside /ULTIMA6 on S7D2 to launch!",
+    "descCh": "《創世紀6 (Remix版)》(Ultima VI: The False Prophet Remix Edition) 是 cshepherd 於 2026 年完成的原生 GS/OS 完整移植版！結合備受推崇的 PC-98 高質感調色盤圖塊、Atari ST 版完整劇情與系統，以及 MT-32 轉編曲目 BGM（遊戲中可用 `Open-Apple + N / S / V` 切換音樂/音效/語音，`Ctrl-S / Ctrl-R` 存讀檔）。註：由 `s7d1` SystemDisk 開機進入桌面後，開啟 `/ULTIMA6` 執行 `ULTIMA6` 即可遊玩！",
+    "developer": "cshepherd",
+    "publisher": "Ballmerpeak",
+    "screenshot": "/screenshots/ultima_vi.jpg",
+    "nameCh": "創世紀6 (Remix版)",
+    "diskSlots": ["s7d1", "s7d2"],
+    "speed": "14.3mhz"
+  },
+  {
+    "id": "xtgs",
+    "emu": "apple2gs",
+    "file": "https://ballmerpeak.org/xtgs/xtgs.po",
+    "name": "XT/GS (PC XT Emulator v1.1)",
+    "year": "2026",
+    "type": "tool",
+    "desc": "XT/GS v1.1 (2026) by cshepherd is a real-mode 8086/8088 IBM PC/XT and Tandy 1000 emulator for the Apple IIgs written in 65816 assembly. Features JIT Turbofan hot-path translation, FreeDOS & shared ProDOS folder booting, CGA, EGA mode 0x0D (320x200x16), Tandy 1000 3-voice Ensoniq audio, Minix 1.5 support, and SANE-accelerated 8087 FPU math. Requires >14MHz acceleration (GS² auto-launches in Ludicrous auto-calibrated N×14.3MHz mode!).",
+    "descCh": "《XT/GS (PC XT 模擬器 v1.1)》(XT/GS v1.1) 是 cshepherd 於 2026 年 12 月以純 65816 組合語言打造的 Apple IIgs 平台 IBM PC/XT 與 Tandy 1000 模擬器！內建 **JIT Turbofan** 熱點動態轉譯、FreeDOS、與 ProDOS 共享資料夾執行 `.EXE/.COM/.BAT`、CGA / EGA `320×200×16`、Tandy 三聲道 Ensoniq 音效、甚至可開機 Minix 1.5 與 8087 浮點支援。因極度仰賴超過 14MHz 的高速運算，系統已自動開啟 GS² **Ludicrous（自校準 N × 14.3MHz 極速模式）**！",
+    "developer": "cshepherd",
+    "publisher": "Ballmerpeak",
+    "screenshot": "/screenshots/xtgs.png",
+    "nameCh": "XT/GS (PC XT 模擬器)",
+    "diskSlots": ["s7d1"],
+    "speed": "ludicrous"
+  },
+  {
+    "id": "flashback",
+    "emu": "apple2gs",
+    "file": "/roms/SystemDisk.2mg",
+    "file2": "https://ericdonadieu.fr/flashback/download.php?f=jeu#FLASHBACK-FINAL.2mg",
+    "name": "Flashback: The Quest for Identity",
+    "year": "2026",
+    "type": "game",
+    "desc": "Flashback: The Quest for Identity (Apple IIgs Version, 2026) by Eric Donadieu is a ground-up 65816 assembly recreation of Delphine Software's 1992 sci-fi cinematic action-adventure classic, released with Paul Cuisset's blessing. Features rotoscoped animation, polygonal cut-scenes, Ensoniq SFX & NTP music, bilingual EN/FR launcher, and full native 2.8 MHz execution (no accelerator required). Boots /roms/SystemDisk.2mg on S7D1; double-click FLASHBACK inside /FLASHBACK on S7D2 to start! Controls: Arrows move, Shift run/operate, Space draw gun, Return use item.",
+    "descCh": "《閃回》(Flashback: The Quest for Identity Apple IIgs 版) 是法國開發者 Eric Donadieu 獲原作者 Paul Cuisset 首肯、於 2026 年底以純 65816 組合語言逐幀手寫打造的 1992 年經典科幻動作冒險移植版！忠實重現流暢動態捕捉動作、3D 多邊形過場動畫、Ensoniq 音效與 NTP 配樂，開機可選英/法雙語並以原生 **2.8 MHz**（無須加速卡）流暢運行。註：由 `s7d1` SystemDisk 開機進入桌面後，開啟 `/FLASHBACK` 執行 `FLASHBACK` 即可遊玩（方向鍵移動、`Shift` 跑/互動/攀爬、`空白鍵` 拔槍、`Enter` 使用道具）。",
+    "developer": "Eric Donadieu",
+    "publisher": "Eric Donadieu",
+    "screenshot": "/screenshots/flashback.png",
+    "nameCh": "閃回",
+    "diskSlots": ["s7d1", "s7d2"]
   }
 ];
 
 // Playback hint for demanding games: auto-acceleration for smooth gameplay.
 window.games.forEach((game) => {
-  if (game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("SilkyGS") || game.name.includes("Alter Ego") || game.name.includes("Wolfenstein") || game.name.includes("Galaga") || game.name.includes("Grand Theft Apple") || game.name.includes("Ghosts'n Goblins") || game.name.includes("Pole Position") || game.name.includes("GS/OS95")) {
+  if (game.speed === "ludicrous") {
+    game.desc += '<br><br><span class="highlight">The emulation speed will be automatically accelerated above 14MHz for smooth execution (GS²: Ludicrous N×14.3MHz / MAME: 16MHz).</span>';
+    game.descCh += '<br><br><span class="highlight">系統會自動啟用超越 14MHz 的極速運行模式以確保流暢執行（GS²: Ludicrous 自校準 N×14.3MHz、MAME: 16MHz）。</span>';
+  } else if (game.speed === "14.3mhz" || game.name.includes("Space Ace") || game.name.includes("Dragon's Lair") || game.name.includes("DOOM") || game.name.includes("SilkyGS") || game.name.includes("Alter Ego") || game.name.includes("Wolfenstein") || game.name.includes("Galaga") || game.name.includes("Grand Theft Apple") || game.name.includes("Ghosts'n Goblins") || game.name.includes("Pole Position") || game.name.includes("GS/OS95")) {
     game.speed = "14.3mhz";
     game.desc += '<br><br><span class="highlight">The emulation speed will be automatically accelerated for smooth gameplay (GS²: 14.3MHz / MAME: 16MHz).</span>';
     game.descCh += '<br><br><span class="highlight">系統會自動啟用高速運行以確保流暢體驗（GS²: 14.3MHz、MAME: 16MHz）。</span>';

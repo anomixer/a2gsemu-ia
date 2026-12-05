@@ -17,7 +17,7 @@
 ## ✨ Key Features
 
 - ⚡ **Dual-Kernel Architecture (GS² + MAME)** - Powered by default by the lightweight and blazingly fast **GS² (GSSquared)** kernel; includes intuitive top-right MAME / GS² logo switchers (active kernel in color with glow, inactive in grayscale) to switch to the classic and fully featured **MAME** kernel (with TAB config menu, F7 save/load states, and ZipGS 16MHz acceleration). Kernel preference is saved automatically via localStorage and URL parameters!
-- 🎯 **204 Selected Games** - Including classic RPGs, action, puzzle games (*Out of This World*, *The Immortal*, *Kaboom!*, *Bouncing Bluster II*, *Space Harrier FTA*, *Defender of the Crown*, *Test Drive II*, *Déjà Vu*, *Cryllan Mission 2088*, *Spirit of Excalibur*), and modern community homebrews/ports such as *Grand Theft Apple (2026)*, *Conquer GS (2026)*, *TileTown (2026)*, *Ghosts'n Goblins GS (2026)*, *Maniac Mansion / Zak McKracken (SCUMM v2)*, and *GS/OS95*
+- 🎯 **210 Selected Games** - Including classic RPGs, action, puzzle games (*Out of This World*, *The Immortal*, *Kaboom!*, *Bouncing Bluster II*, *Space Harrier FTA*, *Defender of the Crown*, *Test Drive II*, *Déjà Vu*, *Cryllan Mission 2088*, *Spirit of Excalibur*), and modern community homebrews/ports such as *Grand Theft Apple (2026)*, *Conquer GS (2026)*, *TileTown (2026)*, *Ghosts'n Goblins GS (2026)*, *Flashback (2026)*, *Double Dragon II (2026 Demo)*, *Combat Chess (2026)*, *The Secret of Monkey Island (2026 Remix)*, *Ultima VI (2026 Remix)*, *XT/GS (2026 PC XT Emulator)*, *Maniac Mansion / Zak McKracken (SCUMM v2)*, and *GS/OS95*
 - 🔊 **Full Audio Support** - Complete sound output via proxy backend (Cloudflare Pages / local server.js)
 - 📱 **Responsive Design & Dual Side-Drawers** - Full mobile and desktop compatibility; redesigned dual sliding drawers supporting mouse width resizing and auto-collapse threshold for smaller desktop viewports (< 1200px)
 - 🔍 **Screen Scale Toggle** - Integrated "Switch to Native 1x / Switch to Scale to Fit" button next to mute control, with memory persistence and dynamic aspect ratio scaling
@@ -40,7 +40,7 @@ This project features a fully integrated **Dual-Kernel architecture**, giving us
 #### ⚡ Dual-Kernel Edition (`main` branch / GS² default + MAME switchable / Highly Recommended)
 - 🚀 **Default GS² Kernel**:
   - Extremely compact: ~5MB wasm + ~3MB data, loads in seconds with minimal memory usage.
-  - **Automatic 14.3MHz Acceleration**: High-demand titles (e.g. GS/OS95, Grand Theft Apple, Pole Position, Ghosts'n Goblins GS, Galaga GS, Wolfenstein 3D, DOOM IIgs, SilkyGS, Alter Ego, Space Ace series, Dragon's Lair series) automatically boot at 14.3MHz for a significantly smoother gameplay experience.
+  - **Automatic 14.3MHz & Ludicrous Acceleration**: Automatically launches *XT/GS* in GS² **Ludicrous** mode (auto-calibrated `N × 14.3MHz` above 14MHz / MAME 16MHz), and boots high-demand titles (e.g. GS/OS95, Grand Theft Apple, Pole Position, Ghosts'n Goblins GS, Galaga GS, Wolfenstein 3D, DOOM IIgs, SilkyGS, The Secret of Monkey Island Remix, Ultima VI Remix, Alter Ego, Space Ace series, Dragon's Lair series) at 14.3MHz for smooth gameplay.
   - **S7 Hard Disk Optimization**: Over 90% of the library has been optimized to boot via the Slot 7 SmartPort hard drive, offering significantly faster read/write speeds than traditional S5 floppies.
   - **Multi-Disk Standby & Hot-Swapping (`.gs2pack`)**: Multi-disk swapper titles (*Test Drive II* 5-disk, *Cryllan Mission 2088* 4-disk, *Spirit of Excalibur* 3-disk, *Defender of the Crown* 2-disk, *The Immortal* 2-disk) are dynamically packaged into a POSIX ustar `.gs2pack` bundle in the browser with all disks under `disks/`. Press **F4** (or click the stacked-disks icon next to the title) and click a drive (e.g., `S5 D1`) twice to pop up *Disks in this pack* (backed by GS² `v1.1.2111` with fixed Slot 5 runtime 3.5" disk-switched detection).
   - **Direct WOZ / 2MG / PO Support**: Direct browser virtual filesystem mounting.
@@ -211,7 +211,7 @@ a2gsemu-ia/
 ├── 📄 Core Files
 │   ├── index.html              # Main application (full functionality)
 │   ├── server.js               # Node.js backend server (proxy service)
-│   ├── games.js               # Game database (204 games)
+│   ├── games.js               # Game database (210 games)
 │   └── package.json           # Project configuration and dependencies
 │
 ├── 🎮 GS² Core (`main` branch)
@@ -226,9 +226,10 @@ a2gsemu-ia/
 │   └── loader.js              # Emularity loader (MAME/Emularity)
 │   (MAME core & BIOS are fetched at runtime via /proxy/ from Internet Archive, not bundled)
 │
-├── 💾 Hard Disk Images
+├── 💾 Hard Disk Images & Local Screenshots
 │   ├── roms/GSOS601.zip       # Compressed ProDOS hard-disk image (unpacked at load)
-│   └── roms/SpaceAce2.po      # Game hard-disk image for GS²
+│   ├── roms/SystemDisk.2mg    # ProDOS / GS/OS system boot disk
+│   └── screenshots/           # Locally hosted thumbnails (Double Dragon II, Combat Chess, Monkey Island, Ultima VI, XT/GS, Flashback)
 │
 ├── ☁️ Cloudflare Pages (repo root)
 │   ├── functions/proxy/[[path]].js  # Pages Functions proxy handler
