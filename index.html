@@ -584,19 +584,41 @@
             min-height: 0;
         }
 
+        @keyframes loadingTipHighlight {
+            0%, 100% {
+                color: #ffe066;
+                border-color: rgba(255, 224, 102, 0.85);
+                box-shadow: 0 0 14px rgba(255, 213, 79, 0.5), 0 4px 16px rgba(0, 0, 0, 0.85);
+            }
+            50% {
+                color: #7ef9ff;
+                border-color: rgba(126, 249, 255, 0.9);
+                box-shadow: 0 0 18px rgba(100, 255, 218, 0.55), 0 4px 16px rgba(0, 0, 0, 0.85);
+            }
+        }
+
         #loadingTip {
             position: absolute;
-            bottom: 12px;
+            bottom: 14px;
             left: 50%;
             transform: translateX(-50%);
-            background: rgba(0, 0, 0, 0.75);
-            color: #4CAF50;
-            padding: 6px 14px;
-            border-radius: 6px;
-            font-size: 13px;
+            background: rgba(10, 16, 28, 0.92);
+            backdrop-filter: blur(6px);
+            color: #ffe066;
+            border: 1.5px solid rgba(255, 224, 102, 0.85);
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
             z-index: 10;
             pointer-events: none;
             white-space: nowrap;
+            max-width: calc(100% - 24px);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            animation: loadingTipHighlight 1.8s ease-in-out infinite;
         }
 
         #gameScreenshot {
@@ -1331,6 +1353,11 @@
                     coreMameSwitchHint: '點擊切換為 MAME 核心',
                     loadingMame: '載入 MAME 核心中 (~66MB，請稍候)...',
                     loadingCffa2: '載入 CFFA2 硬碟控制器韌體...',
+                    downloadingFile: '📥 下載中: {name}...',
+                    extractingFile: '📦 解壓縮: {name}...',
+                    loadingDeps: '⚡ 啟動模擬器中... ({done}/{total})',
+                    gs2CoreLoadFailed: '❌ GS² 核心載入失敗',
+                    mameStartFailed: '❌ 啟動 MAME 失敗: {err}',
                     sortAZ: '🔤 A→Z',
                     sortZA: '🔡 Z→A',
                     sortOldNew: '📅 舊→新',
@@ -1490,6 +1517,11 @@
                     coreMameSwitchHint: 'Click to switch to MAME Kernel',
                     loadingMame: 'Downloading MAME kernel (~66MB, please wait)...',
                     loadingCffa2: 'Loading CFFA2 hard disk controller ROM...',
+                    downloadingFile: '📥 Downloading: {name}...',
+                    extractingFile: '📦 Extracting: {name}...',
+                    loadingDeps: '⚡ Loading emulator... ({done}/{total})',
+                    gs2CoreLoadFailed: '❌ Failed to load GS² kernel',
+                    mameStartFailed: '❌ Failed to start MAME: {err}',
                     sortAZ: '🔤 A→Z',
                     sortZA: '🔡 Z→A',
                     sortOldNew: '📅 Old→New',
@@ -2933,7 +2965,7 @@
                 for (let attempt = 1; attempt <= maxRetries; attempt++) {
                     try {
                         console.log(`📥 下載: ${name} (嘗試 ${attempt}/${maxRetries})`);
-                        showLoadStatus(`📥 下載中: ${name}...`);
+                        showLoadStatus((t('downloadingFile') || '📥 Downloading: {name}...').replace('{name}', name));
                         const freshUrl = url.replace(/([?&])t=\d+/, `$1t=${Date.now()}`);
                         const res = await fetch(freshUrl);
                         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -2951,8 +2983,8 @@
 
             // 通用 ZIP 內映像檔解壓縮
             const extractZipEntry = async (bytes, entryName, displayName) => {
-                if (!window.JSZip) throw new Error('ZIP 解壓縮元件未載入');
-                showLoadStatus(`📦 解壓縮: ${displayName}...`);
+                if (!window.JSZip) throw new Error(currentLanguage === 'zh' ? 'ZIP 解壓縮元件未載入' : 'ZIP extractor not loaded');
+                showLoadStatus((t('extractingFile') || '📦 Extracting: {name}...').replace('{name}', displayName));
                 const archive = await window.JSZip.loadAsync(bytes);
                 let entry = archive.file(entryName) ||
                     archive.file(baseName(entryName)) ||
@@ -3233,7 +3265,7 @@
 
                 } catch (err) {
                     console.error('啟動 MAME 失敗:', err);
-                    showLoadStatus('啟動 MAME 失敗: ' + (err.message || err));
+                    showLoadStatus((t('mameStartFailed') || '❌ Failed to start MAME: {err}').replace('{err}', err.message || err));
                 }
             }
 
@@ -3339,7 +3371,15 @@
                     gs2Launching = true;
                     window.gssquaredPointerLockPending = false;
                     window.gssquaredSetStatus = function (text) {
-                        if (text && gs2Launching) showLoadStatus(text);
+                        if (!text || !gs2Launching) return;
+                        let display = text;
+                        if (currentLanguage === 'zh') {
+                            display = text
+                                .replace(/^Downloading data\.\.\./, '📥 下載核心資料中...')
+                                .replace(/^Preparing\.\.\./, '⚙️ 準備模擬環境中...')
+                                .replace(/^Running\.\.\./, '🚀 啟動模擬器中...');
+                        }
+                        showLoadStatus(display);
                     };
 
                     window.Module = {
@@ -3426,7 +3466,9 @@
                         monitorRunDependencies: function (left) {
                             this.totalDependencies = Math.max(this.totalDependencies, left);
                             this.setStatus(left ?
-                                `載入中... (${this.totalDependencies - left}/${this.totalDependencies})` : '');
+                                (t('loadingDeps') || '⚡ Loading emulator... ({done}/{total})')
+                                    .replace('{done}', this.totalDependencies - left)
+                                    .replace('{total}', this.totalDependencies) : '');
                         },
                         setStatus: function (text) {
                             if (window.gssquaredSetStatus) window.gssquaredSetStatus(text);
@@ -3443,8 +3485,8 @@
                     s.onload = () => console.log('✅ GSSquared.js 載入完成，核心啟動中...');
                     s.onerror = () => {
                         gs2Launching = false;
-                        showLoadStatus('❌ GS² 核心載入失敗');
-                        alert('GS² 模擬核心載入失敗，請檢查網路後重試');
+                        showLoadStatus(t('gs2CoreLoadFailed') || '❌ Failed to load GS² kernel');
+                        alert(currentLanguage === 'zh' ? 'GS² 模擬核心載入失敗，請檢查網路後重試' : 'Failed to load GS² emulator kernel. Please check your network and try again.');
                     };
                     document.body.appendChild(s);
 
@@ -3453,9 +3495,9 @@
                 } catch (err) {
                     gs2Launching = false;
                     console.error(' 失敗:', err);
-                    gameTitleBar.textContent = `${game.name} - 啟動失敗`;
+                    gameTitleBar.textContent = `${game.name} - ${currentLanguage === 'zh' ? '啟動失敗' : 'Launch Failed'}`;
                     hideScreenshot();
-                    alert(`啟動失敗：\n\n${err.message}`);
+                    alert(`${currentLanguage === 'zh' ? '啟動失敗' : 'Launch Failed'}：\n\n${err.message}`);
                 }
 
                 pendingStartGame = null;

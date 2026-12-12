@@ -848,6 +848,7 @@ unless a regression investigation specifically requires it.
 - **v2.7 Addition: Flashback IIgs (2026) & URL Filename Hint Support (total: 210 entries)**:
   - Added Eric Donadieu's **Flashback: The Quest for Identity** (`flashback`, `/roms/SystemDisk.2mg` on `s7d1` + `https://ericdonadieu.fr/flashback/download.php?f=jeu#FLASHBACK-FINAL.2mg` 32 MB on `s7d2`, native 2.8 MHz ROM 3, `/screenshots/flashback.png`).
   - Added `parseDiskPath()` in `index.html` (stripping optional `#filename` hints before `buildFileUrl()` proxy encoding while preserving the `.2mg` filename for GS² `identify_media()` and MAME `isBlockImage()`).
+  - **Loading Status i18n & High-Visibility Highlight (`#loadingTip`)**: Replaced hardcoded Chinese download/extract/dependency/error strings (`downloadWithRetry()`, `extractZipEntry()`, `monitorRunDependencies()`, `gssquaredSetStatus`, MAME/GS² error alerts) with full `zh`/`en` `i18n` entries (`downloadingFile`, `extractingFile`, `loadingDeps`, `gs2CoreLoadFailed`, `mameStartFailed`), and upgraded `#loadingTip` in `index.html` to a high-contrast blurred pill with `@keyframes loadingTipHighlight` gold (`#ffe066`) ↔ cyan (`#7ef9ff`) glow animation.
 
 ---
 
