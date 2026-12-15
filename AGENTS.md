@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 210 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 211 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (210 games with English/Chinese names)
+- **Game Database**: `games.js` (211 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript)
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (210 games)
+- `games.js` - Game database (211 games)
 - `package.json` - Dependencies and scripts
 
 ### GS² branch (in-repo core + disk images)
@@ -849,6 +849,10 @@ unless a regression investigation specifically requires it.
   - Added Eric Donadieu's **Flashback: The Quest for Identity** (`flashback`, `/roms/SystemDisk.2mg` on `s7d1` + `https://ericdonadieu.fr/flashback/download.php?f=jeu#FLASHBACK-FINAL.2mg` 32 MB on `s7d2`, native 2.8 MHz ROM 3, `/screenshots/flashback.png`).
   - Added `parseDiskPath()` in `index.html` (stripping optional `#filename` hints before `buildFileUrl()` proxy encoding while preserving the `.2mg` filename for GS² `identify_media()` and MAME `isBlockImage()`).
   - **Loading Status i18n & High-Visibility Highlight (`#loadingTip`)**: Replaced hardcoded Chinese download/extract/dependency/error strings (`downloadWithRetry()`, `extractZipEntry()`, `monitorRunDependencies()`, `gssquaredSetStatus`, MAME/GS² error alerts) with full `zh`/`en` `i18n` entries (`downloadingFile`, `extractingFile`, `loadingDeps`, `gs2CoreLoadFailed`, `mameStartFailed`), and upgraded `#loadingTip` in `index.html` to a high-contrast blurred pill with `@keyframes loadingTipHighlight` gold (`#ffe066`) ↔ cyan (`#7ef9ff`) glow animation.
+
+- **v2.8 Addition: Track & Field GS (2026) & Single-Image ZIP Fallback (total: 211 entries)**:
+  - Added Michele Di Paola's **Track & Field GS** (`track_and_field_gs`, `/roms/SystemDisk.2mg` on `s7d1` + `https://www.dipaola.me/IIGS/files/TrackGS.zip/TrackGS-20261214-0947-f171828.2mg` on `s7d2`, `silky-gs` runtime, `speed: "14.3mhz"`, screenshot `https://www.dipaola.me/IIGS/assets/img/shots/track-title.png?v=5040c72f`).
+  - Added a single-disk-image fallback inside `extractZipEntry()` in `index.html` so archives containing a single build-stamped `.2mg`/`.po`/`.woz`/`.hdv`/`.dsk` still resolve cleanly if the inner filename updates in future releases.
 
 ---
 

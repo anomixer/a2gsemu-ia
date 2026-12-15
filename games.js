@@ -3183,6 +3183,23 @@ window.games = [
     "screenshot": "/screenshots/flashback.png",
     "nameCh": "閃回",
     "diskSlots": ["s7d1", "s7d2"]
+  },
+  {
+    "id": "track_and_field_gs",
+    "emu": "apple2gs",
+    "file": "/roms/SystemDisk.2mg",
+    "file2": "https://www.dipaola.me/IIGS/files/TrackGS.zip/TrackGS-20261214-0947-f171828.2mg",
+    "name": "Track & Field GS",
+    "year": "2026",
+    "type": "game",
+    "desc": "Track & Field GS (2026, v0.3) by Michele Di Paola brings Konami's classic 1987 NES arcade sports compilation to the Apple IIgs using Lucas Scharenbroich's native silky-gs 65816 runtime (the same foundation as Ghosts'n Goblins GS). Features all eight events—100m Dash, Long Jump, 110m Hurdles, Javelin, Skeet Shooting, Triple Jump, Archery, and High Jump—for 1 or 2 players (Game A or B) with split-screen scrolling bands. Mount beside SystemDisk on S7D1 and launch TRACKGS inside /TRACK on S7D2. Controls: Z/J/Command = B (run alternate with A, angle), X/K/Option = A (run alternate with B, jump, throw), Arrows = D-pad, Return = Start/Pause, Tab = 1P/2P/Game A/B, '?' = settings, 'Q' = quit, 'R' = reset.",
+    "descCh": "《田徑大賽 GS》(Track & Field GS) 是義大利開發者 Michele Di Paola 繼《魔界村 GS》之後，於 2026 年再度採用 Lucas Scharenbroich 的 `silky-gs` 原生 65816 轉譯架構，將 Konami 1987 年經典紅白機運動競技大作完整移植至 Apple IIgs！收錄全部八大項目：百米短跑、跳遠、110 米跨欄、標槍、飛靶射擊、三級跳、射箭與跳高，支援 1–2 人同樂（Game A/B）與多圖層捲動體育場視角。註：由 `s7d1` SystemDisk 開機進入桌面後，開啟 `/TRACK` 執行 `TRACKGS` 即可（操作：`Z/J/Alt(Command)` 交替連打加速・調整角度、`X/K/Option` 交替加速・跳躍/投擲、方向鍵移動、`Enter` 開始/暫停、`Tab` 切換 1P/2P・模式、`?` 設定）。",
+    "developer": "Michele Di Paola (Original: Konami)",
+    "publisher": "Michele Di Paola",
+    "screenshot": "https://www.dipaola.me/IIGS/assets/img/shots/track-title.png?v=5040c72f",
+    "nameCh": "田徑大賽 GS",
+    "diskSlots": ["s7d1", "s7d2"],
+    "speed": "14.3mhz"
   }
 ];
 

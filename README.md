@@ -17,7 +17,7 @@
 ## ✨ 特色功能
 
 - ⚡ **雙核心切換架構 Dual-Kernel (GS² + MAME)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 MAME / GS² 品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速）。核心設定自動以 localStorage 與 URL 參數持久化！
-- 🎯 **210款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
+- 🎯 **211款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
 - 📱 **響應式設計 & 雙側滑動抽屜** - 支援桌面和行動裝置；全新設計的左右側邊欄抽屜佈局，支援滑鼠拖曳調整寬度、桌面小螢幕（寬度 < 1200px）自動收合優化
 - 🔍 **畫面比例切換** - 右上方控制列新增「切到原生模式1x / 切到縮放適應」一鍵切換，支援設定記憶持久化與完美的 RWD 比例縮放
@@ -211,7 +211,7 @@ a2gsemu-ia/
 ├── 📄 核心檔案
 │   ├── index.html              # 主應用程式 (完整功能)
 │   ├── server.js               # Node.js 後端伺服器 (代理服務)
-│   ├── games.js               # 遊戲資料庫 (210 款遊戲)
+│   ├── games.js               # 遊戲資料庫 (211 款遊戲)
 │   └── package.json           # 專案配置與依賴
 │
 ├── 🎮 GS² 核心 (`main` 分支)
@@ -277,7 +277,7 @@ a2gsemu-ia/
 #### 🎯 主要檔案
 - **`index.html`** - 主應用程式，搭配代理後端提供完整功能
 - **`server.js`** - Node.js 後端伺服器，提供 `/proxy/*` 代理服務和完整功能
-- **`games.js`** - 遊戲資料庫，包含 210 款遊戲的完整資訊
+- **`games.js`** - 遊戲資料庫，包含 211 款遊戲的完整資訊
 - **簡易版 (無後端)** - 位於獨立的 `OneHtmlFile` 分支，純靜態部署
 
 #### 🔧 技術檔案

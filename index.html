@@ -3001,6 +3001,15 @@
                         }
                     }
                 }
+                if (!entry) {
+                    const diskEntries = Object.values(archive.files).filter(
+                        f => !f.dir && /\.(?:2mg|po|woz|hdv|dsk)$/i.test(f.name)
+                    );
+                    if (diskEntries.length === 1) {
+                        entry = diskEntries[0];
+                        console.log(`📦 ZIP 自動對應唯一磁碟映像: ${entry.name}`);
+                    }
+                }
                 if (!entry) throw new Error(`ZIP 內找不到磁碟映像: ${entryName}`);
                 const extracted = await entry.async('uint8array');
                 console.log(`   ✅ 解壓縮 ${displayName}: ${(extracted.length / 1048576).toFixed(2)} MB`);
