@@ -18,6 +18,7 @@
 
 - ⚡ **Dual-Kernel Architecture (GS² + MAME)** - Powered by default by the lightweight and blazingly fast **GS² (GSSquared)** kernel; includes intuitive top-right MAME / GS² logo switchers (active kernel in color with glow, inactive in grayscale) to switch to the classic and fully featured **MAME** kernel (with TAB config menu, F7 save/load states, and ZipGS 16MHz acceleration). Kernel preference is saved automatically via localStorage and URL parameters!
 - 🎯 **211 Selected Games** - Including classic RPGs, action, puzzle games (*Out of This World*, *The Immortal*, *Kaboom!*, *Bouncing Bluster II*, *Space Harrier FTA*, *Defender of the Crown*, *Test Drive II*, *Déjà Vu*, *Cryllan Mission 2088*, *Spirit of Excalibur*), and modern community homebrews/ports such as *Grand Theft Apple (2026)*, *Conquer GS (2026)*, *TileTown (2026)*, *Ghosts'n Goblins GS (2026)*, *Track & Field GS (2026)*, *Flashback (2026)*, *Double Dragon II (2026 Demo)*, *Combat Chess (2026)*, *The Secret of Monkey Island (2026 Remix)*, *Ultima VI (2026 Remix)*, *XT/GS (2026 PC XT Emulator)*, *Maniac Mansion / Zak McKracken (SCUMM v2)*, and *GS/OS95*
+- 🖼️ **Local Game Screenshots** - All 211 screenshots are downloaded and hosted locally under `screenshots/`, so they appear immediately and no longer break when external image hosts move files or return 404s; refresh with `node tools/download-screenshots.js`
 - 🔊 **Full Audio Support** - Complete sound output via proxy backend (Cloudflare Pages / local server.js)
 - 📱 **Responsive Design & Dual Side-Drawers** - Full mobile and desktop compatibility; redesigned dual sliding drawers supporting mouse width resizing and auto-collapse threshold for smaller desktop viewports (< 1200px)
 - 🔍 **Screen Scale Toggle** - Integrated "Switch to Native 1x / Switch to Scale to Fit" button next to mute control, with memory persistence and dynamic aspect ratio scaling
@@ -147,10 +148,11 @@ python -m http.server 8000
 - **Simulation** - Pirates!, Balance of Power, etc.
 
 ### 📊 Statistics
-- **Total**: 194 games and software
+- **Total**: 211 games and software
 - **Era**: 1986-2026
 - **Language**: Complete bilingual interface with one-click switching
 - **Descriptions**: Each game has detailed 400-word descriptions
+- **Screenshots**: All 211 screenshots hosted locally under `screenshots/`
 - **Proxy Support**: 44 full URLs converted to `/proxy/url/` format for improved loading stability
 
 ---
@@ -229,7 +231,11 @@ a2gsemu-ia/
 ├── 💾 Hard Disk Images & Local Screenshots
 │   ├── roms/GSOS601.zip       # Compressed ProDOS hard-disk image (unpacked at load)
 │   ├── roms/SystemDisk.2mg    # ProDOS / GS/OS system boot disk
-│   └── screenshots/           # Locally hosted thumbnails (Double Dragon II, Combat Chess, Monkey Island, Ultima VI, XT/GS, Flashback)
+│   └── screenshots/           # Locally hosted screenshots for all 211 games (refreshed by tools/download-screenshots.js)
+│
+├── 🛠️ Development Tools
+│   ├── tools/download-screenshots.js  # Downloads remote screenshots into screenshots/ and rewrites games.js
+│   └── tools/woz2po.py / debug_*.py / dump_info.py / woz2raw.py  # WOZ disk tools
 │
 ├── ☁️ Cloudflare Pages (repo root)
 │   ├── functions/proxy/[[path]].js  # Pages Functions proxy handler
@@ -245,7 +251,7 @@ a2gsemu-ia/
 ├── 📚 Documentation
 │   ├── README.md              # Project documentation (Chinese)
 │   ├── README_EN.md           # Project documentation (English)
-│   ├── agent.md               # Development documentation
+│   ├── AGENTS.md              # Development documentation
 │   └── LICENSE                # MIT License
 │
 ├── ⚙️ CI/CD
@@ -277,13 +283,16 @@ a2gsemu-ia/
 #### 🎯 Main Files
 - **`index.html`** - Main application, full functionality with a proxy backend
 - **`server.js`** - Node.js backend server providing `/proxy/*` proxy services and full functionality
-- **`games.js`** - Game database containing complete information for 194 games
+- **`games.js`** - Game database containing complete information for 211 games
 - **Simple Version (no backend)** - lives on the separate `OneHtmlFile` branch, pure static hosting
 
 #### 🔧 Technical Files
 - **`browserfs.min.js`** - Browser file system simulation
 - **`loader.js`** - Emularity emulator loader
 - **MAME core & BIOS** - Not bundled in the repo; fetched at runtime via `/proxy/mame/`, `/proxy/bios/` proxies
+
+#### 🛠️ Development Tools
+- **`tools/download-screenshots.js`** - Reads `games.js` and downloads every remote screenshot (full URL, `/proxy/url/...`, or bare Archive.org filename) into `screenshots/`, rewriting successful fields to local `/screenshots/<file>` paths; supports `--dry-run` preview and `--force` re-download, with filename-collision handling, retries, and a hotlink-protection Referer fallback
 
 #### 📋 Configuration Files
 - **`package.json`** - Project configuration, dependency management, script definitions

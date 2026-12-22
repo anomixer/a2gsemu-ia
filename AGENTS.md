@@ -76,7 +76,7 @@ GS²'s `bazfast3` supports `.woz` directly. When the original WOZ is available, 
   - Run: `python tools/woz2po.py <in.woz> <out.po>` (Windows: pass the full temp path, since Python's `/tmp` maps to a nonexistent `C:\TMP`).
 - **4th & Inches** uses the original `"file": "00playable.woz"` entry from `origin/v0.284`; it is fetched through the proxy and mounted unchanged.
 - The previous `4th-and-inches.po` experiment was a bad conversion and has been removed from the repository.
-- **Local screenshot**: several `wozaday_*` games reference bare `00playable_screenshot.png`, which routes through `/proxy/game/` → archive.org. When archive.org 502/503s the image breaks. Fix pattern: download the screenshot into the repo, point `screenshot` at a leading-`/` local path, and note that the screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves it from the repo root — the same convention `buildFileUrl` uses for disks.
+- **Local screenshots**: all 211 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
 
 ### COOP/COEP (required for SharedArrayBuffer / pthreads)
 GS² is compiled with pthreads, which needs Cross-Origin Isolation. Both are set in `server.js` (applied to every response) and, for Cloudflare Pages, in the repo-root `_headers`:
@@ -287,8 +287,10 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 - `gs2/GSSquared.js` / `gs2/GSSquared.wasm` / `gs2/GSSquared.data` - GS² (GSSquared) WASM core + preloaded BIOS/resources
 - `gs2/coi-serviceworker.js` - COI service worker (for hosts that can't set COOP/COEP)
 - `_headers` - Cloudflare Pages COOP/COEP headers (required for `SharedArrayBuffer`)
-- `00playable.woz` / `00playable_screenshot.png` - Archive.org assets fetched at launch for 4th & Inches; no local copies are stored
+- `00playable.woz` - Archive.org disk asset fetched at launch for 4th & Inches (its screenshot is now local under `screenshots/`)
+- `screenshots/` - Local screenshots for all 211 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
 - `roms/GSOS601.zip` / `roms/SpaceAce2.po` - Space Ace 2 hard-disk images (slot 7); `GSOS601.zip` contains `GSOS601.po` and is unpacked in-browser because Cloudflare Pages limits individual files to 25 MiB.
+- `tools/download-screenshots.js` - Downloads every remote `games.js` screenshot into `screenshots/` and rewrites successful entries to local `/screenshots/...` paths (`--dry-run`, `--force`)
 - `tools/woz2po.py` - WOZ2 3.5" 800K → raw `.po` block-image converter (GCR decoder)
 - `tools/debug_*.py`, `tools/dump_info.py`, `tools/woz2raw.py` - intermediate WOZ diagnostic/prototype scripts (kept for reference)
 
@@ -310,7 +312,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Documentation
 - `README.md` - Main project documentation (Chinese)
 - `README_EN.md` - Main project documentation (English)
-- `agent.md` - This development context document
+- `AGENTS.md` - This development context document
 
 ## Technical Decisions
 
@@ -329,7 +331,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
   descCh: "400字中文描述",        // Chinese description
   file: "disk1.woz",             // Primary game file (name, full URL, or "zip.zip/inner.po")
   file2: "disk2.woz",            // Secondary game file (optional)
-  screenshot: "/proxy/url/...",  // Screenshot URL (proxy format)
+  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 211 screenshots are under screenshots/)
 }
 ```
 
@@ -536,7 +538,7 @@ const actualUncompressedSize = uncompressedSize || view.getUint32(offset + 24, t
 - **GS² needs Cross-Origin Isolation** (COOP/COEP) for `SharedArrayBuffer` (pthreads); without it the core won't run — set in `server.js` and `_headers`
 - **The "browser virtual FS" already exists** — `index.html` fetches the disk (including `.woz`) and `FS.writeFile`s the unchanged bytes into `/uploads/`, then mounts with `-ds…=`
 - **Canvas sizing for GS²**: the canvas must keep the IIgs `1288:928` (≈1.39) landscape ratio; forcing `width:100%` *and* `height:100%` in a tall wrapper makes GS² letterbox into a tiny band (and a missing definite width collapses it to `1x1` → black screen). Keep a definite width and derive height from the aspect ratio.
-- **archive.org download endpoints are flaky** (intermittent 502/503): for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/`
+- **archive.org download endpoints are flaky** (intermittent 502/503) and third-party image hosts can move or delete assets: for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/`. All 211 game screenshots are now local under `screenshots/`; refresh them with `node tools/download-screenshots.js`
 - **Windows + Python**: `/tmp` maps to a nonexistent `C:\TMP`; pass the real temp path (`%LOCALAPPDATA%\Temp`) when running `tools/woz2po.py`
 - **A stuck 6502 in a tiny PC loop** (e.g. `$6A5F–$6A67` repeating across millions of cycles) means the boot monitor is idling, not a healthy GS/OS desktop — a mount can succeed while the OS still fails to boot if needed sectors are missing
 
@@ -853,6 +855,15 @@ unless a regression investigation specifically requires it.
 - **v2.8 Addition: Track & Field GS (2026) & Single-Image ZIP Fallback (total: 211 entries)**:
   - Added Michele Di Paola's **Track & Field GS** (`track_and_field_gs`, `/roms/SystemDisk.2mg` on `s7d1` + `https://www.dipaola.me/IIGS/files/TrackGS.zip/TrackGS-20261214-0947-f171828.2mg` on `s7d2`, `silky-gs` runtime, `speed: "14.3mhz"`, screenshot `https://www.dipaola.me/IIGS/assets/img/shots/track-title.png?v=5040c72f`).
   - Added a single-disk-image fallback inside `extractZipEntry()` in `index.html` so archives containing a single build-stamped `.2mg`/`.po`/`.woz`/`.hdv`/`.dsk` still resolve cleanly if the inner filename updates in future releases.
+
+- **v2.8 Update: All 211 Screenshots Localized (`screenshots/`)**:
+  - Added `tools/download-screenshots.js`: parses `games.js`, downloads every remote `screenshot` into `screenshots/`, and rewrites each successful entry to `/screenshots/<name>.<ext>` (leaves failed entries untouched). Supports `--dry-run` and `--force`.
+  - Resolves all three remote forms: full `http(s)://` URLs, `/proxy/url/<encoded>` (decoded to the source URL), and bare Archive.org filenames (`<gameId>/<file>` → `https://archive.org/download/...`). Existing local `/screenshots/...` entries are skipped.
+  - Local file naming: slug from `game.id` (URL ids use the last path segment, `index.html` pages use the parent directory); duplicate stems get `_2`, `_3` suffixes. Extensions come from verified image magic bytes (PNG/JPEG/GIF/WebP/BMP/ICO/AVIF), not the URL text.
+  - Downloads use 3 retries (5xx/429/network), a same-origin `Referer` retry for hotlink-blocked hosts, 30s timeouts, 6 concurrent workers, and `.part` + rename atomic writes.
+  - Replaced 205 remote screenshot fields (77 full URLs, 20 `/proxy/url/`, 108 bare Archive.org filenames) with local files; the 6 pre-existing `/screenshots/...` entries stayed unchanged. `games.js` now has zero remote screenshot URLs and all 211 files exist under `screenshots/` (~19.6 MB total).
+  - Fixed the upstream **Conquer GS** screenshot path while migrating it: the old `docs/images/start.png` URL returns 404, so it was repointed to `https://raw.githubusercontent.com/portwally/Conquer-GS/main/docs/screens/start.png` and downloaded as `conquer-gs.png`.
+  - The existing local-path branch in `index.html` (`screenshot.startsWith('/')` → `${SERVER_URL}${screenshot}`) serves the new files from the repo root / Cloudflare Pages without proxy or API helper changes.
 
 ---
 

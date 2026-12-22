@@ -18,7 +18,7 @@ window.games = [
     "descCh": "超級運動員 (Lode Runner)是一款於1983年由Doug Smith開發、Broderbund發行的經典平台解謎動作遊戲。玩家操作主角在多個關卡中收集所有金塊，再到達出口過關，途中要利用挖洞策略避開敵人追擊。此遊戲是最早具有關卡編輯器功能的作品之一。本作為Antoine Vignau 與 Olivier Zardini 於2024年為Apple IIgs開發，並由 Tozai Games 製作。",
     "developer": "Tozai Games",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.brutaldeluxe.fr%2Fproducts%2Fapple2gs%2Floderunner%2Fimages%2Flr_title.jpg",
+    "screenshot": "/screenshots/loderunner.jpg",
     "nameCh": "超級運動員"
   },
   {
@@ -31,7 +31,7 @@ window.games = [
     "desc": "4th & Inches is a detailed American football simulation that emphasizes strategic play-calling. Players act as both coach and athlete, choosing formations and plays from a comprehensive playbook before executing them on the field. The gameplay features a side-scrolling view where you control key players to pass, run, or tackle, aiming to outmaneuver the defense and score touchdowns.",
     "developer": "Tony Manso & Sculptured Software",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_4th_and_inches_iigs.png",
     "nameCh": "美式足球：第四碼",
     "descCh": "4th & Inches 是一款詳細的美式足球模擬遊戲，強調策略性的比賽指揮。球員既充當教練又充當運動員，從全面的戰術手冊中選擇陣型和比賽，然後在場上執行。遊戲採用橫向捲軸視圖，您可以控制關鍵球員傳球、跑動或攔截，旨在突破防守並達陣得分。"
   },
@@ -45,7 +45,7 @@ window.games = [
     "desc": "In this monster-themed action game, you control an ogre or a lizard searching for golden eggs across various cities. Players must 'smash buildings' and defeat human defenses like catapults while scavenging for food to maintain health. The gameplay features a mix of 'top-down exploration' and 'side-view combat' as you duel rival monsters to become the ultimate titan.",
     "developer": "Synergistic Software",
     "publisher": "Arcadia Software",
-    "screenshot": "00_coverscreenshot.png",
+    "screenshot": "/screenshots/a2gs_aaargh_1988_arcadia_software.png",
     "nameCh": "怪獸大暴走",
     "descCh": "在這款以怪物為主題的動作遊戲中，您控制食人魔或蜥蜴在各個城市尋找金蛋。玩家必須“摧毀建築物”並擊敗彈射器等人類防禦設施，同時尋找食物以維持健康。遊戲玩法融合了“自上而下的探索”和“側視戰鬥”，您將與對手怪物決鬥，成為終極泰坦。"
   },
@@ -59,7 +59,7 @@ window.games = [
     "desc": "In this isometric puzzle-platformer, you control a human transformed into a fragile, 'inflated ball'. Players must navigate a massive 150-room castle to find a spellbook for the Great Wizard. The gameplay focuses on 'precision movement' to avoid spikes while constantly searching for 'air pumps' to prevent the ball from deflating and bursting before time runs out.",
     "developer": "Jason Harper",
     "publisher": "MicroDeal",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Airball_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_airball_1989_microdeal.png",
     "nameCh": "氣球歷險",
     "descCh": "在這款等距解謎平台遊戲中，您控制一個變成脆弱“充氣球”的人類。玩家必須穿越一座擁有 150 個房間的巨大城堡，找到大巫師的魔法書。遊戲玩法側重於“精確移動”以避免尖刺，同時不斷尋找“氣泵”以防止球在時間耗盡之前洩氣和爆裂。"
   },
@@ -77,7 +77,7 @@ window.games = [
     "desc": "Alter Ego is a brilliant puzzle-platformer originally created by Denis Grachev and ported to the Apple IIgs by anomixer in 2026. Built upon the native 65816 silky-gs runtime, the game features a hero and his phantom twin mirror image (the Alter Ego) that moves symmetrically. Players control both figures simultaneously, switching between solid ground and ghostly positions to collect all floating pixels while avoiding lethal skulls and traps. Runs at an accelerated 14.3 MHz with smooth 60fps SHR rendering, full FamiTone music and sound effects, and clean GS/OS integration.",
     "developer": "anomixer (IIGS port) / Denis Grachev (RetroSouls)",
     "publisher": "anomixer",
-    "screenshot": "https://raw.githubusercontent.com/anomixer/alter-ego/master/iigs/docs/screenshots/shot_final_aligned_game.png",
+    "screenshot": "/screenshots/alter-ego.png",
     "nameCh": "雙重自我",
     "descCh": "《雙重自我》（Alter Ego）是由 Denis Grachev 原創、並由本專案作者 anomixer 於 2026 年親自移植至 Apple IIgs 的經典益智動作解謎名作。基於 silky-gs 原生 65816 執行環境打造，玩家在關卡中同時操控主角與其鏡像幻影（Alter Ego），主角與幻影呈水平軸對稱移動，並可有限次數互相交換位置，目標是收集關卡中所有浮動像素並避開致命骷髏與陷阱。本作特別配置 14.3 MHz 加速運行，呈現 60fps 超流暢 Super Hi-Res 畫面與完整的 FamiTone 背景音樂和音效。"
   },
@@ -91,7 +91,7 @@ window.games = [
     "desc": "Alien Mind is a fast-paced top-down shooter where you play a scientist navigating a space station overrun by hostile experiments. Players must find keycards to unlock doors while managing limited ammunition for various futuristic weapons. The gameplay emphasizes intense 'bullet-dodging' action and strategic exploration through complex levels to stop a rogue biological threat.",
     "developer": "Rob Karr & Matt Crysdale",
     "publisher": "PBI Software",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_alien_mind.png",
     "nameCh": "異形之心",
     "descCh": "Alien Mind 是一款快節奏的自上而下射擊遊戲，您將扮演一名科學家，在充滿敵意實驗的空間站中航行。玩家必須找到鑰匙卡來解鎖門，同時管理各種未來武器的有限彈藥。遊戲玩法強調激烈的“躲避子彈”行動和通過複雜關卡進行的戰略探索，以阻止流氓生物威脅。"
   },
@@ -106,7 +106,7 @@ window.games = [
     "developer": "Logical Design Works, Westwood Associates",
     "publisher": "Big Red Computer Club",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_ancient_glory_iigs.png",
     "nameCh": "遠古榮耀",
     "descCh": "《Ancient Glory》是一款以古典時代為背景的“自上而下”戰術戰爭遊戲。玩家指揮古代軍隊，在基於網格的戰場上管理“方陣、騎兵和弓箭手”等單位。遊戲玩法強調“排兵布陣”，利用地形優勢擊敗敵軍。你必須平衡進攻機動與防禦陣型，以確保在各種歷史和虛構場景中取得勝利。"
   },
@@ -121,7 +121,7 @@ window.games = [
     "desc": "As the adventurer Adol Christin, you explore the island of Esteria to find the legendary 'Books of Ys'. This action-RPG features a unique 'bump' combat system where players attack enemies by running into them slightly off-center to avoid taking damage. The gameplay emphasizes fast-paced exploration, leveling up through monster battles, and navigating dangerous dungeons to defeat powerful bosses.",
     "developer": "Designer Software",
     "publisher": "Kyodai",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/AncientLandofYs/CoverScan_Highres/ancient_land_of_ys.jpg",
+    "screenshot": "/screenshots/ancient-land-of-ys.jpg",
     "nameCh": "伊蘇：失落的古國",
     "descCh": "作為冒險家阿道爾·克里斯汀，你探索埃斯特里亞島，尋找傳說中的“伊蘇之書”。這款動作角色扮演遊戲具有獨特的“碰撞”戰鬥系統，玩家可以通過稍微偏離中心的方式衝撞敵人來攻擊敵人，以避免受到傷害。遊戲玩法強調快節奏的探索，通過怪物戰鬥升級，並穿越危險的地牢來擊敗強大的頭目。"
   },
@@ -135,7 +135,7 @@ window.games = [
     "desc": "In this definitive 'paddle-and-ball' arcade game, players control the 'Vaus' craft to bounce a ball and destroy all bricks on screen. The gameplay features diverse 'power-up capsules' that grant abilities like 'lasers, multiple balls, or an extended paddle'. Players must clear 33 stages, ending in a final confrontation with the dimension-warping entity, 'Doh'",
     "developer": "Ryan Ridges & John Lund",
     "publisher": "Taito America",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_arkanoid_1988_taito_us.jpg",
     "nameCh": "快打磚塊",
     "descCh": "在這款終極“槳球”街機遊戲中，玩家控制“Vaus”飛船彈起球並摧毀屏幕上的所有磚塊。遊戲玩法具有多種“能量膠囊”，可賦予“激光、多個球或延長槳”等能力。玩家必須通過 33 個關卡，最終與維度扭曲實體“Doh”進行最終對抗"
   },
@@ -149,7 +149,7 @@ window.games = [
     "desc": "In this classic 'paddle-and-ball' arcade sequel, players control the 'Vaus' craft to destroy layers of bricks. The gameplay introduces new power-ups, branching level paths, and 'silver' reinforced bricks that require multiple hits. Success depends on quick reflexes to catch falling capsules and strategic ball placement to defeat the recurring boss, 'Doh', at the final stage.",
     "developer": "Ryan Ridges & John Lund",
     "publisher": "Taito America",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_arkanoid_ii_iigs.png",
     "nameCh": "快打磚塊2",
     "descCh": "在這款經典的“槳球”街機續作中，玩家控制“Vaus”飛船摧毀多層磚塊。遊戲玩法引入了新的能力提升、分支關卡路徑以及需要多次擊中的“銀色”強化磚塊。成功取決於快速反應來接住掉落的膠囊，以及在最後階段擊敗反復出現的 Boss“Doh”的戰略球位置。"
   },
@@ -163,7 +163,7 @@ window.games = [
     "desc": "'As the Link Turns' is a logic-based puzzle game where players must complete 'action-reaction' chains. You are presented with a series of mechanical and physical components that must be linked together to achieve a specific goal, such as moving an object. The gameplay emphasizes 'deductive reasoning' and understanding 'cause-and-effect' relationships to solve increasingly complex spatial puzzles.",
     "developer": "Parik Rao & Scott Pease (Rogue Systems)",
     "publisher": "",
-    "screenshot": "/proxy/url/https%3A%2F%2Fcdn.mobygames.com%2Fscreenshots%2F16854153-as-the-link-turns-operation-bug-apple-iigs-shooting-creatures.png",
+    "screenshot": "/screenshots/a2gs_as_the_link_turns_1988_rogue_systems_sw.png",
     "nameCh": "因果連結",
     "descCh": "“As the Link Turns”是一款基於邏輯的益智遊戲，玩家必須完成“動作-反應”鏈。您會看到一系列機械和物理組件，必須將它們連接在一起才能實現特定目標，例如移動物體。遊戲玩法強調“演繹推理”和理解“因果”關係，以解決日益複雜的空間謎題。"
   },
@@ -177,7 +177,7 @@ window.games = [
     "desc": "Balance of Power: The 1990 Edition is a geopolitical simulation where players control either the USA or the Soviet Union during the Cold War. The goal is to maximize your country's prestige without triggering a 'global thermonuclear war'. The turn-based gameplay involves 'diplomacy', 'military intervention', and 'economic aid' decisions, with actions in 'hot spots' increasing the Defcon level and risking nuclear conflict.",
     "developer": "Chris Crawford",
     "publisher": "Mindscape",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_balance_of_power_1990_iigs.png",
     "nameCh": "權力平衡: 1990版",
     "descCh": "Balance of Power: The 1990 Edition 是一款地緣政治模擬遊戲，玩家在冷戰期間控制美國或蘇聯。目標是在不引發“全球熱核戰爭”的情況下最大化您國家的威望。回合製遊戲涉及“外交”、“軍事干預”和“經濟援助”決策，“熱點”的行動會提高防禦等級並冒著核衝突的風險。"
   },
@@ -193,7 +193,7 @@ window.games = [
     "descCh": "The Bard's Tale 是由邁克爾·克蘭福德（Michael Cranford）創作，布萊恩·法戈（Brian Fargo）的Interplay Productions和inXile Entertainment共同開發的奇幻角色扮演遊戲系列。系列最初的名稱是《未知傳說》（Tales of the Unknown）。 《冰城傳奇2：命運騎士》（The Bard's Tale II: The Destiny Knight）放棄了《未知傳說》這個系列名稱，1988年後所有移植的初代作品也都沿用了這個名稱。",
     "developer": "Rebecca Heineman",
     "publisher": "Electronic Arts",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_bards_tale_iigs.png",
     "nameCh": "冰城傳奇"
   },
   {
@@ -207,7 +207,7 @@ window.games = [
     "desc": "Battle Chess is a 'traditional chess game' with a unique visual twist. When one piece captures another, the game shifts to an 'animated combat sequence' where the pieces physically fight on the board based on their type (e.g., a knight beheads a pawn). The core gameplay remains 'standard chess strategy', but the addition of 'humorous and dynamic animations' adds an entertaining layer to the classic game.",
     "developer": "Rebecca Heineman",
     "publisher": "Interplay Productions",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_battle_chess_1989_interplay.jpg",
     "nameCh": "戰鬥西洋棋",
     "descCh": "Battle Chess 是一款具有獨特視覺效果的“傳統國際象棋遊戲”。當一個棋子捕獲另一個棋子時，遊戲會切換到“動畫戰鬥序列”，棋子根據其類型在棋盤上進行物理戰鬥（例如，騎士斬首棋子）。核心玩法仍然是“標準的國際象棋策略”，但添加“幽默和動感的動畫”為經典遊戲增添了娛樂性。"
   },
@@ -221,7 +221,7 @@ window.games = [
     "desc": "Beyond Zork is a text-heavy RPG that blends interactive fiction with character development. Players customize stats like 'Strength' and 'Intelligence' to survive a non-linear quest for the 'Coconut of Quendor'. The gameplay features a text parser for commands, 'randomized encounters', and a persistent 'on-screen map' to aid navigation through the monster-filled Great Underground Empire.",
     "developer": "Brian Moriarty",
     "publisher": "Infocom",
-    "screenshot": "/proxy/url/https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F0a%2FBeyond_Zork_game_box_cover.jpg",
+    "screenshot": "/screenshots/a2gs_beyond_zork_1988_infocom.jpg",
     "nameCh": "魔域之外",
     "descCh": "Beyond Zork 是一款文字豐富的角色扮演遊戲，將互動小說與角色發展融為一體。玩家可以自定義“力量”和“智力”等統計數據，以在“昆多椰子”的非線性任務中生存下來。遊戲玩法具有命令文本解析器、“隨機遭遇”和持久的“屏幕地圖”，以幫助在充滿怪物的地下帝國中導航。"
   },
@@ -236,7 +236,7 @@ window.games = [
     "desc": "Based on the Disney film, you play as Taran to stop the Horned King. This beginner-friendly adventure replaces the text parser with a simple 'function key' interface for 'Look', 'Do', and 'Use'. The gameplay focuses on 'exploration and choice', featuring multiple endings based on how you handle encounters and whether you rescue your friends or the magical pig, Hen Wen.",
     "developer": "Al Lowe",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_black_cauldron_iigs.png",
     "nameCh": "黑神鍋",
     "descCh": "根據迪士尼電影改編，您將扮演塔蘭來阻止有角之王。這個適合初學者的冒險遊戲用簡單的“功能鍵”介面取代了文本解析器，用於“查看”、“執行”和“使用”。遊戲玩法側重於“探索和選擇”，根據你如何處理遭遇以及是拯救你的朋友還是神奇的小豬亨文而有多種結局。"
   },
@@ -250,7 +250,7 @@ window.games = [
     "desc": "Blackjack Academy is a comprehensive simulation designed to teach professional 'betting and card-counting' strategies. Using a mouse-driven interface, players compete against the house while the 'tutorial system' provides real-time feedback on their decisions. The gameplay focuses on 'mastering odds', managing a bankroll, and learning when to 'hit, stand, or double down' to maximize winning potential.",
     "developer": "Westwood",
     "publisher": "Micro Illusions",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_blackjack_academy_iigs.png",
     "nameCh": "21點學院",
     "descCh": "Blackjack Academy 是一個綜合模擬遊戲，旨在教授專業的“投注和算牌”策略。使用滑鼠驅動的介面，玩家與莊家競爭，而“教程系統”則提供有關他們決策的實時反饋。遊戲玩法的重點是“掌握賠率”、管理資金以及學習何時“擊牌、停牌或加倍下注”以最大限度地提高獲勝潛力。"
   },
@@ -264,7 +264,7 @@ window.games = [
     "desc": "Block Out is a '3D version' of Tetris where players look down into a rectangular pit. Using the keyboard, you must 'rotate blocks along three axes'—X, Y, and Z—to fit them into complete layers at the bottom. The gameplay emphasizes 'spatial awareness' and quick thinking as the pit fills up, requiring players to visualize how complex 3D shapes intersect to clear levels.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_blockout_iigs.png",
     "nameCh": "立體俄羅斯方塊",
     "descCh": "Block Out 是俄羅斯方塊的“3D 版本”，玩家可以俯視一個矩形坑。使用鍵盤，您必須“沿三個軸旋轉塊”（X、Y 和 Z），以將它們放入底部的完整層中。遊戲玩法強調“空間意識”和坑填滿時的快速思維，要求玩家想像複雜的 3D 形狀如何相交以達到清晰的水平。"
   },
@@ -278,7 +278,7 @@ window.games = [
     "desc": "Bridge 6.0 is a comprehensive simulation of the classic four-player card game. Players use the mouse to 'bid' and play hands following standard 'contract bridge' rules. The gameplay features a 'tutorial mode' for beginners and adjustable skill levels for the AI, allowing players to practice their 'bidding systems' and 'card-play techniques' against a challenging computer opponent.",
     "developer": "Arthur Walsh & Roger Harnish",
     "publisher": "Artworx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_bridge_6_0_iigs.png",
     "nameCh": "橋牌6.0",
     "descCh": "Bridge 6.0 是一款全面模擬經典的四人紙牌遊戲。玩家使用滑鼠“出價”並按照標準“合約橋”規則玩牌。遊戲玩法為初學者提供了“教程模式”，並為人工智能提供了可調整的技能水平，讓玩家可以練習“叫牌系統”和“打牌技巧”，對抗具有挑戰性的電腦對手。"
   },
@@ -292,7 +292,7 @@ window.games = [
     "desc": "In this unique physics-based puzzle game, you control a small ghost who must blow a 'fragile bubble' through a haunted mansion. Players use the mouse to rotate the ghost and 'puff' air to move the bubble, avoiding spikes, fans, and candles. The gameplay demands 'extreme precision' to navigate 35 rooms filled with traps without popping the bubble.",
     "developer": "ERE Informatique",
     "publisher": "Accolade",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Bubble_Ghost_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_bubble_ghost_1988_accolade.png",
     "nameCh": "泡泡幽靈",
     "descCh": "在這款獨特的基於物理的益智遊戲中，您控制一個小幽靈，它必須吹出一個“脆弱的泡泡”穿過一座鬧鬼的宅邸。玩家使用滑鼠旋轉幽靈並“吹”空氣來移動氣泡，避開尖刺、風扇和蠟燭。遊戲玩法需要“極高的精確度”，才能在 35 個佈滿陷阱的房間中穿行而不戳破泡泡。"
   },
@@ -306,7 +306,7 @@ window.games = [
     "desc": "California Games is an 'action sports' compilation featuring diverse events like 'skateboarding half-pipe', 'surfing', 'roller skating', and 'BMX trick racing'. Players compete for high scores representing a California county in a 'multi-event' tournament. The gameplay relies on 'timing and precise joystick or mouse movements' to execute tricks, catch waves, and navigate courses to achieve the best results in each sun-drenched discipline.",
     "developer": "Designer Software (Jimmy Huey)",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_california_games_iigs.png",
     "nameCh": "加州運動會",
     "descCh": "加州運動會是一個“極限運動”合集，包括“U型管滑板”、“衝浪”、“輪滑”和“BMX特技賽車”等多種項目。選手們代表加利福尼亞州的一個縣參加“多賽事”錦標賽，爭奪高分。遊戲玩法依靠“時機和精確的操縱桿或滑鼠移動”來執行技巧、捕捉波浪和導航路線，以在每個陽光普照的項目中取得最佳成績。"
   },
@@ -320,7 +320,7 @@ window.games = [
     "desc": "As Captain Blood, you pilot the 'Ark' spaceship through a fractal galaxy to find five clones. The gameplay centers on a complex 'icon-based interface' (UPCOM) to communicate with diverse alien species. You must negotiate for 'star coordinates', manage planetary resources, and 'teleport' aliens to exchange information, all while your character's health slowly deteriorates from a terminal curse.",
     "developer": "ERE Informatique (Alexis Martial & Jean-Michel Jarre)",
     "publisher": "Mindscape",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_captain_blood_1989_mindscape.jpg",
     "nameCh": "鐵血隊長",
     "descCh": "作為鐵血隊長，你駕駛“方舟”宇宙飛船穿過分形星系，尋找五個克隆人。遊戲玩法以復雜的“基於圖標的介面”（UPCOM）為中心，用於與不同的外星物種進行交流。你必須協商“恆星坐標”，管理行星資源，並“傳送”外星人以交換信息，而你的角色的健康狀況卻因絕症詛咒而慢慢惡化。"
   },
@@ -334,7 +334,7 @@ window.games = [
     "desc": "Carte Primus is a collection of five popular card games: 'Cribbage', 'Gin Rummy', 'Hearts', 'Pinochle', and 'Pitch'. Players use a 'mouse-driven interface' to interact with cards and game menus. The gameplay focuses on 'digital adaptations' of these traditional rulesets, allowing single players to compete against a 'computer AI' opponent in a straightforward format.",
     "developer": "David Manthey",
     "publisher": "David Manthey",
-    "screenshot": "/proxy/url/https%3A%2F%2Fimages.igdb.com%2Figdb%2Fimage%2Fupload%2Ft_720p%2Fscdrts.jpg",
+    "screenshot": "/screenshots/a2gs_carte_primus_1989_manthey_d_sw.jpg",
     "nameCh": "撲克牌合輯",
     "descCh": "Carte Primus 是五種流行紙牌遊戲的集合：“Cribbage”、“Gin Rummy”、“Hearts”、“Pinochle”和“Pitch”。玩家使用“滑鼠驅動的介面”與紙牌和遊戲菜單進行交互。遊戲玩法側重於這些傳統規則集的“數字改編”，允許單人玩家以簡單的形式與“電腦人工智慧”對手競爭。"
   },
@@ -348,7 +348,7 @@ window.games = [
     "desc": "Cavern Cobra is a fast-paced 'side-scrolling' action game where players pilot a high-tech combat helicopter. You must navigate through narrow, twisting 'subterranean caverns' to destroy enemy bases and 'rescue hostages'. The gameplay emphasizes 'precision flying' and rapid shooting, requiring you to manage fuel levels while dodging 'stalactites' and intense anti-aircraft fire from ground turrets and robotic guardians.",
     "developer": "Greg Hale",
     "publisher": "PBI Software",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_cavern_cobra_iigs.png",
     "nameCh": "洞窟眼鏡蛇",
     "descCh": "《Cavern Cobra》是一款快節奏的“橫向捲軸”動作遊戲，玩家可以駕駛高科技戰鬥直升機。你必須穿過狹窄、扭曲的“地下洞穴”，摧毀敵人的基地並“營救人質”。遊戲玩法強調“精確飛行”和快速射擊，要求你管理燃油水平，同時躲避“鐘乳石”以及來自地面砲塔和機器人守衛的猛烈防空火力。"
   },
@@ -362,7 +362,7 @@ window.games = [
     "desc": "Club Backgammon provides a digital rendition of the classic board game with three difficulty levels. Players use a 'mouse-driven interface' to roll dice and move checkers across 24 points. The gameplay includes an 'automatic scorekeeper', a doubling cube for high stakes, and a log to review previous moves during matches.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_club_backgammon_iigs.png",
     "nameCh": "西洋雙陸棋俱樂部",
     "descCh": "Club Backgammon 提供了經典棋盤遊戲的數字版本，具有三個難度級別。玩家使用“滑鼠驅動的介面”來擲骰子並在 24 個點上移動棋子。遊戲玩法包括“自動記分員”、高賭注的加倍立方體以及用於在比賽期間回顧之前動作的日誌。"
   },
@@ -378,7 +378,7 @@ window.games = [
     "developer": "Antoine Vignau & Olivier Zardini (Brutal Deluxe)",
     "publisher": "Brutal Deluxe",
     "file2": "Cogito_1992_Brutal_Deluxe_FW.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.brutaldeluxe.fr%2Fimages%2Fcoglog12.gif",
+    "screenshot": "/screenshots/a2gs_cogito_1992_brutal_deluxe_fw.gif",
     "nameCh": "我思",
     "descCh": "“Cogito”是一款基於網格的邏輯謎題，玩家必須重新排列圖塊以匹配目標模式。使用滑鼠，您可以水平和垂直滑動整行或整列。遊戲玩法強調“空間推理和策略”，因為每次移動都會同時移動多個棋子，需要仔細規劃才能在有限的移動次數內解決 100 個難度不斷增加的關卡。"
   },
@@ -395,7 +395,7 @@ window.games = [
     "descCh": "“Cogito”是一款基於網格的邏輯謎題，玩家必須重新排列圖塊以匹配目標模式。使用滑鼠，您可以水平和垂直滑動整行或整列。遊戲玩法強調“空間推理和策略”，因為每次移動都會同時移動多個棋子，需要仔細規劃才能在有限的移動次數內解決 100 個難度不斷增加的關卡。<br><br><span class=\"highlight\">註：此特別的「歸來 (Return)」版本支援 Second Sight VGA 顯示卡，能呈現更加豐富與鮮豔的色彩！</span>",
     "developer": "Antoine Vignau & Olivier Zardini",
     "publisher": "Brutal Deluxe",
-    "screenshot": "https://www.brutaldeluxe.fr/images/coglog12.gif",
+    "screenshot": "/screenshots/cogitoreturn.gif",
     "nameCh": "我思：歸來"
   },
   {
@@ -409,7 +409,7 @@ window.games = [
     "developer": "Kenrick Mock (Sound Barrier Systems)",
     "publisher": "",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/Columns/2Image/ColumnsGS.zip/Columns%20GS/ColumnsGS.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_columns_iigs.png",
     "nameCh": "寶石方塊GS",
     "descCh": "在這款落塊益智遊戲中，玩家排列三顆彩色寶石的“垂直柱”。您可以在顏色下降時“循環順序”，以創建三個或更多相同寶石的水平、垂直或對角線匹配。隨著速度的增加，遊戲玩法會挑戰你的“反應力和遠見”，需要戰略佈局來觸發“連鎖反應”並清除棋盤。"
   },
@@ -423,7 +423,7 @@ window.games = [
     "desc": "In this frantic arcade-style shooter, players use the mouse to navigate a ship through 'high-speed' levels. You must collect all 'crystals' on screen to open the exit portal while avoiding mines and diverse alien enemies. The gameplay emphasizes 'fast-paced' movement and 'rapid firing', featuring unique sound effects and increasingly chaotic waves across hundreds of levels.",
     "developer": "Rebecca Heineman",
     "publisher": "Cassidy & Greene",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_crystal_quest_1989_cassidy_greene.jpg",
     "nameCh": "水晶任務",
     "descCh": "在這款瘋狂的街機風格射擊遊戲中，玩家使用滑鼠在“高速”關卡中駕駛船隻。您必須收集屏幕上的所有“水晶”才能打開出口，同時避開地雷和各種外星敵人。遊戲玩法強調“快節奏”移動和“快速射擊”，具有獨特的音效和數百個關卡中日益混亂的波浪。"
   },
@@ -438,7 +438,7 @@ window.games = [
     "developer": "Lane Roath",
     "publisher": "Three Sixty",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_dark_castle_1989_09_22_iigs.png",
     "nameCh": "黑暗城堡 1989-09-22",
     "descCh": "在這款具有挑戰性的平台遊戲中，您將引導鄧肯王子穿過 14 個危險的房間，擊敗黑騎士。遊戲玩法採用獨特的控制方案，使用按鍵進行移動，使用滑鼠瞄準石頭或火球。你必須在管理有限的物資的同時，穿過陷阱、攀爬繩索、與蝙蝠、老鼠和巫師等敵人作戰。"
   },
@@ -453,7 +453,7 @@ window.games = [
     "developer": "ICOM Simulations",
     "publisher": "Mindscape",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/DejaVu2/2Image/Deja_Vu_2.zip/Deja%20Vu%202/Deja%20Vu%20II%20Dk2%20(LoGo%20crack).po",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_deja_vu_ii_iigs.png",
     "nameCh": "似曾相識2：迷失拉斯維加斯",
     "descCh": "作為偵探西奧多·“艾斯”·哈丁，你被綁架並被迫為黑幫老大追回 10 萬美元。這款第一人稱圖形冒險遊戲採用“點擊”介面，玩家可以管理“庫存”並選擇“動詞”與對象進行交互。遊戲玩法強調“基於邏輯的謎題”和對拉斯維加斯不同地點的仔細調查，以避免多個“死胡同”場景和必然的死亡。"
   },
@@ -467,7 +467,7 @@ window.games = [
     "desc": "In this naval combat simulator, you command a Fletcher-class destroyer during WWII. Players manage multiple stations, including the 'Bridge, Radar, Anti-Aircraft guns, and Depth Charge racks'. The gameplay focuses on 'strategic multitasking', requiring you to hunt enemy submarines and defend against air raids while navigating through various historical missions in the Pacific.",
     "developer": "Michael Kosaka & Chuck Sommerville",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_destroyer_iigs.png",
     "nameCh": "驅逐艦",
     "descCh": "在這款海戰模擬器中，您將在二戰期間指揮一艘弗萊徹級驅逐艦。玩家管理多個站點，包括“艦橋、雷達、高射砲和深水炸彈架”。遊戲玩法側重於“戰略多任務”，要求你在太平洋上執行各種歷史任務的同時，獵殺敵方潛艇並防禦空襲。"
   },
@@ -482,7 +482,7 @@ window.games = [
     "descCh": "《毀滅戰士》(Doom) 是 id Software 於1993年推出的開創性第一人稱射擊遊戲。玩家扮演太空陸戰隊員（Doomguy），對抗湧入的地獄惡魔大軍。DOOM IIgs 是 Webifi 於2026年針對 Apple IIgs 開發的移植作品，以 65816 組合語言編寫，在 160x168 解析度下呈現帶紋理的立體空間與音效，挑戰 Apple IIgs 硬體極限。",
     "developer": "Webifi",
     "publisher": "id Software (Original) / Webifi",
-    "screenshot": "https://raw.githubusercontent.com/Webifi/iigs-doom/main/docs/images/title-color.png",
+    "screenshot": "/screenshots/iigs-doom.png",
     "nameCh": "毀滅戰士 IIgs",
     "diskSlots": ["s7d1"]
   },
@@ -497,7 +497,7 @@ window.games = [
     "developer": "Microids",
     "publisher": "Broderbund",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_downhill_challenge_iigs.png",
     "nameCh": "極速高山滑雪",
     "descCh": "Downhill Challenge 是一款以動作為導向的運動模擬遊戲，具有四個滑雪項目：“速降、迴轉、大迴轉和跳台滑雪”。玩家選擇他們的裝備，並在三個難度級別上與“時間限制”或電腦對手競爭。遊戲玩法強調“反應和節奏”，使用第一人稱或第三人稱視角來導航大門並避開障礙物，同時保持最大速度到達終點線。"
   },
@@ -512,7 +512,7 @@ window.games = [
     "developer": "Rebecca Heineman",
     "publisher": "Interplay Productions",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/DragonWars/2Image/Dragon_Wars.zip/Dragon%20Wars/Dragon%20Wars.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_dragon_wars_iigs.png",
     "nameCh": "龍之戰爭",
     "descCh": "《龍之戰爭》是《冰城傳奇》的續作。遊戲的主角是迪爾蒙市的四名冒險家。遊戲玩法側重於回合製戰鬥和復雜地下城的第一人稱探索。它強調基於深度技能的進展系統和基於段落的故事講述。玩家必須解決謎題並使用特定的角色能力與環境互動。"
   },
@@ -527,7 +527,7 @@ window.games = [
     "desc": "In this surreal graphic adventure, players are trapped inside their own 'distorted dream' and must find a way to wake up. Using a 'point-and-click' interface combined with text input, you explore bizarre locations like a department store in the clouds or a high-tech fortress. The gameplay focuses on 'solving inventory-based puzzles' and interacting with strange characters, requiring creative logic to avoid 'dream-logic traps' and survive the nightmare.",
     "developer": "Naughty Dog (Andy Gavin & Jason Rubin)",
     "publisher": "Baudville",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_dream_zone_iigs.png",
     "nameCh": "夢幻地帶",
     "descCh": "在這場超現實的圖形冒險中，玩家被困在自己的“扭曲的夢境”中，必須找到醒來的方法。使用“點擊”介面與文本輸入相結合，您可以探索奇異的地點，例如雲中的百貨商店或高科技堡壘。遊戲玩法的重點是“解決基於庫存的謎題”並與奇怪的角色互動，需要創造性的邏輯來避免“夢想邏輯陷阱”並在噩夢中生存。"
   },
@@ -542,7 +542,7 @@ window.games = [
     "developer": "Steven Chiang, Dave Seah & James Brookes",
     "publisher": "DreamWorld",
     "file2": "Dueltris_1992_DreamWorld_FW_a_non_boot.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.whatisthe2gs.apple2.org.za%2Ffiles%2FDuelTris%2FScreenGrab_2%2Fduel_tris_shot2.gif",
+    "screenshot": "/screenshots/a2gs_dueltris_1992_dreamworld_fw_a_non_boot.gif",
     "nameCh": "對戰俄羅斯方塊",
     "descCh": "DuelTris 是經典落塊拼圖的競爭性“面對面”版本。兩名玩家在分屏上同時進行比賽，目標是清除線路，將“垃圾行”發送到對手一側。遊戲玩法強調“速度和侵略性策略”，具有能力提升和特殊方塊，可以阻礙其他玩家的進度或清除自己棋盤的大部分以贏得比賽。"
   },
@@ -556,7 +556,7 @@ window.games = [
     "desc": "Dungeon Master is a pioneering 'real-time' first-person dungeon crawler where players lead a party of four champions to defeat the evil Lord Chaos. Using a 'mouse-driven interface', you navigate a multi-level labyrinth, solving environmental puzzles and engaging in tactical combat. Characters improve their skills in four disciplines—'Fighter, Ninja, Priest, and Wizard'—simply by performing related actions rather than earning traditional experience points. The gameplay emphasizes 'resource management', requiring players to monitor the party's hunger, thirst, and light sources while discovering powerful 'spell runes' to cast magic in real-time.",
     "developer": "Don Jordan",
     "publisher": "FTL",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.whatisthe2gs.apple2.org.za%2Ffiles%2FDungeonMaster%2FScreenGrab_1%2Fdungeonshot1.gif",
+    "screenshot": "/screenshots/a2gs_dungeon_master_1989_ftl.gif",
     "nameCh": "地下城主",
     "descCh": "《地下城主》是一款開創性的“實時”第一人稱地下城探索遊戲，玩家將帶領四名冠軍組成的隊伍擊敗邪惡的混沌領主。使用“滑鼠驅動的介面”，您可以在多層迷宮中導航，解決環境難題並參與戰術戰鬥。角色只需執行相關動作即可提高“戰士、忍者、牧師和巫師”四個領域的技能，而不是賺取傳統的經驗值。遊戲玩法強調“資源管理”，要求玩家監控隊伍的飢餓、口渴和光源，同時發現強大的“法術符文”來實時施展魔法。"
   },
@@ -570,7 +570,7 @@ window.games = [
     "desc": "Fast Break is a three-on-three basketball simulation that emphasizes both arcade action and strategic coaching. Players can choose from a variety of 'pre-set plays' or design their own using a built-in 'play editor'. The gameplay features a side-scrolling court where you control individual players to 'dribble, pass, and shoot', while managing your team's stamina and fouls to win matches or compete in a full tournament mode.",
     "developer": "Greg Hospelhorn & George Wong",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_fast_break_iigs.png",
     "nameCh": "3對3鬥牛",
     "descCh": "Fast Break 是一款三對三的籃球模擬遊戲，強調街機動作和策略指導。玩家可以從各種“預設遊戲”中進行選擇，也可以使用內置的“遊戲編輯器”設計自己的遊戲。遊戲玩法採用橫向捲軸球場，您可以控制各個球員“運球、傳球和射門”，同時管理球隊的體力和犯規，以贏得比賽或在完整的錦標賽模式中競爭。"
   },
@@ -584,7 +584,7 @@ window.games = [
     "desc": "Final Assault is a realistic 'mountain climbing' simulator set in the treacherous Alps. Players must choose a trail, manage essential gear like 'ropes and ice axes', and monitor their 'stamina and body temperature'. The gameplay focuses on 'precision timing' across first-person 3D landscapes, requiring you to carefully place your hands and feet while navigating 'crevasses, rock falls, and sudden blizzards' to reach the summit before sunset.",
     "developer": "Infogrames",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_final_assault_iigs.png",
     "nameCh": "終極登山",
     "descCh": "Final Assault 是一款真實的“登山”模擬器，背景設定在危險的阿爾卑斯山。玩家必須選擇一條路線，管理“繩索和冰斧”等基本裝備，並監控他們的“耐力和體溫”。遊戲玩法側重於第一人稱 3D 景觀中的“精確計時”，要求你小心地放置手腳，同時穿越“裂縫、岩石墜落和突然的暴風雪”，以便在日落之前到達山頂。"
   },
@@ -598,7 +598,7 @@ window.games = [
     "desc": "Firepower is a top-down tank combat game where players navigate expansive landscapes to destroy enemy bases and capture flags. The gameplay features a 'split-screen' mode for two players on one computer or a pioneering 'modem connection' for real-time remote play and chatting. Players must manage an 'unlimited supply of tanks' to demolish buildings, run over enemy soldiers, and strategically place 'mines' that can damage both friend and foe. The objective in a two-player match is to 'capture the enemy flag' and safely return it to your home base to secure victory.",
     "developer": "Stephen Lepisto",
     "publisher": "MicroIllusions",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_firepower_1989_microillusions.jpg",
     "nameCh": "火網大戰",
     "descCh": "《Firepower》是一款自上而下的坦克戰鬥遊戲，玩家可以在廣闊的地形中航行，摧毀敵人的基地並奪取旗幟。該遊戲的特點是“分屏”模式，可供兩名玩家在一台電腦上進行，或採用開創性的“調製解調器連接”模式，用於實時遠程遊戲和聊天。玩家必須管理“無限供應的坦克”來摧毀建築物，碾壓敵方士兵，並有策略地放置可以傷害朋友和敵人的“地雷”。兩人比賽的目標是“奪取敵方旗幟”並將其安全帶回自己的基地以確保勝利。"
   },
@@ -614,7 +614,7 @@ window.games = [
     "descCh": "《Freegemas 寶石方塊》是經典開源三消益智遊戲的 Apple IIgs 原生移植版，由 anomixer 於 2026 年以 65816 組合語言（Merlin32）專為 GS/OS 環境打造。遊戲採用 320×200 Super Hi-Res 與逐行 16 色調色盤呈現精美對稱的木質棋盤與像素寶石，並透過 Ensoniq 5503 DOC 音效晶片提供流暢的雙緩衝背景音樂與 PCM 音效。支援計時賽與無盡模式、完整鍵盤與滑鼠拖曳操作，以及最高分紀錄持久化儲存。",
     "developer": "anomixer (IIGS port) / Jose Linares (JAVILOP)",
     "publisher": "anomixer",
-    "screenshot": "https://raw.githubusercontent.com/anomixer/freegemas/master/iigs/screenshots/screenshot2.png",
+    "screenshot": "/screenshots/freegemas.png",
     "nameCh": "寶石方塊：自由版"
   },
   {
@@ -630,7 +630,7 @@ window.games = [
     "descCh": "《烈火金剛》是一款回合製策略遊戲，玩家可以在偏遠星球上競爭開採寶貴的礦石。每個玩家都指揮一艘“運輸船”和一支由“坦克、螃蟹和氣象船”等特種車輛組成的車隊。該遊戲的獨特之處在於它的“實時時鐘”，它限制了每個玩家回合的持續時間，以及它的“漲潮和落潮”，可以困住或摧毀陸地單位。你必須平衡礦石收集和戰術戰鬥，以保護你的收穫並在星球變得太不穩定而無法留下之前確保勝利。",
     "developer": "Brainstorm Software (Francois Uhrich & Nicolas Bergeret)",
     "publisher": "Infogrames",
-    "screenshot": "https://www.brutaldeluxe.fr/products/thirdparties/fmp/images/fmp.jpg",
+    "screenshot": "/screenshots/fmp.jpg",
     "nameCh": "烈火金剛"
   },
   {
@@ -644,7 +644,7 @@ window.games = [
     "developer": "Bright Software (Joerg Kienzle, Yann Le Tensorer & Henrik Gudat)",
     "publisher": "Toolbox & Seven Hills",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_gate_iigs.png",
     "nameCh": "時空之門",
     "descCh": "《GATE》是一款自上而下的動作冒險遊戲，玩家可以探索一系列危險的關卡，取回文物並擊敗敵人。遊戲玩法具有流暢、多向滾動的特點，並強調使用各種武器的“快節奏戰鬥”。玩家必須在迷宮般的環境中導航，找到“鑰匙卡”來解鎖通道，並在與機器人守護者戰鬥時管理自己的“健康和氧氣”。該遊戲因其“高速性能”和令人印象深刻的 16 色圖形而在 IIGS 上廣為人知。"
   },
@@ -658,7 +658,7 @@ window.games = [
     "desc": "Gauntlet is a classic 'hack-and-slash' dungeon crawler where players choose from four heroes: 'Warrior, Valkyrie, Wizard, or Elf'. The gameplay involves navigating endless top-down labyrinths, destroying 'monster generators', and collecting treasure. You must maintain your 'health', which doubles as a timer that depletes over time, by finding food while fighting through overwhelming hordes of ghosts and demons.",
     "developer": "Atari Games",
     "publisher": "Mindscape",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_gauntlet_iigs.png",
     "nameCh": "聖鎧傳說",
     "descCh": "Gauntlet 是一款經典的“砍殺”地下城探索遊戲，玩家可以從四種英雄中進行選擇：“戰士、瓦爾基里、巫師或精靈”。遊戲玩法包括穿越無盡的自上而下的迷宮、摧毀“怪物生成器”和收集寶藏。你必須通過在與壓倒性的鬼魂和惡魔的戰鬥中尋找食物來維持你的“健康”，它同時也是一個隨著時間的推移而耗盡的計時器。"
   },
@@ -672,7 +672,7 @@ window.games = [
     "desc": "GBA Championship Basketball: Two on Two is an arcade-style basketball simulation featuring fast-paced action. Players control two team members using a 'side-scrolling perspective' of the court. The gameplay emphasizes 'speed and aggressive play', including features like the ability to 'call picks', 'steal the ball', and execute dramatic 'dunk shots'. You can play against the computer AI or challenge a friend in 'head-to-head' mode, aiming to win the championship title.",
     "developer": "Gamestar (Paul Terry & Jack Thornton)",
     "publisher": "Activision",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_gba_championship_basketball_two-on-two_1987_gamestar_activision.jpg",
     "nameCh": "GBA 冠軍籃球：2對2鬥牛",
     "descCh": "GBA 冠軍籃球：2對2鬥牛是一款街機風格的籃球模擬遊戲，具有快節奏的動作。玩家使用球場的“橫向滾動視角”控制兩名隊員。遊戲玩法強調“速度和侵略性遊戲”，包括“呼叫選秀”、“搶斷球”和執行戲劇性“扣籃”等功能。你可以與電腦AI對戰，也可以在“面對面”模式中挑戰朋友，力爭贏得冠軍頭銜。"
   },
@@ -687,7 +687,7 @@ window.games = [
     "developer": "Mark Manyen",
     "publisher": "Software Toolworks",
     "file2": "Cribbage__Gin_King_1990_The_Software_Toolworks.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Gin_King_Cribbage_King_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_cribbage_gin_king_1990_the_software_toolworks.png",
     "nameCh": "篋牌/金剛撲克",
     "descCh": "“Cribbage King / Gin King”是一款包含兩種流行紙牌遊戲的軟體彙編。玩家可以與電腦人工智慧對手或朋友競爭。 “滑鼠驅動的介面”可以輕鬆進行卡片管理和分數跟踪。遊戲玩法需要了解“Cribbage”（一種涉及“pegging”和“hands”的基於積分的遊戲）和“Gin Rummy”（一種融合遊戲，玩家嘗試組成集合併運行“go gin”）的具體規則和策略。"
   },
@@ -702,7 +702,7 @@ window.games = [
     "developer": "Visual Concepts (Jim Coliz Jnr & Darren Bartlett)",
     "publisher": "Britannica / Fanfare",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/GnarlyGolf/2Image/Gnarly_Golf.zip/Gnarly%20Golf/Gnarly%20Golf2.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_gnarly_golf_iigs.png",
     "nameCh": "狂野高爾夫",
     "descCh": "《Gnarly Golf》是一款經典、古怪的迷你高爾夫影片遊戲，於 1989 年在 Apple IIGS 電腦上發布，以其狂野、基於物理的球洞而聞名，這些球洞違背了現實世界的高爾夫規則，提供了有趣的街機風格挑戰、荒謬的障礙和當時獨特的遊戲玩法。"
   },
@@ -716,7 +716,7 @@ window.games = [
     "desc": "Grand Prix Circuit is a Formula One racing simulation game that offers a cockpit view experience with various difficulty levels and race modes. ",
     "developer": "Distinctive Software",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_grand_prix_circuit_iigs.png",
     "nameCh": "一級方程式賽車",
     "descCh": "Grand Prix Circuit 是一款一級方程式賽車模擬遊戲，提供各種難度級別和比賽模式的駕駛艙視圖體驗。"
   },
@@ -730,7 +730,7 @@ window.games = [
     "desc": "Recruited by the CIA, you must remotely infiltrate a high-security facility to steal the 'Doomsday Papers'. The gameplay features a 'four-way monitor system' where you coordinate three 'Mobile Remote Units' (robots). You must 'tap into surveillance cameras', record empty room footage to 'loop as false input', and bypass guards and sensors in 'real-time' while managing the complex terminal interface.",
     "developer": "Steve Cartwright",
     "publisher": "Activision",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.whatisthe2gs.apple2.org.za%2Ffiles%2FHackerII%2FScreenGrab_2%2Fhacker2shot2.gif",
+    "screenshot": "/screenshots/a2gs_hacker_ii_1987_activision.gif",
     "nameCh": "駭客任務 2：末日文件",
     "descCh": "你被中央情報局招募，必須遠程滲透一個高度安全的設施來竊取“末日文件”。遊戲玩法具有“四向監控系統”，您可以在其中協調三個“移動遠程單元”（機器人）。您必須“利用監控攝像頭”，記錄空房間鏡頭以“作為錯誤輸入循環播放”，並“實時”繞過警衛和傳感器，同時管理複雜的終端介面。"
   },
@@ -745,7 +745,7 @@ window.games = [
     "developer": "Roger Keating & Ian Trout",
     "publisher": "Strategic Studies Group",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_halls_of_montezuma_iigs.png",
     "nameCh": "美墨之戰：蒙特祖馬之殿",
     "descCh": "Halls of Montezuma 是一款經典的回合製策略遊戲，記錄了美國海軍陸戰隊的歷史戰役。該遊戲採用了 SSG 開發的強大的“Battlefront”引擎。"
   },
@@ -759,7 +759,7 @@ window.games = [
     "desc": "HardBall! is a pioneer in baseball simulations. It was the only baseball simulation available for the IIGS platform at the time.",
     "developer": "Distinctive Software (Dan Thompson)",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_hardball_iigs.png",
     "nameCh": "硬式棒球!",
     "descCh": "硬式棒球！是棒球模擬領域的先驅。這是當時 IIGS 平台上唯一可用的棒球模擬。"
   },
@@ -773,7 +773,7 @@ window.games = [
     "desc": "In Hostage: Rescue Mission, players command a specialized anti-terrorist squad tasked with infiltrating a foreign embassy overrun by terrorists. The mission is divided into three tactical phases: positioning snipers around the building, rappelling teams to breach the windows, and engaging enemies in room-to-room combat to secure the hostages. Combining stealth, strategy, and first-person action, the game offers a high-stakes simulation of a counter-terrorism operation.",
     "developer": "Infogrames",
     "publisher": "Mindscape",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Hostage_Rescue_Mission_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_hostage_1990_mindscape.png",
     "nameCh": "人質：救援任務",
     "descCh": "在《人質：救援任務》中，玩家指揮一支專門的反恐小隊，其任務是滲透到被恐怖分子佔領的外國大使館。該任務分為三個戰術階段：在建築物周圍部署狙擊手、用繩索下降團隊突破窗戶，以及與敵人進行逐室戰鬥以保護人質。該遊戲結合了潛行、策略和第一人稱動作，提供了高風險的反恐行動模擬。"
   },
@@ -788,7 +788,7 @@ window.games = [
     "desc": "Hover Blade is a fast-paced 3D shooter and racing game where players pilot a high-tech hovercraft. You must navigate through futuristic corridors, skillfully dodging obstacles while blasting enemy drones and turrets. The gameplay emphasizes high-speed reflexes, precise maneuvering, and tactical shooting to clear increasingly difficult levels within a sleek graphical environment.",
     "developer": "Shiraz Akmal & Eric Boden",
     "publisher": "MCX",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_hover_blade_iigs.png",
     "nameCh": "懸浮之刃",
     "descCh": "Hover Blade 是一款快節奏的 3D 射擊和賽車遊戲，玩家可以駕駛高科技氣墊船。你必須穿過未來派的走廊，巧妙地躲避障礙物，同時轟炸敵人的無人機和砲塔。遊戲玩法強調高速反應、精確機動和戰術射擊，以在時尚的圖形環境中清除越來越困難的關卡。"
   },
@@ -802,7 +802,7 @@ window.games = [
     "desc": "As Captain Ramius, you navigate the Red October toward U.S. waters to defect. This mouse-driven simulation combines strategy and navigation. Players must manage sonar, engines, and weapons while using the silent 'caterpillar drive' to evade the Soviet Navy through obstacle-filled channels, ultimately attempting a successful rendezvous with American forces.",
     "developer": "John Brooks, Todd Daugherty & Alex Villagran",
     "publisher": "Software Toolworks",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_hunt_for_red_october_iigs.png",
     "nameCh": "獵殺紅色十月",
     "descCh": "作為拉米斯船長，你駕駛紅色十月號前往美國水域叛逃。這種滑鼠驅動的模擬結合了策略和導航。玩家必須管理聲納、發動機和武器，同時使用無聲的“毛毛蟲驅動器”通過充滿障礙的通道躲避蘇聯海軍，最終嘗試與美軍成功會合。"
   },
@@ -816,7 +816,7 @@ window.games = [
     "desc": "In this action-platformer, you infiltrate Elvin Atombender's fortress consisting of eight towers. Players must dodge diverse security robots, search furniture for passcodes, and solve musical puzzles within an eight-hour limit. The gameplay focuses on precision jumping, strategic lift management, and collecting melody fragments to access the final control room.",
     "developer": "Novotrade",
     "publisher": "Epyx",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Impossible_Mission_II_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_impossible_mission_ii_1989_epyx.png",
     "nameCh": "不可能的任務2",
     "descCh": "在這款動作平台遊戲中，您將潛入 Elvin Atombender 的由八座塔樓組成的堡壘。玩家必須在八小時內躲避各種安全機器人、搜索家具尋找密碼並解決音樂謎題。遊戲玩法側重於精確跳躍、戰略升降機管理以及收集旋律片段以進入最終控制室。"
   },
@@ -830,7 +830,7 @@ window.games = [
     "desc": "In this logic-based puzzle game, players must identify 'invisible' creatures by observing their reactions to various items. Using deductive reasoning, you place objects like fans or lights to see how the bugs interact with them. The goal is to map out the bugs' hidden locations and movement patterns within a grid-based environment to clear each level.",
     "developer": "Jeremy Rand",
     "publisher": "",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_invisible_bugs_800k.png",
     "nameCh": "隱形蟲",
     "descCh": "在這款基於邏輯的益智遊戲中，玩家必須通過觀察“隱形”生物對各種物品的反應來識別它們。使用演繹推理，您可以放置風扇或燈等物體來觀察蟲子如何與它們相互作用。目標是在基於網格的環境中繪製出蟲子的隱藏位置和移動模式，以清除每個級別。"
   },
@@ -844,7 +844,7 @@ window.games = [
     "desc": "In this mouse-driven puzzle game: Kaleidokubes, players arrange cubes divided into four multi-colored triangles. You must match the colors on adjacent sides to place a cube on the grid, earning more points for multiple successful connections. Players can rotate cubes strategically to fit or compete against the clock and computer opponents.",
     "developer": "Bob & Betsy Couch",
     "publisher": "Artworx",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_kaleidokubes_1989_artworx.jpg",
     "nameCh": "萬花筒方塊",
     "descCh": "在這款滑鼠驅動的益智遊戲：Kaleidokubes 中，玩家將立方體排列成四個彩色三角形。您必須匹配相鄰邊的顏色才能將立方體放置在網格上，多次成功連接即可獲得更多積分。玩家可以策略性地旋轉立方體以適應或與時鐘和電腦對手競爭。"
   },
@@ -859,7 +859,7 @@ window.games = [
     "desc": "In this humorous first-person RPG, you control Keef, an exiled orphan. Players explore cities and dungeons using a mouse-driven interface to 'Steal,' 'Look,' or 'Cast' spells. The gameplay blends thievery—like disarming traps and looting houses—with real-time combat and a unique alchemy system for crafting magic.",
     "developer": "Naughty Dog (Andy Gavin & Jason Rubin)",
     "publisher": "Electronic Arts",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_keef_the_thief_iigs.png",
     "nameCh": "神偷傳奇",
     "descCh": "在這款幽默的第一人稱角色扮演遊戲中，您控制的是被流放的孤兒 Keef。玩家使用滑鼠驅動的介面來探索城市和地下城，以“偷”、“看”或“施展”咒語。遊戲玩法將盜竊（如解除陷阱和搶劫房屋）與實時戰鬥和用於製作魔法的獨特煉金術系統融為一體。"
   },
@@ -874,7 +874,7 @@ window.games = [
     "developer": "Doug Sharp",
     "publisher": "Cinemaware",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_king_of_chicago_iigs.png",
     "nameCh": "芝加哥之王",
     "descCh": "以 1930 年代為背景，玩家的目標是成為芝加哥新的犯罪頭目。這款滑鼠驅動的遊戲具有多種功能，包括通過思想泡泡做出決策、戰略幫派管理以及駕車射擊等動作序列。你必須平衡暴民活動——賄賂、爆炸和賭博——同時讓你的女朋友開心，以避免多次“遊戲結束”的情況。"
   },
@@ -888,7 +888,7 @@ window.games = [
     "desc": "In this classic action-adventure, you control Armakuni through isometric screens to avenge your clan. Gameplay blends martial arts combat, weapon mastery (like the katana and nunchaku), and environmental puzzles. You must navigate treacherous terrain with precision jumps and collect key items to infiltrate the evil Shogun’s palace.",
     "developer": "System 3",
     "publisher": "Activision",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_last_ninja_iigs.png",
     "nameCh": "最後的忍者",
     "descCh": "在這款經典動作冒險遊戲中，您通過等距屏幕控制阿瑪庫尼，為您的部落復仇。遊戲玩法融合了武術戰鬥、武器掌握（如武士刀和雙節棍）和環境謎題。你必須通過精確的跳躍穿越危險的地形並收集關鍵物品以滲透邪惡幕府將軍的宮殿。"
   },
@@ -903,7 +903,7 @@ window.games = [
     "desc": "As 38-year-old virgin Larry Laffer, you explore the city of 'Lost Wages' to find love. This graphic adventure uses a text parser for commands and mouse/keys for movement. You must solve inventory-based puzzles, manage money by gambling at casinos, and successfully woo various women before a two-hour real-time limit expires.",
     "developer": "Al Lowe",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_leisure_suit_larry_iigs.png",
     "nameCh": "幻想空間",
     "descCh": "扮演 38 歲的處男Larry Laffer，你將探索“失去工資”的城市尋找愛情。這個圖形冒險使用文本解析器來執行命令，並使用滑鼠/鍵來進行移動。你必須解決基於庫存的謎題，通過在賭場賭博來管理資金，並在兩小時的實時限製到期之前成功吸引各種女性。"
   },
@@ -918,7 +918,7 @@ window.games = [
     "developer": "Mark Manyen & Jacob P. Smith",
     "publisher": "Software Toolworks",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/LifeDeath/2Image/Life_and_Death.zip/Life%20And%20Death/Life%20and%20Death%20Dk2.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_life_and_death_iigs.png",
     "nameCh": "生與死",
     "descCh": "作為一名住院外科醫生，您在進行複雜的手術之前通過體檢和 X 射線對患者進行診斷。使用滑鼠驅動的介面，您必須保持無菌環境，進行麻醉，並精確使用手術刀和縫合線等手術工具。一個錯誤，例如未能控制出血，就會導致患者死亡。"
   },
@@ -933,7 +933,7 @@ window.games = [
     "developer": "Steve Vance, Frank Andrews & Todd Harris",
     "publisher": "Lawrence Productions",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_lost_tribe_iigs.png",
     "nameCh": "失落的部落",
     "descCh": "在這款史前生存策略遊戲中，您帶領部落穿越火山噴發後的危險地帶。玩家必須管理有限的資源，做出關鍵的領導決策，並分配時間進行狩獵、採集和偵察。我們的目標是安全到達傳奇的新家，同時在掠食者和惡劣的環境事件中倖存下來。"
   },
@@ -947,7 +947,7 @@ window.games = [
     "desc": "In this colorful puzzle game, players must clear a grid by matching groups of identical shapes or icons. Using the mouse, you select and swap adjacent pieces to create horizontal or vertical lines. The game challenges your speed and pattern recognition as levels become increasingly complex with obstacles and time limits, requiring strategic thinking to achieve high scores.",
     "developer": "Paul Gauthier",
     "publisher": "Baudville",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_mad_match_1989_baudville.jpg",
     "nameCh": "瘋狂配對",
     "descCh": "在這款色彩繽紛的益智遊戲中，玩家必須通過匹配相同形狀或圖標的組來清除網格。使用滑鼠，您可以選擇並交換相鄰的部分以創建水平或垂直線。該遊戲挑戰你的速度和模式識別能力，因為關卡變得越來越複雜，有障礙和時間限制，需要戰略思維才能獲得高分。"
   },
@@ -961,7 +961,7 @@ window.games = [
     "desc": "In this classic 'count and capture' strategy game, players aim to collect the most seeds in their personal store (Mancala). On your turn, you pick up all seeds from one of your pits and 'sow' them one by one counter-clockwise into subsequent pits. Strategic rules allow for extra turns if the last seed lands in your store, or capturing opponent's seeds if it lands in an empty pit on your side.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Mancala_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_mancala_1988_california_dreams.png",
     "nameCh": "非洲寶石棋",
     "descCh": "在這款經典的“計數和捕獲”策略遊戲中，玩家的目標是在自己的個人商店（Mancala）中收集最多的種子。輪到你時，你從一個坑中拾起所有種子，然後將它們一粒一粒地逆時針“播種”到後續的坑中。如果最後一顆種子落在你的商店中，戰略規則允許額外回合，或者如果對手的種子落在你這邊的空坑中，則捕獲對手的種子。"
   },
@@ -975,7 +975,7 @@ window.games = [
     "desc": "Using a mouse or joystick, players guide a marble through six isometric, gravity-defying obstacle courses. You must reach the finish line within a strict time limit while avoiding pits, enemies, and environmental hazards. The physics-based gameplay rewards momentum control and precision movement across increasingly treacherous platforms and narrow pathways.",
     "developer": "Will Harvey",
     "publisher": "Electronic Arts",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Marble_Madness%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_marble_madness_iigs.png",
     "nameCh": "瘋狂彈珠",
     "descCh": "玩家使用滑鼠或操縱桿引導彈珠穿過六個等距的、反重力的障礙物。你必須在嚴格的時間限制內到達終點線，同時避開坑、敵人和環境危害。基於物理的遊戲玩法獎勵在日益危險的平台和狹窄路徑上的動量控制和精確移動。"
   },
@@ -990,7 +990,7 @@ window.games = [
     "developer": "Farfetch Software",
     "publisher": "Big Red Computer Club",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/MazerII/2Image/Mazer_II.zip/Mazer%20II/Mazer%20II.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_mazer_ii_iigs.png",
     "nameCh": "迷宮大冒險 2",
     "descCh": "在這款自上而下的迷宮爬行遊戲中，玩家將穿越充滿陷阱和機械敵人的複雜走廊。使用滑鼠或鍵盤，您必須收集彩色鑰匙來解鎖門並找到能量道具來增強您的健康。遊戲強調探索、躲避危險的快速反應以及戰略資源管理以到達每個越來越困難的樓層的出口。"
   },
@@ -1005,7 +1005,7 @@ window.games = [
     "desc": "Milestones 2000 is an acclaimed card and road race strategy game developed by Ken Franklin in 1990 for the Apple IIgs, inspired by the classic French card game Mille Bornes. Operating entirely with a smooth mouse-driven desktop GUI under System 5 and System 6, players compete against an aggressive computer opponent in a cross-country race to reach 1,500 or 2,000 kilometers first. Strategically deploy distance cards (50, 100, 150, 200, 400 km) while sabotaging your rival with hazard cards such as flat tires, accidents, out-of-gas, and speed limits, or protect yourself with immune safety cards. Distributed originally under Franklin's charitable 'ReliefWare' model where user donations directly supported homeless shelters, Milestones 2000 remains one of the most beloved and replayable casual strategy games in the Apple IIgs library.",
     "developer": "Ken Franklin",
     "publisher": "Ken Franklin (ReliefWare)",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/Milestones2000/ScreenGrab_1/ms2000_shot.gif",
+    "screenshot": "/screenshots/a2gs_milestones_2000_1990_franklin_ken_fw.gif",
     "nameCh": "里程碑 2000",
     "descCh": "《里程碑 2000》(Milestones 2000) 是由 Ken Franklin 於 1990 年為 Apple IIgs 開發的極受歡迎卡牌策略名作，改編自法國經典賽車卡牌桌遊《千哩尋蹤》(Mille Bornes)。遊戲在 GS/OS 桌面環境下全滑鼠操作運行，玩家必須在橫越國境的公路競速中與毫不留情的電腦對手對決，率先抵達 1,500 或 2,000 公里終點者獲勝。玩家需先打出「GO」卡啟程，出示各類里程卡（50、100、150、200、400 公里）前進，同時打出爆胎、車禍、缺油、限速 100 公里等陷阱卡阻礙對手，或裝備安全防護卡免疫傷害。作者當年以獨創的「慈善軟體」(ReliefWare) 模式發行，將玩家註冊贊助款項全數捐給街友慈善機構，是 Apple IIgs 平台上最耐玩且廣受讚譽的益智經典之一。",
     "diskSlots": ["s7d1", "s7d2"]
@@ -1020,7 +1020,7 @@ window.games = [
     "desc": "This mouse-driven sports simulation features four themed 18-hole courses with various obstacles like windmills and water hazards. Players must carefully adjust their aim, stance, and power meter to sink the ball in as few strokes as possible. The game supports up to four players, emphasizing precision, physics, and strategic banking shots to master each unique green.",
     "developer": "Ross Salas & Tanager Software Productions",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_mini_putt_iigs.png",
     "nameCh": "迷你高爾夫",
     "descCh": "這款滑鼠驅動的運動模擬遊戲設有四個主題 18 洞球場，並設有風車和水障礙等各種障礙。球員必須仔細調整他們的目標、站姿和功率計，以盡可能少的擊球次數擊球。該遊戲最多支持四名玩家，強調精確性、物理性和戰略性傾斜擊球，以掌握每個獨特的果嶺。"
   },
@@ -1035,7 +1035,7 @@ window.games = [
     "desc": "In this educational adventure, you help Mother Goose find missing items from famous nursery rhymes. Using a simple mouse-driven interface, players explore a colorful world, pick up lost objects like Bo Peep’s sheep or Jack’s bucket, and return them to the correct characters. The goal is to restore order to the fantasy land through exploration and basic inventory-based puzzles.",
     "developer": "Roberta Williams",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_mixed_up_mother_goose_iigs.png",
     "nameCh": "鵝媽媽童謠",
     "descCh": "在這次教育冒險中，您將幫助鵝媽媽找到著名童謠中缺失的物品。使用簡單的滑鼠驅動介面，玩家可以探索豐富多彩的世界，撿起波皮普的羊或傑克的水桶等丟失的物品，並將它們歸還給正確的角色。我們的目標是通過探索和基本的基於庫存的謎題來恢復幻想世界的秩序。"
   },
@@ -1049,7 +1049,7 @@ window.games = [
     "desc": "This casino simulation lets players experience the glamour of Monte Carlo through five classic games: Blackjack, Roulette, Baccarat, Slot Machines, and Craps. Using a mouse-driven interface, you manage a virtual bankroll, place bets on realistic table layouts, and aim to break the house. It features detailed graphics and authentic rules for a complete gambling experience.",
     "developer": "Richard Seaborne & Jeff Lefferts",
     "publisher": "PBI Software",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_monte_carlo_iigs.png",
     "nameCh": "蒙地卡羅",
     "descCh": "這款賭場模擬遊戲讓玩家通過五種經典遊戲體驗蒙地卡羅的魅力：二十一點、輪盤、百家樂、老虎機和骰子。使用滑鼠驅動的介面，您可以管理虛擬資金，在真實的牌桌佈局上下注，並瞄準打破莊家。它具有詳細的圖形和真實的規則，可帶來完整的賭博體驗。"
   },
@@ -1065,7 +1065,7 @@ window.games = [
     "descCh": "《蒙特祖瑪的復仇》(Montezuma's Revenge) 是由 Robert Jaeger 於1983年創作、Parker Brothers 發行的經典平台動作冒險遊戲。玩家操控冒險家巴拿馬喬伊（Panama Joe）深入危機四伏的阿茲特克地下金字塔迷宮，收集彩色鑰匙解開對應大門，閃避致命毒蛛、骷髏頭與火坑，探尋深處的古老寶藏。Montezuma GS 是 rmprod 於2026年針對 Apple IIgs 推出的重製版本，在完整保留原始經典操作手感與關卡機制的同時，換上全新 320x200 超高解析度畫面、細緻動態精靈與 Ensoniq 晶片音效。",
     "developer": "Robert Jaeger (Original) / rmprod",
     "publisher": "Parker Brothers (Original) / rmprod",
-    "screenshot": "https://img.itch.zone/aW1hZ2UvNDkzNjc5My8yOTUyODQ2Ny5wbmc=/original/by599I.png",
+    "screenshot": "/screenshots/montezuma-reboot.png",
     "nameCh": "蒙特祖瑪的復仇 GS"
   },
   {
@@ -1078,7 +1078,7 @@ window.games = [
     "desc": "Based on William Gibson's novel, this RPG blends cyber exploration with classic adventure puzzles. Players hack into cyberspace ('The Matrix') via a brain-computer interface (deck) to solve the mystery of disappearing hackers in the dystopian city of Chiba. Gameplay involves real-time combat in cyberspace, buying hardware upgrades, and engaging in dialogue trees to progress the non-linear story.",
     "developer": "Rebecca Heineman",
     "publisher": "Interplay Productions",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_neuromancer_1989_interplay.jpg",
     "nameCh": "神經漫遊者",
     "descCh": "這款角色扮演遊戲改編自威廉·吉布森的小說，將網絡探索與經典冒險謎題融為一體。玩家通過腦機接口（甲板）侵入網絡空間（“黑客帝國”），解開反烏托邦城市千葉的黑客失踪之謎。遊戲玩法涉及網絡空間中的實時戰鬥、購買硬體升級以及參與對話樹來推進非線性故事。"
   },
@@ -1093,7 +1093,7 @@ window.games = [
     "descCh": "《暗夜狂飆 GS》(Night Driver GS) 是由 Ian Schmidt 與 Fatdog Projects 精心打造的 Apple IIgs 街機移植力作，將 Atari 於 1976 年開創的第一人稱暗夜賽車始祖完美重現於 16 位元蘋果電腦上。作者採取了極致擬真的還原架構：直接在 65816 CPU 的 6502 模擬模式下執行街機機台的原版 ROM 程式碼，並由 IIgs 繪圖核心於 320×200 Super Hi-Res 螢幕上即時渲染黑夜中撲面而來的反光路柱與車體輪廓。磁片採 ProDOS 8 自開機設計，v1.1 版（2022年12月）更加入了自訂操作按鍵並可直接儲存至磁片，帶來最原汁原味的經典深夜奔馳快感！",
     "developer": "Ian Schmidt / Fatdog Projects (Original: Dave Shepperd / Atari)",
     "publisher": "Fatdog Projects",
-    "screenshot": "00_coverscreenshot.png",
+    "screenshot": "/screenshots/nd11_20221223.png",
     "nameCh": "暗夜狂飆 GS",
     "diskSlots": ["s7d1"]
   },
@@ -1107,7 +1107,7 @@ window.games = [
     "desc": "A futuristic tank simulation RPG set across 30 sectors, combining strategic map movement with real-time combat. Players customize their cybernetic tank ('Omega') with weapons and defenses. Gameplay shifts between exploring a strategic overworld and engaging in isometric perspective combat missions against enemy forces, demanding both tactical foresight and quick reflexes in battle.",
     "developer": "Micro Magic",
     "publisher": "Origin",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_omega_1990_origin.jpg",
     "nameCh": "奧米加",
     "descCh": "一款未來坦克模擬角色扮演遊戲，橫跨 30 個區域，將戰略地圖移動與實時戰鬥相結合。玩家用武器和防禦來定制他們的控制論坦克（“歐米茄”）。遊戲玩法在探索戰略世界和針對敵軍進行等距視角戰鬥任務之間切換，需要戰術遠見和戰鬥中的快速反應。"
   },
@@ -1122,7 +1122,7 @@ window.games = [
     "descCh": "《地下水牢 GS》(Oubliette IIGS) 是由 Dan Henderson 原創的地牢解謎遊戲，並由 Walter Tengler 於2026年11月以 65816 組合語言針對 Apple IIgs 重新編寫的全新作品。Oubliette 意指中世紀城堡中僅有一扇天花板頂蓋活板門作為唯一出入口的「遺忘地牢/死牢」，玩家剛不幸墜入其中。下方共有 7 層危機四伏的地牢關卡，每層皆為 11×9 的獨立謎題空間。遊戲無時間限制亦無追擊敵人，但遍布致命骷髏與陷阱門。本作具備絢麗的 320×200 16 色 Super Hi-Res 點陣圖、Ensoniq DOC 晶片音效與原創配樂。玩家需運用方向鍵或 WASD 移動、尋找鑰匙解開暗門、奪得聖杯並逃出生天。",
     "developer": "Walter Tengler & Dan Henderson",
     "publisher": "8-Bit Shack",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/oubliette-iigs/shot1.png",
+    "screenshot": "/screenshots/oubliette-iigs.png",
     "nameCh": "地下水牢 GS",
     "diskSlots": ["s7d1"]
   },
@@ -1137,7 +1137,7 @@ window.games = [
     "developer": "Roger Keating, Danny Stevens & Ian Trout",
     "publisher": "Strategic Studies Group",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_panzer_battles_iigs.png",
     "nameCh": "裝甲大戰",
     "descCh": "作為戰術指揮官，您將帶領德國或蘇聯軍隊穿越歷史上的東線場景。這款基於六角形的戰爭遊戲側重於命令和控制，您可以通過詳細的菜單管理裝甲師。玩家必須考慮地形、天氣和後勤才能確保目標，而內置編輯器允許創建自定義戰鬥。"
   },
@@ -1151,7 +1151,7 @@ window.games = [
     "desc": "As a paperboy on a bicycle, you must deliver newspapers to subscribers while avoiding hazards like stray dogs, runaway tires, and breakdancers. This action game features an isometric perspective where players aim tosses at mailboxes or porches. You earn points for successful deliveries and breaking windows of non-subscribers, aiming to survive a full week of delivery routes.",
     "developer": "Atari Games",
     "publisher": "Mindscape",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_paperboy_1988_mindscape.jpg",
     "nameCh": "送報生",
     "descCh": "作為騎自行車的報童，你必須向訂閱者遞送報紙，同時避免流浪狗、失控的輪胎和霹靂舞者等危險。這款動作遊戲採用等距視角，玩家將目標投向郵箱或門廊。您可以通過成功交付和打破非訂閱者的窗口來賺取積分，旨在度過一整週的交付路線。"
   },
@@ -1165,7 +1165,7 @@ window.games = [
     "desc": "In this fast-paced puzzle game, players must connect randomly generated pipe segments on a grid to create a continuous path. You must race against time before the 'flooz' (liquid) begins flowing from the starting point. The goal is to reach a minimum pipe length requirement to advance, requiring quick spatial thinking and strategic planning to avoid leaks.",
     "developer": "Visual Concepts",
     "publisher": "Lucasfilm Games",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_pipe_dream_1990_lucasfilm_games.jpg",
     "nameCh": "水管工",
     "descCh": "在這款快節奏的益智遊戲中，玩家必須將隨機生成的管道段連接到網格上以創建連續的路徑。您必須在“flooz”（液體）開始從起點流出之前與時間賽跑。目標是達到推進的最小管道長度要求，需要快速的空間思考和戰略規劃以避免洩漏。"
   },
@@ -1179,7 +1179,7 @@ window.games = [
     "desc": "In this open-world action-strategy game, players assume the role of a 17th-century privateer in the Caribbean. The non-linear gameplay involves choosing a nationality, managing a ship and crew, and seeking wealth through trade, hunting pirates, or attacking enemy ports. Core mechanics include sailing, turn-based naval combat, and real-time sword-fighting duels with enemy captains. Your ultimate goal is to accumulate enough riches and reputation to retire with a high social standing.",
     "developer": "Ed Magnin",
     "publisher": "Microprose",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_pirates_1988_microprose.jpg",
     "nameCh": "海盜！",
     "descCh": "在這款開放世界的動作策略遊戲中，玩家扮演 17 世紀加勒比海私掠者的角色。非線性遊戲涉及選擇國籍、管理船隻和船員、通過貿易尋求財富、狩獵海盜或攻擊敵方港口。核心機制包括航行、回合製海戰以及與敵方船長的實時劍鬥決鬥。您的最終目標是積累足夠的財富和聲譽，以便以較高的社會地位退休。"
   },
@@ -1195,7 +1195,7 @@ window.games = [
     "descCh": "《失落的寶藏》(Pitfall!) 是由 David Crane 設計、動視 (Activision) 於1982年發行的經典平台冒險動作遊戲。玩家在20分鐘時限內引導探險家哈利（Pitfall Harry）穿梭在危機四伏的熱帶叢林，閃避滾木、流沙、鱷魚、毒蠍與眼鏡蛇，找尋散佈在地面與地底通道的32件寶藏。Pitfall GS 是2026年針對 Apple IIgs 的重製移植作品，忠實重現經典的藤蔓擺盪與叢林探險樂趣。",
     "developer": "David Crane (Original) / Brutal Deluxe",
     "publisher": "Activision (Original)",
-    "screenshot": "https://apple2.gs/img/underground/pitfallgs-swing.png",
+    "screenshot": "/screenshots/pitfallgs.png",
     "nameCh": "失落的寶藏 GS"
   },
   {
@@ -1209,7 +1209,7 @@ window.games = [
     "desc": "As Officer Sonny Bonds, you patrol the city of Lytton to take down a drug kingpin. This realistic adventure game emphasizes strict adherence to police protocols, from conducting vehicle inspections to following proper arrest procedures. Players use a text parser to interact with the world, solving crimes through careful investigation, evidence collection, and occasional high-stakes shootouts.",
     "developer": "Jim Walls",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_police_quest_iigs.png",
     "nameCh": "警察故事",
     "descCh": "作為桑尼·邦茲警官，你在利頓市巡邏，抓獲一名毒梟。這款逼真的冒險遊戲強調嚴格遵守警察協議，從進行車輛檢查到遵循適當的逮捕程序。玩家使用文本解析器與世界互動，通過仔細調查、證據收集和偶爾的高風險槍戰來解決犯罪問題。"
   },
@@ -1223,7 +1223,7 @@ window.games = [
     "desc": "Puzznic challenges players to clear blocks by matching two or more identical patterns. Using a 'joystick or mouse', you move individual blocks horizontally, allowing them to 'fall due to gravity' to create matches. The gameplay emphasizes 'spatial logic and timing', as players must clear the entire board within a 'strict time limit' while navigating obstacles like shifting platforms and narrow gaps.",
     "developer": "Ryan Ridges & John Lund",
     "publisher": "Taito America",
-    "screenshot": "00_coverscreenshot.png",
+    "screenshot": "/screenshots/a2gs_puzznic_1990_taito_us_a_unreleased.png",
     "nameCh": "解謎方塊",
     "descCh": "Puzznic 挑戰玩家通過匹配兩個或多個相同的圖案來清除方塊。使用“操縱桿或滑鼠”，您可以水平移動各個塊，使它們“由於重力而下落”以創建匹配。遊戲玩法強調“空間邏輯和時機”，因為玩家必須在“嚴格的時間限制”內清除整個棋盤，同時穿越移動平台和狹窄間隙等障礙。"
   },
@@ -1237,7 +1237,7 @@ window.games = [
     "desc": "The goal is to claim at least 75% of the screen by drawing lines (Stix) to create enclosed areas. Players must avoid the gyrating multi-colored 'Qix' entity within the playfield and 'Sparx' enemies patrolling the borders. Drawing lines slowly yields more points but increases vulnerability, requiring a balance of speed, risk, and precision to clear each level.",
     "developer": "Ryan Ridges & John Lund",
     "publisher": "Taito America",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_qix_iigs.png",
     "nameCh": "方塊Qix",
     "descCh": "目標是通過繪製線條 (Stix) 創建封閉區域來佔據至少 75% 的屏幕。玩家必須避開遊戲場內旋轉的彩色“Qix”實體和在邊界巡邏的“Sparx”敵人。畫線慢慢地會產生更多分數，但會增加脆弱性，需要在速度、風險和精度之間取得平衡才能清除每個級別。"
   },
@@ -1251,7 +1251,7 @@ window.games = [
     "desc": "In this platform-adventure, players explore a multi-screen dungeon to recover stolen artifacts. The gameplay involves navigating through trap-filled environments, climbing ladders, and avoiding various mythical creatures. Players must find keys to access new areas and manage limited resources while searching for the ultimate treasure hoard within the castle’s depths.",
     "developer": "Ken Burtch (Pegasoft)",
     "publisher": "",
-    "screenshot": "00_coverscreenshot.png",
+    "screenshot": "/screenshots/a2gs_quest_for_the_hoard_1991_pegasoft_sw.png",
     "nameCh": "寶藏追蹤",
     "descCh": "在這個平台冒險中，玩家探索多屏幕地牢以找回被盜的文物。遊戲玩法包括穿越充滿陷阱的環境、爬梯子以及躲避各種神話生物。玩家必須找到進入新區域的鑰匙並管理有限的資源，同時在城堡深處尋找終極寶藏。"
   },
@@ -1265,7 +1265,7 @@ window.games = [
     "desc": "In this top-down RPG, you travel back in time to prevent the creation of the 'Book of Evil.' Players explore a vast overworld, interact with NPCs in towns, and navigate 3D wireframe dungeons. Gameplay focuses on turn-based combat, character stat progression through training, and managing resources like food and gold while battling monsters to save the realm.",
     "developer": "Westwood",
     "publisher": "Strategic Simulations",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_questron_ii_1988_ssi.jpg",
     "nameCh": "神龍劍 2",
     "descCh": "在這款自上而下的角色扮演遊戲中，您將回到過去，阻止“邪惡之書”的誕生。玩家探索廣闊的世界，與城鎮中的 NPC 互動，並在 3D 線框地下城中導航。遊戲玩法側重於回合製戰鬥、通過訓練進行角色統計進步，以及在與怪物戰鬥以拯救王國的同時管理食物和黃金等資源。"
   },
@@ -1280,7 +1280,7 @@ window.games = [
     "developer": "John Brooks",
     "publisher": "Taito America",
     "file2": "00playable2.woz",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_rastan.png",
     "nameCh": "雷神之劍",
     "descCh": "在這款砍殺平台遊戲中，您將控制野蠻戰士穿越各種神話場景。玩家必須跳過險惡的平台，攀爬繩索，並使用劍、斧頭和狼牙棒殺死怪物。遊戲玩法強調時機和戰鬥技能，要求你管理能力提升並擊敗具有挑戰性的頭目以推進每個階段。"
   },
@@ -1294,7 +1294,7 @@ window.games = [
     "desc": "In this pioneering 4X strategy game, players compete against three AI or human opponents to colonize the galaxy. Gameplay focuses on managing planetary environments, advancing technology levels, and building massive space fleets. You must balance industrial production with exploration and conquest, making strategic decisions over hundreds of turns to achieve galactic dominance.",
     "developer": "Roger Keating & Ian Trout",
     "publisher": "Strategic Studies Group",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_reach_for_the_stars_1988_ssg.jpg",
     "nameCh": "征服星海",
     "descCh": "在這款開創性的 4X 策略遊戲中，玩家將與三個人工智能或人類對手競爭，以殖民銀河系。遊戲玩法側重於管理行星環境、提高技術水平和建造龐大的太空艦隊。你必須平衡工業生產與探索和征服，在數百回合中做出戰略決策，以實現銀河統治。"
   },
@@ -1308,7 +1308,7 @@ window.games = [
     "desc": "Set in a post-apocalyptic America, players lead a squad of vehicles across a top-down map, recruiting members to find a cure for a plague. The gameplay mixes strategic movement with tactical, isometric combat where you manage resources, gather intelligence in cities, and engage in turn-based highway battles using customizable cars and weapons.",
     "developer": "Westwood",
     "publisher": "Strategic Simulations",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_roadwar_2000_iigs.png",
     "nameCh": "公路戰爭2000",
     "descCh": "以後世界末日的美國為背景，玩家帶領一隊車輛穿越自上而下的地圖，招募成員尋找瘟疫的治療方法。遊戲玩法將戰略移動與戰術等距戰鬥相結合，您可以在其中管理資源，在城市中收集情報，並使用可定制的汽車和武器參與回合製高速公路戰鬥。"
   },
@@ -1323,7 +1323,7 @@ window.games = [
     "desc": "As an American scientist, you use a rocket pack to stop a Nazi lunar invasion. The gameplay blends strategic global management—distributing 'Lunarium' fuel and spies—with diverse action sequences, including aerial dogfights, shooting galleries, and boxing matches. You must sabotage enemy rocket bases and ultimately fly to the Moon to save Earth.",
     "developer": "Ed Magnin",
     "publisher": "Cinemaware",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_rocket_ranger_iigs.png",
     "nameCh": "火箭騎兵",
     "descCh": "作為一名美國科學家，你使用火箭包來阻止納粹月球入侵。遊戲玩法將戰略性全球管理（分發“月球”燃料和間諜）與多樣化的動作序列融為一體，包括空中纏鬥、射擊場和拳擊比賽。你必須破壞敵人的火箭基地並最終飛往月球以拯救地球。"
   },
@@ -1337,7 +1337,7 @@ window.games = [
     "desc": "In this top-down naval combat simulator, you command a missile cruiser tasked with various missions, from escorting tankers to destroying enemy fleets. Players must manage radar systems, switch between defensive and offensive modes, and launch diverse weaponry like Harpoon and Exocet missiles. The gameplay focuses on strategic positioning and quick response to incoming threats in a real-time naval warfare setting.",
     "developer": "Richard Seaborne & Jeff Lefferts",
     "publisher": "PBI Software",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_sea_strike_1987_pbi_software.jpg",
     "nameCh": "海戰精兵",
     "descCh": "在這款自上而下的海軍戰鬥模擬器中，您指揮一艘導彈巡洋艦執行各種任務，從護送油輪到摧毀敵方艦隊。玩家必須管理雷達系統，在防禦和進攻模式之間切換，並發射魚叉和飛魚導彈等多種武器。遊戲玩法側重於實時海戰環境中的戰略定位和對即將到來的威脅的快速響應。"
   },
@@ -1352,7 +1352,7 @@ window.games = [
     "desc": "This martial arts simulation focuses on one-on-one karate combat. Using the mouse or keyboard, players execute various offensive and defensive moves, including kicks, punches, and blocks. The gameplay emphasizes precision and timing as you progress through different belt ranks, challenging increasingly difficult AI opponents in a series of dojo-style matches to achieve the title of Sensei.",
     "developer": "Phil Rivipellio, Walt Scapela & Neil Pulcadesso (Miami Software)",
     "publisher": "",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_sensei_1991_miami_software_fw.jpg",
     "nameCh": "武術大師",
     "descCh": "這種武術模擬側重於一對一的空手道戰鬥。玩家使用滑鼠或鍵盤執行各種進攻和防守動作，包括踢、拳和格擋。遊戲玩法強調精確度和時機，當你在不同的腰帶等級中進步時，在一系列道場風格的比賽中挑戰越來越難的人工智能對手，以獲得老師的稱號。"
   },
@@ -1369,7 +1369,7 @@ window.games = [
     "desc": "SenseiPlay is a modern, lightweight NTP (NinjaTrackerPlus) music module player developed by digarok of Ninjaforce. Written entirely in 65816 assembly for ProDOS 8, it leverages the high-performance NinjaTrackerPlus audio playback engine created by Jesse Blue to drive the Apple IIgs's 32-channel Ensoniq 5503 DOC sound synthesizer with minimal RAM footprint. Features an intuitive text-mode file browser, real-time animated graphic VU meters, multi-song Jukebox playback mode (OpenApple-P), online volume switching, and live song metadata display.",
     "developer": "digarok (Ninjaforce)",
     "publisher": "Ninjaforce",
-    "screenshot": "https://github.com/digarok/senseiplay/raw/main/assets/doc/playerinfo.png",
+    "screenshot": "/screenshots/senseiplay.png",
     "nameCh": "SenseiPlay 音樂播放器",
     "descCh": "《SenseiPlay》是由著名 Apple IIgs 開發團隊 Ninjaforce 的 digarok 於 2023 年開發的現代輕量級 NTP (NinjaTrackerPlus) 音樂模組播放器。全程式採用 65816 純組合語言為 ProDOS 8 編寫，底層採用 Jesse Blue 開發的強大 NinjaTrackerPlus 播放引擎，以極低的記憶體佔用發揮 Apple IIgs 內建 Ensoniq 5503 DOC 音效晶片的震撼音質。支援直覺的文字介面目錄瀏覽器、即時動態彩色圖形 VU 震幅儀表、點唱機連續播放模式（OpenApple-P）以及即時曲目資訊顯示。"
   },
@@ -1384,7 +1384,7 @@ window.games = [
     "desc": "This detailed tennis simulation offers three game modes: instruction, practice, and tournament. Using a unique 'strobe' swing meter, players control the timing, power, and type of shot (lob, volley, or smash). The gameplay emphasizes realism, allowing you to choose court surfaces and manage player fatigue while competing against skilled AI or friends in singles or doubles matches.",
     "developer": "Jeffrey Sigler",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_serve_and_volley_iigs.png",
     "nameCh": "發球上網",
     "descCh": "這款詳細的網球模擬提供三種遊戲模式：指導、練習和錦標賽。使用獨特的“頻閃”揮桿計，球員可以控制擊球的時機、力量和類型（吊球、截擊或扣殺）。遊戲玩法強調真實感，允許您選擇球場表面並管理玩家疲勞，同時與熟練的人工智能或朋友進行單打或雙打比賽。"
   },
@@ -1399,7 +1399,7 @@ window.games = [
     "desc": "In this challenging first-person adventure, you explore a deadly living castle to defeat the Warlock Lord. Players interact with the environment via a mouse-driven icon menu (Look, Open, Use, Hit). The gameplay is famous for its intricate logic puzzles, inventory management, and numerous instant-death traps, requiring players to constantly monitor their dwindling torch supply to avoid being consumed by darkness.",
     "developer": "ICOM Simulations",
     "publisher": "Mindscape",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_Shadowgate_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_shadowgate_1988_mindscape.png",
     "nameCh": "暗影之門",
     "descCh": "在這個充滿挑戰的第一人稱冒險中，你將探索一座致命的活城堡來擊敗術士領主。玩家通過滑鼠驅動的圖標菜單（查看、打開、使用、點擊）與環境進行交互。該遊戲以其複雜的邏輯謎題、庫存管理和眾多即時死亡陷阱而聞名，要求玩家不斷監控日益減少的火把供應，以避免被黑暗吞噬。"
   },
@@ -1413,7 +1413,7 @@ window.games = [
     "desc": "In this classic mahjong solitaire, players must clear a 144-tile 'Dragon' formation by matching identical pairs. Only 'free' tiles—those with an open long side and no tiles on top—can be removed. The gameplay emphasizes 'strategic foresight', as clearing the wrong pair early can trap necessary tiles, making it impossible to complete the puzzle.",
     "developer": "Manley & Associates (Brodie Lockard & Ivan Manley)",
     "publisher": "Activision",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_shanghai_1987_activision.jpg",
     "nameCh": "上海",
     "descCh": "在這款經典麻將紙牌遊戲中，玩家必須通過匹配相同的對子來清除 144 個麻將“龍”陣。只有“自由”瓷磚——那些具有開放的長邊並且頂部沒有瓷磚的瓷磚——可以被移除。遊戲玩法強調“戰略遠見”，因為儘早清除錯誤的對子可能會困住必要的棋子，從而無法完成拼圖。"
   },
@@ -1428,7 +1428,7 @@ window.games = [
     "desc": "This puzzle game is a sequel to the classic Mahjong solitaire. Players must clear a 3D-layered formation of tiles by matching identical pairs. This version introduces new tile sets and layouts beyond the traditional 'Dragon,' along with competitive multiplayer modes. Success requires strategic foresight to avoid trapping necessary tiles beneath others, ensuring the entire board can be cleared.",
     "developer": "Manley & Associates (Brodie Lockard & Ivan Manley)",
     "publisher": "Activision",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_shanghai_ii_dragons_eye_iigs.png",
     "nameCh": "上海2",
     "descCh": "這款益智遊戲是經典麻將紙牌的續集。玩家必須通過匹配相同的方塊來清除 3D 分層的方塊。該版本引入了超越傳統“龍”的新圖塊集和佈局，以及競爭性多人遊戲模式。成功需要戰略遠見，避免將必要的棋子困在其他棋子下面，確保整個棋盤都能被清除。"
   },
@@ -1443,7 +1443,7 @@ window.games = [
     "developer": "Manley & Associates (Brodie Lockard & Ivan Manley)",
     "publisher": "Broderbund",
     "file2": "Shufflepuck_Cafe_1990_Broderbund_non_boot_unreleased.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.whatisthe2gs.apple2.org.za%2Ffiles%2FShufflepuckCafe%2FScreenGrab_2%2Fshuffleshot2.gif",
+    "screenshot": "/screenshots/a2gs_shufflepuck_cafe_1990_broderbund_non_boot_unreleased.gif",
     "nameCh": "氣墊球咖啡廳",
     "descCh": "在這個未來派的“空氣曲棍球”模擬中，玩家使用滑鼠控制球拍並將冰球偏轉到對手的球門中。你將在“錦標賽”或練習賽中與九名“星際格格不入的人”進行比賽，每個人都有獨特的個性和特殊的比賽風格，其中一些人使用“心靈感應能力”進行作弊。目標是首先達到 15 分，以對手球拍後面令人滿意的“玻璃盾破碎”為代表。"
   },
@@ -1458,7 +1458,7 @@ window.games = [
     "desc": "In this WWII submarine simulator, you command a U.S. sub in the Pacific. Players manage various stations, including the periscope, maps, and engine room. The gameplay focuses on stealth and tactics: navigating unseen to intercept Japanese convoys, calculating torpedo trajectories, and executing emergency dives to evade enemy depth charges.",
     "developer": "Ed Magnin",
     "publisher": "Microprose",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_silent_service_1987_microprose.jpg",
     "nameCh": "死亡潛航",
     "descCh": "在這款二戰潛艇模擬器中，您在太平洋指揮一艘美國潛艇。玩家管理各種站點，包括潛望鏡、地圖和發動機室。遊戲玩法側重於隱身和戰術：在看不見的情況下航行攔截日本車隊，計算魚雷彈道，以及執行緊急潛水以躲避敵人的深水炸彈。"
   },
@@ -1475,7 +1475,7 @@ window.games = [
     "descCh": "《SilkyGS 移植合輯》（SilkyGS Port Pack）由 Lucas Scharenbroich 開發（已更新至 2026 年 11 月 v0.0.3 版），將 12 款經典紅白機（NES/FC）遊戲原生移植至 Apple IIgs 平台上運行。本作並非模擬器，而是將 NES 遊戲的 6502 程式碼反組譯後轉換為 Merlin32 來源碼，並人工修補以原生 65816 組合語言執行。運行庫攔截 PPU 與 APU 暫存器寫入，以編譯後的圖塊與精靈直接繪製至 Super Hi-Res 畫面、透過 Ensoniq DOC 晶片演奏音樂音效，並支援連發按鈕（Turbo）與滑鼠模擬 Zapper 光線槍。Classics.2mg 合輯收錄作品包括《超級瑪利歐兄弟》(Super Mario Bros.)、《魂斗羅》(Contra)、《薩爾達傳說》(The Legend of Zelda)、《打鴨子》(Duck Hunt)、《大金剛》(Donkey Kong)、《打氣球》(Balloon Fight)、《瑪利歐兄弟》(Mario Bros.)、《敲冰塊》(Ice Climber)、《越野機車》(Excitebike)、《俄羅斯方塊》(Tengen Tetris) 等 12 款經典名作。開機進入 System 6 / GS/OS 桌面後，開啟對應磁碟即可點選各資料夾內的程式執行。",
     "developer": "Lucas Scharenbroich (Ports) / Nintendo, Konami, Tengen",
     "publisher": "Lucas Scharenbroich",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/silkygs-port-pack/shot1.png",
+    "screenshot": "/screenshots/silky-gs.png",
     "nameCh": "SilkyGS 紅白機移植合輯"
   },
   {
@@ -1489,7 +1489,7 @@ window.games = [
     "desc": "Silpheed is a fast-paced 3D scrolling space shooter where players pilot the SA-08 space fighter. The game uses a unique 'forced perspective' where enemies scale in from the distance. Players engage in intense combat against alien forces, collecting various weapon power-ups to customize their arsenal and defeat large, complex end-of-level bosses.",
     "developer": "Game Arts",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_silpheed_iigs.png",
     "nameCh": "銀星戰將",
     "descCh": "Silpheed 是一款快節奏 3D 捲軸太空射擊遊戲，玩家駕駛 SA-08 太空戰鬥機。遊戲採用獨特的“強制視角”，敵人從遠處逐漸縮小。玩家與外星勢力進行激烈的戰鬥，收集各種武器升級來定制他們的武器庫並擊敗大型、複雜的關卡末頭目。"
   },
@@ -1504,7 +1504,7 @@ window.games = [
     "desc": "In this cinematic action-adventure, you play as Sinbad, attempting to save a prince turned into a falcon. The gameplay blends strategic map navigation across the Middle East with diverse action sequences, including real-time sword dueling, shooting projectiles at mythical beasts, and navigating shipwrecks. You must recruit a crew and gather resources within a time limit to restore the throne.",
     "developer": "Jim Simmons & Andrew Caldwell",
     "publisher": "Cinemaware",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_sinbad_and_the_throne_of_the_falcon.png",
     "nameCh": "辛巴達與獵隼王座",
     "descCh": "在這部動作冒險電影中，你扮演辛巴達，試圖拯救變成獵鷹的王子。遊戲玩法將中東地區的戰略地圖導航與多樣化的動作序列融為一體，包括實時劍決鬥、向神獸發射砲彈以及在沉船中航行。你必須在規定的時間內招募船員並收集資源來恢復王位。"
   },
@@ -1521,7 +1521,7 @@ window.games = [
     "descCh": "《凶星交戰》(Sinistar) 是由威廉姆斯電子 (Williams Electronics) 於1983年推出的經典多向射擊街機遊戲，以超高難度與令人膽寒的數位語音效果（「小心，我活著！」、「我好餓！」、「快逃吧，膽小鬼！」）聞名。玩家駕駛太空船從小行星開採晶體製造西尼炸彈 (Sinibombs)，阻止敵方工兵艦拼湊組裝恐怖的巨型機械頭骨凶星。Sinistar.GS 是 Mike Brent (uraniumgun) 於2026年針對 Apple IIgs 開發的全新組合語言移植版本，完美重現街機的超高速節奏與語音音效。",
     "developer": "uraniumgun (Mike Brent)",
     "publisher": "Williams Electronics (Original) / uraniumgun",
-    "screenshot": "https://upload.wikimedia.org/wikipedia/en/a/a9/ARC_Sinistar.png",
+    "screenshot": "/screenshots/sinistar-gs.png",
     "nameCh": "凶星交戰.gs"
   },
   {
@@ -1534,7 +1534,7 @@ window.games = [
     "desc": "In this classic extreme sports title, players compete in five unique events: Freestyle Ramp, High Jump, Downhill Race, Downhill Jam, and Pool Joust. The gameplay focuses on mastering timing and directional controls to perform tricks or outmaneuver opponents. Players can practice individual events or compete in a multi-event tournament to earn the highest overall score.",
     "developer": "David Bunch, Michael Kosaka & Michelle Shelfer",
     "publisher": "Electronic Arts",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_skate_or_die_v10_iigs.png",
     "nameCh": "滑板生死戰",
     "descCh": "在這款經典的極限運動遊戲中，玩家將參加五項獨特的比賽：自由式坡道、跳高、速降比賽、速降比賽和台球比武。遊戲玩法的重點是掌握時機和方向控制來表演技巧或智取對手。玩家可以練習個人項目或參加多項目錦標賽以獲得最高的總分。"
   },
@@ -1549,7 +1549,7 @@ window.games = [
     "developer": "David Tolson",
     "publisher": "",
     "file2": "Solarian_1992_Coloreez_SW.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.speedrun.com%2Fstatic%2Fblob%2F7z383j6n.png",
+    "screenshot": "/screenshots/a2gs_solarian_1992_coloreez_sw.png",
     "nameCh": "索拉利安戰機",
     "descCh": "在這款經典的街機風格射擊遊戲中，玩家駕駛屏幕底部的宇宙飛船來防禦一波又一波的外星人入侵。遊戲強調快速反應和精確射擊，敵人以不同的隊形從頂部落下。通過消滅特定的敵人，你可以收集能量提升來增強你的飛船的火力和速度，跨越越來越具有挑戰性的水平。"
   },
@@ -1563,7 +1563,7 @@ window.games = [
     "desc": "This software package offers a digital version of classic card games. It primarily includes several Solitaire variants (such as Klondike and Pyramid) and a Cribbage game. Players interact using a mouse or keyboard to move cards, score points according to traditional rules, and can typically compete against a computer AI opponent (named 'Apple' in one version) in Cribbage. The gameplay focuses on strategic card play, pattern recognition, and adhering to specific game rules.",
     "developer": "",
     "publisher": "Computrek Software",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_solitaire_and_cribbage_iigs.png",
     "nameCh": "接龍&篋牌",
     "descCh": "該軟體包提供經典紙牌遊戲的數字版本。它主要包括幾種紙牌變體（例如克朗代克和金字塔）和紙牌遊戲。玩家使用滑鼠或鍵盤進行交互，移動紙牌，根據傳統規則得分，並且通常可以在 Cribbage 中與電腦人工智慧對手（在一個版本中稱為“Apple”）競爭。遊戲玩法側重於戰略卡牌玩法、模式識別以及遵守特定的遊戲規則。"
   },
@@ -1577,7 +1577,7 @@ window.games = [
     "desc": "Solitaire Royale is a collection of eight classic solitaire games. Players use a mouse-driven interface to play variants like Klondike, managing card movement to build foundations from Ace to King. The game features a 'tournament' mode where players compete for the highest combined score across all eight games using identical card deals, with success often rewarded by on-screen fireworks.",
     "developer": "Jake Hoelter, Jody Sather & Brad Fregger",
     "publisher": "Spectrum Holobyte",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_solitaire_royale_iigs.png",
     "nameCh": "皇家接龍",
     "descCh": "Solitaire Royale 是八款經典紙牌遊戲的集合。玩家使用滑鼠驅動的介面來玩 Klondike 等變種遊戲，管理紙牌移動以建立從 Ace 到 King 的基礎。該遊戲具有“錦標賽”模式，玩家可以使用相同的卡牌交易來爭奪所有八場比賽中的最高綜合得分，成功者通常會得到屏幕上煙花的獎勵。"
   },
@@ -1594,7 +1594,7 @@ window.games = [
     "descCh": "在這場電影激光光盤式的冒險中，您引導德克斯特從博夫手中拯救金伯利。遊戲玩法依賴於快速反應和模式識別，要求玩家在動畫過程中的特定時刻移動操縱桿或按下“開火”按鈕。成功會觸發下一個電影序列，而錯誤的時機會導致立即出現、通常是幽默的死亡場景。",
     "developer": "ReadySoft / Brutal Deluxe",
     "publisher": "Brutal Deluxe",
-    "screenshot": "https://archive.org/download/wozaday_Space_Ace_IIgs/00playable_screenshot.png",
+    "screenshot": "/screenshots/spaceace.png",
     "nameCh": "太空王牌 (HD)"
   },
   {
@@ -1608,7 +1608,7 @@ window.games = [
     "desc": "In this classic vertical shoot-em-up, players control a 'Space Shark' starship to battle alien waves. Using the mouse or joystick, you must navigate through enemy fire and collect various power-up icons to upgrade weapons and shields. The gameplay emphasizes fast-paced dodging and precise shooting across multiple planetary stages, featuring colorful graphics and intense arcade-style action.",
     "developer": "Miami Software",
     "publisher": "Toolbox",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_space_shark_1990_toolbox.jpg",
     "nameCh": "太空鯊魚",
     "descCh": "在這款經典的垂直射擊遊戲中，玩家控制“太空鯊魚”星際飛船與外星海浪作戰。使用滑鼠或操縱桿，您必須在敵人的火力中導航並收集各種能量圖標來升級武器和盾牌。遊戲玩法強調跨多個行星階段的快節奏躲避和精確射擊，具有色彩繽紛的圖形和激烈的街機風格動作。"
   },
@@ -1622,7 +1622,7 @@ window.games = [
     "desc": "A hybrid computer/board game where players plot moves on a physical map, then input actions into the computer 'game master' program. The software manages stats and combat, then directs players to read text passages from one of 13 included booklets to discover consequences and advance the non-linear story. The focus is on exploration, trade, and social interaction among up to six players, each with secret objectives.",
     "developer": "Richard Dutton, Walter Freitag, Andrew Greenberg, Michael Massimilla",
     "publisher": "Master Play",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_star_saga_one_iigs.png",
     "nameCh": "星際傳奇：超越邊界",
     "descCh": "一種混合電腦/棋盤遊戲，玩家在物理地圖上繪製移動，然後將動作輸入電腦“遊戲主”程式。該軟體管理統計數據和戰鬥，然後引導玩家閱讀 13 冊小冊子中的一本的文本段落，以發現後果並推進非線性故事。重點是最多六名玩家之間的探索、貿易和社交互動，每個玩家都有秘密目標。"
   },
@@ -1636,7 +1636,7 @@ window.games = [
     "desc": "As a sequel to the first hybrid adventure, this game continues the 'Computer Assisted Role-Playing' style. Players navigate a massive space map while the computer tracks stats, inventories, and encounters. When events occur, players are directed to specific paragraphs in printed 'Reference Manuals' to reveal the story. The gameplay emphasizes complex diplomacy, resource management, and cooperative or competitive exploration among multiple players.",
     "developer": "Richard Dutton, Walter Freitag, A. & S. Greenberg, Michael Massimilla, Gerald Seixas",
     "publisher": "Master Play",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_star_saga_two_iigs.png",
     "nameCh": "星際傳奇 2：克萊斯利人的威脅",
     "descCh": "作為第一款混合冒險遊戲的續作，這款遊戲延續了“電腦輔助角色扮演”的風格。玩家在巨大的空間地圖中導航，而電腦則跟踪統計數據、庫存和遭遇。當事件發生時，玩家會被引導到印刷版“參考手冊”中的特定段落來揭示故事。遊戲玩法強調複雜的外交、資源管理以及多個玩家之間的合作或競爭探索。"
   },
@@ -1650,7 +1650,7 @@ window.games = [
     "desc": "In this naval simulation, players command either U.S. or German submarines across 60 missions spanning WWII. Using a mouse-driven interface, you manage periscopes, sonar, and radar to hunt enemy fleets. The gameplay focuses on tactical stealth, requiring precise navigation to avoid depth charges while calculating torpedo paths for successful strikes in both 'individual' and 'campaign' modes.",
     "developer": "Rob Brannon & Kelly Fergason",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_sub_battle_simulator_iigs.png",
     "nameCh": "潛艇大戰",
     "descCh": "在這款海軍模擬遊戲中，玩家指揮美國或德國潛艇執行二戰期間的 60 項任務。使用滑鼠驅動的介面，您可以管理潛望鏡、聲納和雷達來追捕敵方艦隊。遊戲玩法側重於戰術隱身，需要精確導航以避免深水炸彈，同時計算魚雷路徑，以便在“個人”和“戰役”模式下成功打擊。"
   },
@@ -1664,7 +1664,7 @@ window.games = [
     "desc": "This sports simulation puts players in the role of both general manager and coach of a professional hockey team. Gameplay involves strategic management decisions, such as trading players and setting lineups, interspersed with top-down action sequences during games. You have direct control over players during matches, utilizing passing, checking, and shooting mechanics to win the 'Challenge Cup' championship.",
     "developer": "DesignStar Consultants (Andrew Caldwell)",
     "publisher": "Mindscape",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_superstar_ice_hockey_iigs.png",
     "nameCh": "巨星冰球",
     "descCh": "這款運動模擬遊戲讓玩家扮演職業曲棍球隊總經理和教練的角色。遊戲玩法涉及戰略管理決策，例如交易球員和設置陣容，並在比賽期間穿插著自上而下的動作序列。你可以在比賽中直接控制球員，利用傳球、阻截和射門技巧來贏得“挑戰杯”冠軍。"
   },
@@ -1679,7 +1679,7 @@ window.games = [
     "developer": "François Uhrich & Jean-François Sauvage",
     "publisher": "Toolbox",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/Tarot/2Image/Tarot.zip/Tarot/Tarot.po",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_tarot_iigs.png",
     "nameCh": "塔羅牌遊戲",
     "descCh": "這是傳統法國塔羅牌的電腦改編版，這是一種流行的“取墩”紙牌遊戲，需要三到五個玩家玩。玩家使用完整的 78 張塔羅牌，在每輪開始時爭奪贏得技巧、累積積分並履行合同投標。遊戲玩法依靠策略、預測和推理來確定每手牌將贏得哪張牌。"
   },
@@ -1694,7 +1694,7 @@ window.games = [
     "developer": "Visual Concepts (Scott Patterson & Matt Crysdale)",
     "publisher": "Britannica / Fanfare",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/TaskForce/2Image/Task_Force.zip/Task%20Force/Task%20Force%20Dk2.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_task_force_iigs.png",
     "nameCh": "特遣部隊",
     "descCh": "在這款激烈的垂直射擊遊戲中，玩家控制未來戰車擊退外星人入侵。使用滑鼠或操縱桿，您可以在敵人出沒的關卡中導航，收集“能量提升”圖標來升級武器和護盾。遊戲玩法強調快節奏的躲避和精確的瞄準，對抗不同的敵人陣型和跨越不同行星地形的巨大頭目。"
   },
@@ -1708,7 +1708,7 @@ window.games = [
     "desc": "In this surreal graphic adventure, you travel to 'Tonetown' to find your missing grandfather. Players interact with the world through a first-person view and a point-and-click interface. You must solve bizarre puzzles by collecting items, learning local slang, and changing your appearance to fit the 'tass' culture, all while avoiding the villainous Franklin Snarl.",
     "developer": "Rebecca Heineman (Interplay Productions & Brainwave Creations)",
     "publisher": "Activision",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_tass_times_in_tonetown_iigs.png",
     "nameCh": "時髦時代",
     "descCh": "在這個超現實的圖形冒險中，您前往“Tonetown”尋找失踪的祖父。玩家通過第一人稱視角和點擊介面與世界互動。你必須通過收集物品、學習當地俚語、改變你的外表以適應“塔斯”文化來解決奇怪的謎題，同時還要避開邪惡的富蘭克林·咆哮。"
   },
@@ -1722,7 +1722,7 @@ window.games = [
     "desc": "In this addictive puzzle game, players must rotate and arrange falling geometric shapes called 'tetriminos' to create solid horizontal lines. Successfully completed lines vanish, earning points and preventing the screen from filling up. The gameplay challenges spatial awareness and reaction speed as the 'gravity' increases with each level, demanding quick thinking to achieve high scores.",
     "developer": "Roland Gustafsson, Sean Barger & Dan Geisler",
     "publisher": "Spectrum Holobyte",
-    "screenshot": "00_coverscreenshot.png",
+    "screenshot": "/screenshots/a2gs_tetris_1988_spectrum_holobyte.png",
     "nameCh": "俄羅斯方塊",
     "descCh": "在這款令人上癮的益智遊戲中，玩家必須旋轉並排列稱為“俄羅斯方塊”的下落幾何形狀，以創建堅實的水平線。成功完成的線條會消失，賺取積分並防止屏幕被填滿。隨著“重力”隨著每個級別的增加而增加，遊戲玩法挑戰空間意識和反應速度，需要快速思考才能獲得高分。"
   },
@@ -1739,7 +1739,7 @@ window.games = [
     "descCh": "《虎貓墓園》(The Ocelot Cemetery / Le Cimetière des Ocelots) 是由 Antoine Vignau 與 Olivier Zardini (Brutal Deluxe Software) 於2026年根據 Turk182! 原創概念開發的 Apple IIgs 冒險解謎遊戲。在被世人遺忘的幽深山谷中，坐落著神秘的「山貓墓園」——由古老墓碑、崩塌禮拜堂、幽暗通道與貓科圖騰機關所構成的秘境。玩家扮演無畏的探險家，手持未完成的地圖與傳奇線索，在各地蒐集道具、破解古代機關謎題，最終探尋封印在深處的寶藏密室。",
     "developer": "Turk182! / Antoine Vignau & Olivier Zardini",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/lecimetieredesocelots/cimetiere1.jpg",
+    "screenshot": "/screenshots/lecimetieredesocelots.jpg",
     "nameCh": "虎貓墓園"
   },
   {
@@ -1752,7 +1752,7 @@ window.games = [
     "desc": "Thexder is a side-scrolling action game where players pilot an advanced transforming robot. You can switch between a fast-moving jet form for evasion and a bipedal robot form for ground combat. The gameplay emphasizes continuous movement and quick reflexes, using an auto-aiming laser cannon to destroy alien threats across 16 labyrinthine levels to prevent planetary destruction.",
     "developer": "Game Arts",
     "publisher": "Sierra",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_thexder_iigs.png",
     "nameCh": "飛天戰神",
     "descCh": "Thexder 是一款橫向捲軸動作遊戲，玩家可以駕駛先進的變形機器人。您可以在用於躲避的快速移動噴氣機形態和用於地面戰鬥的雙足機器人形態之間切換。遊戲玩法強調持續移動和快速反應，使用自動瞄準激光炮摧毀 16 個迷宮關卡中的外星威脅，防止行星遭到毀滅。"
   },
@@ -1767,7 +1767,7 @@ window.games = [
     "desc": "Set in a Cold War-era Berlin, you play a secret agent searching for three missing couriers. This first-person RPG features exploration across a grid-based city map and diverse interaction menus. Players must gather intelligence from NPCs, manage equipment, and engage in tactical combat while using 'bribes' or 'gadgets' to navigate dangerous urban environments and stop a global conspiracy.",
     "developer": "Manley & Associates",
     "publisher": "Accolade",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_third_courier_iigs.png",
     "nameCh": "第三信使",
     "descCh": "以冷戰時期的柏林為背景，你扮演一名秘密特工，尋找三名失踪的信使。這款第一人稱角色扮演遊戲的特點是探索基於網格的城市地圖和多樣化的交互菜單。玩家必須從 NPC 處收集情報、管理裝備並參與戰術戰鬥，同時使用“賄賂”或“小工具”在危險的城市環境中航行並阻止全球陰謀。"
   },
@@ -1782,7 +1782,7 @@ window.games = [
     "desc": "To save an orphanage from foreclosure, players guide Larry, Curly, and Moe through a map-based board game. Selecting spaces triggers diverse mini-games based on classic film shorts, such as a pie-throwing fight, a hospital race, or 'cracker-eating' contests. The goal is to collect enough money within 30 in-game days while avoiding the villainous banker, Fleecem.",
     "developer": "Ed Magnin",
     "publisher": "Cinemaware",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_three_stooges_iigs.png",
     "nameCh": "三個臭皮匠",
     "descCh": "為了拯救孤兒院免於喪失抵押品贖回權，玩家通過基於地圖的棋盤遊戲引導拉里、科利和莫伊。選擇空間會觸發基於經典電影短片的各種迷你游戲，例如扔餡餅大戰、醫院競賽或“吃餅乾”競賽。目標是在遊戲內 30 天內收集足夠的金錢，同時避開邪惡的銀行家 Fleecem。"
   },
@@ -1797,7 +1797,7 @@ window.games = [
     "descCh": "《Time Pilot》是一款由Konami於1982年開發的多方向射擊街機遊戲。玩家駕駛飛機穿越五個不同時代——1910、1940、1970、2000和未來——擊敗敵機並避免碰撞。Time Pilot GS 是 Stefan Wessels 於2024年為Apple IIgs開發的remake作品，在Apple IIgs平台上忠實重現了經典的街機體驗。",
     "developer": "Stefan Wessels",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/public/timepilot/timepilot1.jpg",
+    "screenshot": "/screenshots/time-pilot.png",
     "nameCh": "時光戰機 GS",
     "diskSlots": ["s7d1"],
     "poLarge": true
@@ -1813,7 +1813,7 @@ window.games = [
     "developer": "Antoine Vignau & Olivier Zardini (Brutal Deluxe)",
     "publisher": "",
     "file2": "Tinies_The_1994_Brutal_Deluxe_FW.2mg",
-    "screenshot": "/proxy/url/https%3A%2F%2Fwww.whatisthe2gs.apple2.org.za%2Ffiles%2FTheTinies%2FScreenGrab_1%2Ftinies_shot.gif",
+    "screenshot": "/screenshots/a2gs_tinies_the_1994_brutal_deluxe_fw.gif",
     "nameCh": "小毛球倉庫番",
     "descCh": "“The Tinies”是一款自上而下的益智遊戲，靈感來自“Sokoban”機制。玩家必須引導小生物將特定物體（例如球或塊）推到指定的目標點上以解鎖出口。遊戲玩法強調空間邏輯和仔細的規劃，因為玩家必須避免將物體困在牆壁或角落裡，同時在日益複雜的基於網格的關卡中進行導航。"
   },
@@ -1827,7 +1827,7 @@ window.games = [
     "desc": "In this flight simulator, you pilot an AH-64 Apache helicopter through various combat missions. Players must master complex controls to manage altitude, speed, and advanced weapon systems like 'Hellfire' missiles. The gameplay focuses on strategic navigation using radar and cockpit instruments to locate and destroy ground targets while evading enemy anti-aircraft fire in day or night environments.",
     "developer": "John Brooks",
     "publisher": "Datasoft",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_tomahawk_iigs.png",
     "nameCh": "戰斧",
     "descCh": "在此飛行模擬器中，您駕駛 AH-64 阿帕奇直升機執行各種戰鬥任務。玩家必須掌握複雜的控制來管理高度、速度和先進的武器系統，如“地獄火”導彈。遊戲玩法側重於戰略導航，使用雷達和駕駛艙儀器來定位和摧毀地面目標，同時在白天或夜間環境中躲避敵方防空火力。"
   },
@@ -1842,7 +1842,7 @@ window.games = [
     "desc": "In this early 3D first-person RPG, players create a character from various classes like wizards or warriors and explore the titular dungeon. The gameplay is grid-based and focuses heavily on turn-based combat, managing inventory, and solving simple puzzles. The goal is to clear all levels of the tower while navigating through dark corridors and fighting monsters using spells and weapons.",
     "developer": "Richard Seaborne & Jeff Lefferts",
     "publisher": "PBI Software",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_the_tower_of_myraglen_iigs.png",
     "nameCh": "邁拉格倫之塔",
     "descCh": "在這款早期的 3D 第一人稱角色扮演遊戲中，玩家創建巫師或戰士等不同職業的角色，並探索同名的地下城。遊戲玩法是基於網格的，主要側重於回合製戰鬥、管理庫存和解決簡單的謎題。目標是清除塔的所有樓層，同時穿過黑暗的走廊並使用咒語和武器與怪物戰鬥。"
   },
@@ -1857,7 +1857,7 @@ window.games = [
     "developer": "Antonio Antiochia & Veronika Slintak",
     "publisher": "Polarware",
     "file2": "https://www.whatisthe2gs.apple2.org.za/files/TransylvaniaIII/2Image/Transylvania_3.zip/Transylvania%203/Transylvania%20III%20Dk2.2mg",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_transylvania_iii_iigs.png",
     "nameCh": "外西凡尼亞 III：征服黑夜",
     "descCh": "在“Transylvania”三部曲的最後一章中，玩家使用點擊式介面瀏覽 3D 渲染的奇幻世界。遊戲玩法側重於基於庫存的謎題和探索，以擊敗傳奇的吸血鬼之王。你必須收集神秘物品，與民間傳說中的生物互動，並解決廣闊地圖上的環境謎題，同時避開致命陷阱和時間敏感的威脅。"
   },
@@ -1871,7 +1871,7 @@ window.games = [
     "desc": "'TrianGo' is a strategy board game played on a triangular grid. Players take turns placing pieces to capture enemy territory by surrounding their opponents or completing specific geometric patterns. The gameplay emphasizes spatial reasoning and foresight, as you must balance offensive moves to seize the board with defensive placements to prevent being encircled by the computer or a second player.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "/proxy/url/https%3A%2F%2Farchive.org%2Fdownload%2Fwozaday_TrianGo_IIgs%2F00playable_screenshot.png",
+    "screenshot": "/screenshots/a2gs_triango_1988_california_dreams.png",
     "nameCh": "三角棋",
     "descCh": "“TrianGo”是一款在三角形網格上玩的策略棋盤遊戲。玩家輪流放置棋子，通過包圍對手或完成特定的幾何圖案來佔領敵人的領土。遊戲玩法強調空間推理和遠見，因為你必須平衡進攻動作以佔領棋盤，並採取防禦佈局，以防止被電腦或第二個玩家包圍。"
   },
@@ -1885,7 +1885,7 @@ window.games = [
     "desc": "'Tunnels of Armageddon' is a fast-paced 3D tunnel runner where players pilot a futuristic craft to deactivate a doomsday device. You must navigate complex, branching underground networks within strict time limits. The gameplay emphasizes reflexes as you dodge obstacles, blast guardians, and choose between color-coded paths—red tunnels offer shorter but far more hazardous routes to the objective.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_tunnels_of_armageddon_1990_california_dreams.jpg",
     "nameCh": "末日隧道",
     "descCh": "“末日隧道”是一款快節奏的 3D 隧道跑酷遊戲，玩家可以駕駛未來飛船來關閉末日裝置。你必須在嚴格的時間限制內穿越複雜的、分支的地下網絡。遊戲玩法強調躲避障礙物、爆炸守衛者以及在顏色編碼的路徑之間進行選擇時的反應能力——紅色隧道提供了更短但更危險的到達目標的路線。"
   },
@@ -1905,7 +1905,7 @@ window.games = [
     "descCh": "《創世紀 I：黑暗第一紀元》（Ultima I: The First Age of Darkness）是由理查·蓋瑞特（Richard Garriott）開創的傳奇電腦角色扮演遊戲鼻祖。邪惡巫師蒙丹（Mondain）鍛造了不朽寶石企圖奴役索薩利亞（Sosaria）大陸，玩家扮演被召喚而來的「異鄉人」（The Stranger），必須跨越大地、探索第一人稱立體地牢、甚至駕駛太空船穿梭星際，最終穿越時空摧毀寶石並擊敗蒙丹。此 1992 年由傳奇程式設計師 Rebecca 'Burger' Heineman 移植的 Apple IIgs 強化版本，全面升級為超高解析度（Super Hi-Res）圖像與 Ensoniq 合成音效，並支援硬碟流暢運行。",
     "developer": "Rebecca 'Burger' Heineman",
     "publisher": "Vitesse, Inc.",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/UltimaI/ScreenGrab_1/ultimashot1.gif",
+    "screenshot": "/screenshots/ultima-i.gif",
     "nameCh": "創世紀 I"
   },
   {
@@ -1919,7 +1919,7 @@ window.games = [
     "desc": "After a car crash, you enter a haunted mansion to rescue your sibling. This first-person graphic adventure uses a point-and-click interface for 'Look', 'Open', and 'Use' commands. The gameplay revolves around solving complex logic puzzles and managing an inventory of magical items, all while avoiding terrifying supernatural traps that can cause instant death.",
     "developer": "ICOM Simulations",
     "publisher": "Mindscape",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_uninvited_iigs.png",
     "nameCh": "不速之客",
     "descCh": "一場車禍後，你進入一座鬧鬼的豪宅去營救你的兄弟姐妹。這款第一人稱圖形冒險遊戲使用點擊介面來執行“查看”、“打開”和“使用”命令。遊戲玩法圍繞著解決複雜的邏輯謎題和管理魔法物品的庫存，同時避免可能導致立即死亡的可怕的超自然陷阱。"
   },
@@ -1933,7 +1933,7 @@ window.games = [
     "desc": "'Vegas Craps' is a realistic simulation of the popular casino dice game. Using a mouse-driven interface, players place various bets—such as 'Pass Line' or 'Hardways'—on a detailed table layout. The gameplay focuses on managing a virtual bankroll and understanding odds as you roll the digital dice, aiming to replicate the high-stakes atmosphere of a Las Vegas casino.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/e2gs_0528_vegas_craps_v1.0.jpg",
     "nameCh": "維加斯雙陸棋",
     "descCh": "“Vegas Craps”是流行賭場骰子遊戲的真實模擬。使用滑鼠驅動的介面，玩家可以在詳細的賭桌佈局上進行各種投注，例如“過線”或“硬道”。遊戲玩法的重點是管理虛擬資金並在擲數字骰子時了解賠率，旨在復制拉斯維加斯賭場的高風險氛圍。"
   },
@@ -1947,7 +1947,7 @@ window.games = [
     "desc": "'Vegas Gambler' offers a suite of four classic casino games: Slot Machines, Blackjack, Poker, and Roulette. Using a mouse-driven interface, players manage a virtual bankroll across realistic table layouts. The gameplay focuses on betting strategy and luck, allowing you to experience the high-stakes atmosphere of Las Vegas while attempting to break the house bank and increase your total wealth.",
     "developer": "Logical Design Works",
     "publisher": "California Dreams",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_vegas_gambler_1988_california_dreams.jpg",
     "nameCh": "維加斯賭徒",
     "descCh": "“Vegas Gambler”提供了一套四種經典賭場遊戲：老虎機、二十一點、撲克和輪盤賭。使用滑鼠驅動的介面，玩家可以在真實的牌桌佈局上管理虛擬資金。遊戲玩法注重投注策略和運氣，讓你體驗拉斯維加斯的高風險氛圍，同時嘗試打破家底，增加你的總財富。"
   },
@@ -1966,7 +1966,7 @@ window.games = [
     "desc": "Converted from Atari's hit arcade shoot-em-up by Westwood and published by Tengen, Vindicators puts you in command of a heavily armed tank battling through hostile alien installations. Players navigate multi-directional labyrinthine bases to reach the exit portal while blasting enemy tanks, stationary turrets, and flying saucers. Defeated enemies yield stars that can be spent between stages to purchase vital upgrades such as speed boosts, extended shot range, shields, and devastating secondary weapons. However, fuel is constantly drained and will cause your tank to explode if depleted, requiring careful management of fuel stations while engaging enemies. Supports two players simultaneously with keyboard and joystick controls.",
     "developer": "Westwood",
     "publisher": "Tengen / Atari Games",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/Vindicators/ScreenGrab_2/vindicatorshot2.gif",
+    "screenshot": "/screenshots/a2gs_vindicators_1989_tengen_atari_games_unreleased.gif",
     "nameCh": "坦克大作戰",
     "descCh": "由 Westwood 移植自 Atari 著名大型電玩街機的射擊遊戲《坦克大作戰》（Vindicators，由 Tengen 發行），玩家駕駛重型裝甲戰車深入外星基地執行突破任務。遊戲採多方向捲軸俯視視角，你必須在迷宮般的基地中摧毀敵方戰車、防禦砲塔與飛行器以抵達傳送出口。消滅敵人所收集的星星可在關卡結束後購買戰車升級，包括提升移動速度、射程、防護盾以及強大的副武器。遊戲最具挑戰性之處在於燃料消耗極快，一旦耗盡戰車便會立即自爆，必須時刻留意補給站補充燃料。本作為未正式發行的 Apple IIgs 原型作品，後經 ECC 修復保存，並支援雙人同時合作闖關。"
   },
@@ -1981,7 +1981,7 @@ window.games = [
     "desc": "War in Middle Earth is a grand strategy game based on Tolkien's epic. Players manage movements on three zoom levels: a full map of Middle-earth, regional maps, and tactical battle screens. The gameplay involves moving individual characters like Frodo to destroy the Ring while simultaneously commanding massive armies in real-time or automated combat to defend against Sauron's forces.",
     "developer": "Synergistic Software",
     "publisher": "Melbourne House",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_war_in_middle_earth_iigs.png",
     "nameCh": "中土之戰",
     "descCh": "中土之戰是一款基於托爾金史詩的宏大戰略遊戲。玩家在三個縮放級別上管理移動：中土世界的完整地圖、區域地圖和戰術戰鬥屏幕。遊戲玩法涉及移動佛羅多等單個角色摧毀魔戒，同時指揮大規模軍隊進行實時或自動戰鬥，以防禦索倫的軍隊。"
   },
@@ -1998,7 +1998,7 @@ window.games = [
     "desc": "Warlock is an acclaimed arcade platform action game created by French developer ERE Informatique and published by Three Sixty. Often heralded as the Apple IIgs equivalent of Capcom's Ghosts & Goblins, the game casts you as a robe-clad warlock on a hazardous quest to collect ancient relics and overthrow the sinister 'Unspeakable One'. Armed with a mystical staff firing fireballs, players leap across platforms, scale ladders, and battle hordes of mythical demons and beasts. Gameplay features a vital resource management loop where every fireball expends magical power, while defeated foes yield power-ups for vitality, armor, and treasure. Supports both keyboard and joystick controls.",
     "developer": "ERE Informatique",
     "publisher": "Three Sixty",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/Warlock/ScreenGrab_2/warlockshot2.gif",
+    "screenshot": "/screenshots/warlock.gif",
     "nameCh": "術士歷險記",
     "descCh": "《術士歷險記》（Warlock）是由法國團隊 ERE Informatique 開發、Three Sixty 發行的經典橫向動作平台遊戲，被譽為 Apple IIgs 平台上的《魔界村》。玩家扮演身披長袍、手持法杖的術士，踏上收集遠古聖物並消滅幕後黑手「不可名狀者」（The Unspeakable One）的險峻征途。玩家能施放法杖火球消滅成群的怪物與惡魔，並在複雜的地形中攀爬跳躍。遊戲融入了關鍵的資源管理機制：施法射擊需消耗有限魔力，擊倒敵人可獲得生命補充、減傷護甲或增分寶藏，但也必須小心避開危險的神秘陷阱。本作支援鍵盤或搖桿操作，具備極具挑戰性且流暢的動作手感。"
   },
@@ -2014,7 +2014,7 @@ window.games = [
     "desc": "In this martial arts RPG, you play a monk on a quest to defeat an evil warlord. The gameplay blends top-down exploration of ancient China with real-time, side-view combat. Players must master various fighting moves and balance their 'karma' through moral choices. You interact with NPCs to gain clues, use alchemy for power-ups, and engage in tactical duels to progress.",
     "developer": "Greg Malone",
     "publisher": "Origin",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_windwalker_iigs.png",
     "nameCh": "風行者",
     "descCh": "在這款武術角色扮演遊戲中，您將扮演一名僧侶，踏上擊敗邪惡軍閥的旅程。遊戲玩法將自上而下的古代中國探索與實時的側視戰鬥融為一體。玩家必須掌握各種戰鬥動作，並通過道德選擇來平衡他們的“業力”。你可以與 NPC 互動來獲取線索，使用煉金術來增強力量，並進行戰術決鬥來取得進步。"
   },
@@ -2028,7 +2028,7 @@ window.games = [
     "desc": "Winter Games is a multi-event sports compilation centered around an international winter sports theme. Players compete for high scores in classic events such as ski jumping, bobsledding, figure skating, and speed skating. The gameplay uses various simple yet challenging control schemes, often relying on precise joystick movements or rapid key presses to achieve maximum speed and execution points in each discipline.",
     "developer": "Westwood & IT",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_winter_games_iigs.png",
     "nameCh": "冬季運動會",
     "descCh": "冬季運動會是一項圍繞國際冬季運動主題的多項目體育賽事。玩家們在跳台滑雪、雪橇、花樣滑冰和速度滑冰等經典項目中爭奪高分。遊戲玩法使用各種簡單但具有挑戰性的控制方案，通常依靠精確的操縱桿移動或快速按鍵來實現每個學科的最大速度和執行點。"
   },
@@ -2042,7 +2042,7 @@ window.games = [
     "desc": "World Games is a sports simulation featuring diverse athletic events from around the globe. Players compete in unique disciplines like 'log rolling' in Canada, 'cliff diving' in Mexico, and 'Sumo wrestling' in Japan. The gameplay focuses on mastering specific timing and rhythmic joystick movements for each event, allowing up to eight players to represent different nations in a quest for the gold medal.",
     "developer": "Westwood & IT",
     "publisher": "Epyx",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_world_games_iigs.png",
     "nameCh": "世界運動會",
     "descCh": "世界運動會是一款體育模擬遊戲，包含來自世界各地的各種體育賽事。選手們在加拿大的“滾木”、墨西哥的“懸崖跳水”和日本的“相撲摔跤”等獨特的項目中進行比賽。遊戲玩法的重點是掌握每項賽事的特定時機和有節奏的操縱桿動作，最多允許八名玩家代表不同的國家爭奪金牌。"
   },
@@ -2056,7 +2056,7 @@ window.games = [
     "desc": "World Tour Golf is a comprehensive simulation featuring over 20 world-class courses and a built-in editor. Players use a mouse-driven interface to adjust stance, aim, and power through a 'three-click' swing meter. The gameplay emphasizes realism, requiring you to account for wind conditions and varied terrain while offering both 'practice' and 'tournament' modes for up to four players.",
     "developer": "John Selhorst & Tanager Software Productions",
     "publisher": "Electronic Arts",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_world_tour_golf_iigs.png",
     "nameCh": "環球高爾夫",
     "descCh": "World Tour Golf 是一款綜合模擬遊戲，擁有 20 多個世界一流的球場和內置編輯器。玩家使用滑鼠驅動的介面通過“三擊”揮桿計來調整姿勢、瞄準和力量。遊戲玩法強調真實感，要求您考慮風況和變化的地形，同時為最多四名玩家提供“練習”和“錦標賽”模式。"
   },
@@ -2070,7 +2070,7 @@ window.games = [
     "desc": "In this multi-phase action game, players must destroy an alien moon base. The gameplay shifts between three distinct styles: a side-scrolling 'jetpack' shooter, a top-down 'hovercraft' exploration, and a first-person 'tunnel' sequence. Players must manage limited fuel and ammunition while navigating hazardous environments to plant bombs and escape before the final countdown expires.",
     "developer": "Pangea Software",
     "publisher": "Micro Revelations",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_xenocide_iigs.png",
     "nameCh": "異形滅絕",
     "descCh": "在這款多階段動作遊戲中，玩家必須摧毀外星月球基地。遊戲玩法在三種不同的風格之間切換：橫向捲軸“噴氣背包”射擊遊戲、自上而下的“氣墊船”探索以及第一人稱“隧道”序列。玩家必須管理有限的燃料和彈藥，同時在危險的環境中放置炸彈並在最後倒計時結束之前逃脫。"
   },
@@ -2087,7 +2087,7 @@ window.games = [
     "desc": "Your Tour of the Apple IIGS is the landmark official interactive guided tour originally bundled with every Apple IIgs computer sold. Designed by Apple Computer to introduce users to the cutting-edge capabilities of their new 16-bit machine, this educational software teaches the fundamentals of the Apple Desktop graphical user interface (GUI), mouse navigation, file management, window manipulation, disk formatting, and hardware architecture. Featuring rich Super Hi-Res color graphics, animations, and musical scores showcasing the Ensoniq 5503 sound synthesizer, it remains a beloved historic masterclass in user onboarding and retro-computing education.",
     "developer": "Apple Computer, Inc.",
     "publisher": "Apple Computer, Inc.",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/YourTouroftheAppleIIGS/ScreenGrab_1/gs_tour_shot.gif",
+    "screenshot": "/screenshots/your-tour-of-the-apple-iigs.gif",
     "nameCh": "Apple IIGS 互動導覽",
     "descCh": "《Apple IIGS 互動導覽》（Your Tour of the Apple IIGS）是 1986 年隨每一台售出的 Apple IIgs 電腦原廠隨附的經典官方互動教學導覽軟體。由 Apple 官方精心設計，旨在引導初學者探索這台全新 16 位元電腦的劃時代功能，生動教學滑鼠點擊拖曳、視窗與選單操作、檔案管理、磁碟格式化以及硬體組件等桌面圖形化介面（GUI）基礎知識。軟體充分展示了 IIgs 的超高解析度色彩圖像與 Ensoniq 5503 合成音樂音效，兼具教育趣味與歷史情懷，是個人電腦發展史上人機互動引導的代表作。"
   },
@@ -2101,7 +2101,7 @@ window.games = [
     "desc": "Zany Golf is a whimsical take on 'mini-putt', featuring nine imaginative and interactive holes. Players use a mouse-driven power meter to sink the ball in surreal environments like 'The Pinball Hole', 'The Maze Hole', and 'The Hamburger Hole'. The gameplay emphasizes clever use of physics, timing (e.g., waiting for a fan to turn off), and navigating moving obstacles rather than realistic golf mechanics.",
     "developer": "Sandcastle (Will Harvey, Ian Nitchal & Doug Fulton)",
     "publisher": "Electronic Arts",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_zany_golf.png",
     "nameCh": "瘋狂高爾夫",
     "descCh": "Zany Golf 是對“迷你推桿”的一種異想天開的演繹，擁有九個富有想像力的互動洞。玩家使用滑鼠驅動的功率計在“彈球洞”、“迷宮洞”和“漢堡洞”等超現實環境中將球擊沉。遊戲玩法強調巧妙地運用物理、計時（例如等待風扇關閉）和移動障礙物，而不是現實的高爾夫機制。"
   },
@@ -2116,7 +2116,7 @@ window.games = [
     "desc": "As an ACME detective, you track VILE henchmen across the 50 states to recover stolen national treasures. Players travel between cities, gathering clues from witnesses to identify the suspect's 'physical traits and destination'. Using Fodor's USA guide, you must issue a warrant and capture the thief within a strict 'in-game time limit' to advance in rank.",
     "developer": "Sculptured Software (Peter Adams)",
     "publisher": "Broderbund",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_where_in_the_usa_is_carmen_sandiego_800k.png",
     "nameCh": "神偷卡門：美國篇",
     "descCh": "作為一名 ACME 偵探，您將在 50 個州追踪邪惡的追隨者，以追回被盜的國寶。玩家在城市之間旅行，從目擊者那裡收集線索，以確定嫌疑人的“身體特徵和目的地”。使用“福多的美國”指南，您必須在嚴格的“遊戲內時間限制”內發出逮捕令並抓獲小偷才能晉級。"
   },
@@ -2131,7 +2131,7 @@ window.games = [
     "desc": "As a rookie detective, you track Carmen Sandiego and her gang across 30 international cities to recover stolen artifacts. Players gather geographic and cultural clues from witnesses to determine the suspect's next destination. Using the 'World Almanac', you must identify the thief's traits to issue a warrant and make an arrest before the 'time limit' expires.",
     "developer": "Loring Vogel",
     "publisher": "Broderbund",
-    "screenshot": "00playable_screenshot.png",
+    "screenshot": "/screenshots/wozaday_where_in_the_world_is_carmen_sandiego_iigs.png",
     "nameCh": "神偷卡門：世界篇",
     "descCh": "作為一名新手偵探，您將追踪卡門·聖地牙哥和她的團伙穿越 30 個國際城市，追回被盜的文物。玩家從目擊者那裡收集地理和文化線索，以確定嫌疑人的下一個目的地。使用“世界年鑑”，你必須在“時限”到期之前識別小偷的特徵才能發出逮捕令並進行逮捕。"
   },
@@ -2146,7 +2146,7 @@ window.games = [
     "desc": "Music Construction Set (MCS), originally designed by 15-year-old Will Harvey and published by Electronic Arts in 1984, revolutionized music composition on home computers. While the original version debuted on the 8-bit Apple II, the 1986 Apple IIGS port represented a significant leap forward, transforming the program from a basic educational tool into a more sophisticated digital audio workstation (DAW) for its time.",
     "developer": "Will Harvey, Jim Nitchals & Doug Fulton",
     "publisher": "Electronic Arts",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/e2gs_0014_music_construction_set.jpg",
     "nameCh": "MCS音樂大師",
     "descCh": "MCS音樂大師 最初由年僅15歲的威爾·哈維（Will Harvey）設計，並於1984年由藝電（Electronic Arts）發行，它徹底改變了家用電腦上的音樂創作方式。雖然最初的版本是在8位Apple II電腦上推出的，但1986年移植到Apple IIGS上的版本代表著一次重大飛躍，使該程式從一款基礎的教育工具轉變為當時更為複雜的數位音訊工作站（DAW）。"
   },
@@ -2161,7 +2161,7 @@ window.games = [
     "desc": "Music Studio GS 2.0 is a comprehensive MIDI sequencing and music composition tool. Players use a 'mouse-driven interface' to place notes on a standard musical staff or a 'piano-roll' editor. The software allows for multi-track recording, real-time playback with up to 15 digital instruments, and extensive sound editing. The gameplay focuses on 'creative composition', enabling users to design custom instrument sounds, adjust 'tempo and dynamics', and print professional-quality sheet music directly from their sessions.",
     "developer": "Audio Light, Inc.",
     "publisher": "Activision",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/e2gs_0051_music_studio_gs_v2.0.jpg",
     "nameCh": "音樂工坊 GS 2.0",
     "descCh": "Music Studio GS 2.0 是一款綜合性 MIDI 排序和音樂創作工具。玩家使用“滑鼠驅動的介面”在標準樂譜或“鋼琴捲軸”編輯器上放置音符。該軟體支持多軌錄音、最多 15 種數字樂器的實時播放以及廣泛的聲音編輯。遊戲玩法側重於“創意作曲”，使用戶能夠設計自定義樂器聲音，調整“節奏和動態”，並直接從他們的會話中打印專業品質的樂譜。"
   },
@@ -2175,7 +2175,7 @@ window.games = [
     "desc": "Dream Vision Demo is a multimedia demonstration and playback utility designed to showcase high-quality digital video on the Apple IIGS. Rather than a game, it functions as an interactive 'media player' that synchronizes digitized 8-bit audio with full-color graphic sequences. The gameplay experience involves 'navigating menus' to select different animation clips, demonstrating the hardware's ability to display 'hundreds of colors simultaneously' while playing complex musical scores through the Ensoniq sound chip.",
     "developer": "S. Martin",
     "publisher": "Dream World Systems",
-    "screenshot": "00_coverscreenshot.jpg",
+    "screenshot": "/screenshots/a2gs_dream_vision_1991_dreamworld.jpg",
     "nameCh": "Dream Vision 展示",
     "descCh": "Dream Vision 展示 是一款多媒體展示和播放實用程式，旨在在 Apple IIGS 上展示高質量的數字影片。它不是一個遊戲，而是一個交互式“媒體播放器”，可將數字化 8 位音頻與全彩圖形序列同步。遊戲體驗包括“導航菜單”以選擇不同的動畫剪輯，展示了硬體在通過 Ensoniq 音效晶片播放複雜樂譜的同時顯示“數百種顏色”的能力。"
   },
@@ -2190,7 +2190,7 @@ window.games = [
     "desc": "Space Ace II: Borf's Revenge serves as the high-stakes sequel to the original LaserDisc hit. Commander Borf returns with a vengeance, kidnapping Dexter’s beloved Kimberly to lure the hero into a trap. Retaining the fluid, cinematic animation style of Don Bluth, the game challenges players to navigate perilous environments through quick-time events. As Dexter, players must strategically use 'energizing' power-ups to transform back into his adult persona, Ace, to overcome Borf's deadly minions and dismantle the villain's latest scheme once and for all.",
     "developer": "Sullivan Bluth / Antoine Vignau & Olivier Zardini",
     "publisher": "ReadySoft / Brutal Deluxe",
-    "screenshot": "https://www.atarilegend.com/storage/images/game_release_scans/1424.jpg",
+    "screenshot": "/screenshots/msdos_space_ace_ii_-_borfs_revenge_1991.jpg",
     "nameCh": "太空王牌II：博夫的復仇",
     "descCh": "Space Ace II: Borf's Revenge 延續了前作的傳奇。邪惡的 Borf 指揮官再次歸來，綁架了 Dexter 的愛人 Kimberly，企圖報復並毀滅地球。這款續作保留了 Don Bluth 標誌性的動畫風格，玩家需要透過精確的反應與判斷，引導 Dexter 在各種致命的關卡中生存。遊戲的核心樂趣在於 Dexter 必須在「少年狀態」與「強壯的 Ace」之間切換，最終深入 Borf 的要塞展開決戰並救出女友。"
   },
@@ -2207,7 +2207,7 @@ window.games = [
     "descCh": "《維拉克魯茲事件》(The Vera Cruz Affair / L'Affaire Vera Cruz) 是一款經典的1985年法國警察調查冒險遊戲，最初由 Infogrames 開發，並由 Brutal Deluxe Software 於2025年移植至 Apple IIgs 平台。玩家扮演一名警探，在虛構的法國小鎮調查一宗謀殺案。你必須使用逼真的警察終端介面來檢查證據、審問嫌疑人並拼湊線索，以解開這個謎團。",
     "developer": "Infogrames (Original) / Brutal Deluxe",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/affaireveracruz/scene.jpg",
+    "screenshot": "/screenshots/affaireveracruz.jpg",
     "nameCh": "維拉克魯茲事件"
   },
   {
@@ -2223,7 +2223,7 @@ window.games = [
     "descCh": "《雪梨事件》(The Sydney Affair / L'Affaire Sydney) 是 Infogrames 於1986年推出的經典法國警察調查冒險遊戲，作為《維拉克魯茲事件》的續作，於2025年由 Brutal Deluxe 移植至 Apple IIgs。玩家再次扮演警探，透過沉浸式的終端介面收集線索、分析證據並追捕罪犯，解開另一個扣人心弦的謀殺謎團。",
     "developer": "Infogrames (Original) / Brutal Deluxe",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://cdn.mobygames.com/screenshots/4269670-the-sydney-affair-amstrad-cpc-title-screen-with-alive-sydney.png",
+    "screenshot": "/screenshots/affairesydney.png",
     "nameCh": "雪梨事件"
   },
   {
@@ -2239,7 +2239,7 @@ window.games = [
     "descCh": "《聖達菲事件》(The Santa Fe Case / L'Affaire Santa Fe) 是 Infogrames 於1988年發行的圖形冒險與警察調查遊戲，得益於 Brutal Deluxe 在2025年的移植，現已登陸 Apple IIgs。作為「L'Affaire」系列的第三部作品，玩家將運用偵探技巧、終端機互動與邏輯推理，再次挑戰並偵破一宗錯綜複雜的案件。",
     "developer": "Infogrames (Original) / Brutal Deluxe",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://images.launchbox-app.com/6aa9d9ed-0468-4887-b011-c6d42119888b.png",
+    "screenshot": "/screenshots/affairesantafe.png",
     "nameCh": "聖達菲事件"
   },
   {
@@ -2255,7 +2255,7 @@ window.games = [
     "descCh": "《阿努比斯之謎》(The Secret of Anubis / Le Secret d'Anubis) 是一款1986年的經典文字與圖形冒險遊戲，最初由 Microïds 發行，並由 Brutal Deluxe Software 於2025年精心地移植至 Apple IIgs 平台。遊戲背景設定在1920年代的埃及，玩家將扮演一名考古學家，踏上一段危險的旅程，揭開阿努比斯陵墓隱藏的奧秘。這款遊戲將探索、解謎與充滿氛圍的故事講述完美融合，打造出一部引人入勝的考古驚悚片。",
     "developer": "Microïds (Original) / Brutal Deluxe",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://i.ytimg.com/vi/9moLYeuGUpU/hqdefault.jpg",
+    "screenshot": "/screenshots/anubis.jpg",
     "nameCh": "阿努比斯之謎"
   },
   {
@@ -2271,7 +2271,7 @@ window.games = [
     "descCh": "Hexapucchu 是一款益智遊戲，由 Brutal Deluxe Software 於 2025 年為 Apple IIgs 重新改編。玩家需要在六角形網格上挑戰複雜的方塊拼圖。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJT-OP6K_2ilYV_EbChMvp03ZT-mtlgH35ouXfqrLPlNSQ4G5SWlr6F4ynUxlC7_YsLaoAVhjiGplC7Qrft0dc5SlD8CtwuhH1p596h-VEhk_uF8iD1b9ReLmmM03PAmUsi3R4lBjzoINwNHlzB46rhXoVMMr4IREiucJC1NVDPEzSUDFEI6MAkVYpSfg/w1200-h630-p-k-no-nu/hex.jpg",
+    "screenshot": "/screenshots/hexapucchu.jpg",
     "nameCh": "六重之息：失落的帕丘卡"
   },
   {
@@ -2287,7 +2287,7 @@ window.games = [
     "descCh": "《數學題目》(Enoncés mathématiques) 是一款經典的教育軟體，由 Brutal Deluxe 於 2025 年移植。遊戲包含加減法練習與各種互動式數學應用題，全程法語介面。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/msp/msp11.jpg",
+    "screenshot": "/screenshots/msp.jpg",
     "nameCh": "數學題目"
   },
   {
@@ -2303,7 +2303,7 @@ window.games = [
     "descCh": "《美麗的佐拉》(La Belle Zohra) 是一款經典的文字與圖形冒險遊戲，由 Brutal Deluxe 在 2024 年移植到 Apple IIgs 平台。在充滿謎團的世界中探索並解開迷人的謎題 (法語介面)。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/labellezohra/labellezohra1.jpg",
+    "screenshot": "/screenshots/labellezohra.jpg",
     "nameCh": "美麗的佐拉"
   },
   {
@@ -2319,7 +2319,7 @@ window.games = [
     "descCh": "《天才博士的復仇》(Le retour du Dr Genius) 是一款經典圖形冒險遊戲，於 2024 年由 Brutal Deluxe 移植到 Apple IIgs。玩家必須在充滿挑戰的環境中探索，挫敗瘋狂天才博士的邪惡計畫。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/retourdrgenius/leretourdudrgenius1.jpg",
+    "screenshot": "/screenshots/retourdrgenius.jpg",
     "nameCh": "天才博士的復仇"
   },
   {
@@ -2335,7 +2335,7 @@ window.games = [
     "descCh": "《一切都消失了》(Tout a disparu) 是一款經典冒險遊戲，由 Brutal Deluxe 於 2023 年改編至 Apple IIgs 平台。玩家將在這款引人入勝的法語遊戲中調查神祕的失蹤事件。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/toutadisparu/tad2.jpg",
+    "screenshot": "/screenshots/toutadisparu.jpg",
     "nameCh": "一切都消失了"
   },
   {
@@ -2351,7 +2351,7 @@ window.games = [
     "descCh": "《Apple IIgs 空手道》是一款當年未發行的武術格鬥遊戲，由 Brutal Deluxe 在 2022 年修復並發佈。體驗經典的復古戰鬥機制，以及專屬 IIgs 的圖形與音效。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/appleiigskarate/AppleIIgsKarate1.gif",
+    "screenshot": "/screenshots/appleiigskarate.gif",
     "nameCh": "Apple IIgs 空手道"
   },
   {
@@ -2367,7 +2367,7 @@ window.games = [
     "descCh": "《運河謀殺案》(Canal Meurtre) 是一部經典的法國謀殺懸疑冒險遊戲，Brutal Deluxe 於 2022 年將其完美呈現於 Apple IIgs。玩家需要尋找線索、審問嫌疑犯並揭開犯罪背後的真相。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/canalmeurtre/cm1.jpg",
+    "screenshot": "/screenshots/canalmeurtre.jpg",
     "nameCh": "運河謀殺案"
   },
   {
@@ -2383,7 +2383,7 @@ window.games = [
     "descCh": "《龍穴歷險記》(Dragon's Lair) 是傳奇的互動式雷射影碟街機遊戲，Brutal Deluxe 於 2022 年將其高畫質移植至 Apple IIgs。引導勇敢的德克穿過危險的城堡，拯救達芙妮公主。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair/Title.gif",
+    "screenshot": "/screenshots/dragonslair.gif",
     "nameCh": "龍穴歷險記"
   },
   {
@@ -2399,7 +2399,7 @@ window.games = [
     "descCh": "《龍穴歷險記：逃離辛吉城堡》是原版龍穴歷險記的驚險續作與擴充內容，於 2022 年由 Brutal Deluxe 移植到 Apple IIgs。伴隨全新的快速反應事件 (QTE) 繼續德克的冒險。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair1/Title.gif",
+    "screenshot": "/screenshots/dragonslair1.gif",
     "nameCh": "龍穴歷險記1：逃離辛吉城堡"
   },
   {
@@ -2415,7 +2415,7 @@ window.games = [
     "descCh": "《龍穴歷險記2：時光倒流》將 Don Bluth 的動畫傑作帶到了 Apple IIgs (2022 年 Brutal Deluxe 移植)。德克必須穿越時空，阻止邪惡巫師 Mordroc 迎娶達芙妮公主。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair2/Title.gif",
+    "screenshot": "/screenshots/dragonslair2.gif",
     "nameCh": "龍穴歷險記2：時光倒流"
   },
   {
@@ -2431,7 +2431,7 @@ window.games = [
     "descCh": "《龍穴歷險記3：莫德雷德的詛咒》是經典動畫三部曲的最終章，2022 年由 Brutal Deluxe 登陸 Apple IIgs。德克將面對 Mordroc 的妹妹，在充滿電影感與反射動作的史詩結局中奮戰。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://openretro.org/image/15c5dcf238dcf051a469266358a26f87304a009c?s=2x",
+    "screenshot": "/screenshots/dragonslair3.png",
     "nameCh": "龍穴歷險記3：莫德雷德的詛咒"
   },
   {
@@ -2446,7 +2446,7 @@ window.games = [
     "descCh": "《靈感女神》(L'Égérie) 是一款引人入勝的法國圖形冒險遊戲，由 Brutal Deluxe 在 2022 年移植到 Apple IIgs 平台。沉浸在引人入勝的敘事中，與環境互動以解開獨特的謎團。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/egerie/s0.png",
+    "screenshot": "/screenshots/egerie.png",
     "nameCh": "靈感女神"
   },
   {
@@ -2462,7 +2462,7 @@ window.games = [
     "descCh": "《風之乘客2》(Les Passagers du Vent II) 延續了備受讚譽的圖形冒險系列，於 2022 年移植至 Apple IIgs。伴隨精美的插圖，繼續這段扣人心弦的歷史航海之旅。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv2/garde.jpg",
+    "screenshot": "/screenshots/lpdv2.jpg",
     "nameCh": "風之乘客2"
   },
   {
@@ -2478,7 +2478,7 @@ window.games = [
     "descCh": "《風之乘客》(Les Passagers du Vent) 是一部改編自著名法國漫畫的歷史圖形冒險遊戲。2021 年移植至 Apple IIgs，提供了以公海為背景的豐富互動故事情節。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv/lpdv1.jpg",
+    "screenshot": "/screenshots/lpdv.jpg",
     "nameCh": "風之乘客"
   },
   {
@@ -2494,7 +2494,7 @@ window.games = [
     "descCh": "《比爾·帕默》(Bill Palmer) 是一款經典的間諜圖形冒險遊戲，由 Brutal Deluxe 在 2021 年成功移植到 Apple IIgs。在這部懸疑的互動故事中揭開秘密並挫敗敵人的陰謀。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/billpalmer/Bill%20Palmer%201.png",
+    "screenshot": "/screenshots/billpalmer.png",
     "nameCh": "比爾·帕默"
   },
   {
@@ -2509,7 +2509,7 @@ window.games = [
     "descCh": "《LemminGS》是為 Apple IIgs 專門開發的現象級解謎平台遊戲。玩家必須為一群盲目行走的旅鼠分配各種技能，引導它們安全地穿過危險的關卡並抵達出口。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/images/Lemtitr.gif",
+    "screenshot": "/screenshots/lemmings.gif",
     "nameCh": "LemminGS"
   },
   {
@@ -2525,7 +2525,7 @@ window.games = [
     "descCh": "《Opale》是一款充滿活力與創意的法國平台冒險遊戲，於 1996 年為 Apple IIgs 開發。玩家將在充滿想像力的關卡中穿梭，體驗平台跳躍的挑戰與迷人的像素藝術。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/images/Opaltitr.gif",
+    "screenshot": "/screenshots/opale.gif",
     "nameCh": "Opale"
   },
   {
@@ -2541,7 +2541,7 @@ window.games = [
     "descCh": "《封鎖》(Blockade) 是一款 1994 年發布的快節奏動作益智遊戲。透過在身後留下堅固的軌跡來困住對手並佔領領土，非常考驗玩家的快速反應和戰術機動性。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/images/Blotitr.gif",
+    "screenshot": "/screenshots/blockade.gif",
     "nameCh": "封鎖"
   },
   {
@@ -2556,7 +2556,7 @@ window.games = [
     "descCh": "《Beauvais 1992 Demo》是為 Apple IIgs 製作的精彩展示軟體 (Demo)，展現了該機器令人印象深刻的圖形和音頻處理能力。它是 90 年代初期繁榮的 IIgs 展示社群的絕佳證明。",
     "developer": "Brutal Deluxe Software",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/images/Beauvais19921.jpg",
+    "screenshot": "/screenshots/beauvais1992.jpg",
     "nameCh": "Beauvais 1992 展示"
   },
   {
@@ -2572,7 +2572,7 @@ window.games = [
     "descCh": "《煉金熔爐 1：覺醒》（Athanor 1: l'éveil）是由 Erik Safar (Safar Games) 於 2014 年原創的經典圖像文字冒險解謎名作，由 Brutal Deluxe Software 的 Antoine Vignau 與 Olivier Zardini 於 2026 年 11 月精心移植至 Apple IIgs 平台。故事背景設定於 12 世紀的義大利南部，玩家化身為一名受聖方濟會修道院派遣的修士，前往一座頻繁發生離奇恐懼事件的修道院調查真相。遊戲採用經典的「動詞 + 名詞」指令解析器（如 examine door、search chest、invent、combine），配合實體線索道具探索深奧的煉金術與神祕學秘密。本作具備精緻的 320×200 Super Hi-Res 點陣圖像、數位化音效與濃厚的中古世紀修道院氛圍。",
     "developer": "Antoine Vignau & Olivier Zardini (original: Erik Safar / Safar Games)",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/athanor-1/cover.jpg",
+    "screenshot": "/screenshots/athanor.jpg",
     "nameCh": "煉金熔爐 1：覺醒"
   },
   {
@@ -2588,7 +2588,7 @@ window.games = [
     "descCh": "《烏托邦》（Utopia）是由 William Demas 於 1985 年為 Unicorn Software 創作的科幻奇幻文字冒險名作（最早於 1981 年誕生於 TRS-80 上的《禁忌星球 第一部》，1985 年移植至 Macintosh 128k 並由 Joseph Hewitt 繪製圖形）。2026 年 10 月，Brutal Deluxe 的 Antoine Vignau 與 Olivier Zardini 透過 ResEdit 反編譯 68000 程式碼，以純人工方式 100% 重新以 65816 組合語言在 Apple IIgs 上原生重寫打造。銀河系生命面臨滅絕危機，身為頂尖太空探險家的你受命前往傳說中的避難天堂「烏托邦」，卻意外迫降在神秘異星，隔著魔法湖遙望目標。玩家需穿梭石化森林、地下河流與洞穴等 50 多個場景，蒐集 80 多種物品突破重圍。支援動詞+名詞指令、SAVE/LOAD、CHEAT 作弊指令與 MIDI 合成音樂。",
     "developer": "Antoine Vignau & Olivier Zardini (original: William Demas / Unicorn Software)",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/utopia/utopia1.jpg",
+    "screenshot": "/screenshots/utopia.jpg",
     "nameCh": "烏托邦"
   },
   {
@@ -2604,7 +2604,7 @@ window.games = [
     "descCh": "《未來之城》（Futuria）為《烏托邦》的正宗冒險續作（前身為 1981 年 TRS-80 上的《禁忌星球 第二部：禁忌之城》，1985 年由 Craig Sadler 繪圖移植至 Mac），2026 年 10 月由 Brutal Deluxe Software (Antoine Vignau 與 Olivier Zardini) 親手以 65816 組合語言全盤重寫移植至 Apple IIgs。太空時空裂縫將你傳送至西元 2190 年的奇異未來之城 Futuria，冷酷無情的未來機器人對你展開全面追殺。玩家必須在 60 個高難度場景中穿梭並與 100 種獨特物品互動，找到返回飛船逃離這座死城的生路。遊戲支援經典動詞+名詞指令、緊急射殺指令（SHOOT ROBOT）、SAVE/LOAD 與 CHEAT 防死機制，並收錄以 Ensoniq DOC 晶片演奏之古典義大利清唱劇 MIDI 合成配樂。",
     "developer": "Antoine Vignau & Olivier Zardini (original: William Demas / Unicorn Software)",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://www.brutaldeluxe.fr/products/apple2gs/futuria/futuria1.jpg",
+    "screenshot": "/screenshots/futuria.jpg",
     "nameCh": "未來之城"
   },
   {
@@ -2618,7 +2618,7 @@ window.games = [
     "descCh": "《德軍總部 3D》(Wolfenstein 3D) 是 id Software 於 1992 年推出的開創性第一人稱射擊先驅名作。玩家化身為盟軍傳奇特務 B.J. Blazkowicz，試圖逃出戒備森嚴的德軍總部城堡並摧毀納粹政權。本作由 Webifi 於 2026 年基於 DOS 原版引擎以 65816 組合語言進行革命性重構與深度最佳化，採用直繪螢幕技術、預算查表法、16色抖動調色盤搭配距離明暗陰影、原汁原味 DOS 武器點陣圖，並提供視窗尺寸縮放與直繪/緩衝渲染選項，挑戰 Apple IIgs 極限性能。強烈建議搭配高速加速運行！",
     "developer": "Webifi",
     "publisher": "id Software (Original) / Webifi",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/wolfenstein-3d-stock/cover.jpg",
+    "screenshot": "/screenshots/iigs-wolfenstein3d.jpg",
     "nameCh": "德軍總部 3D (2026)",
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz"
@@ -2634,7 +2634,7 @@ window.games = [
     "descCh": "《精靈小姐》(Ms. Pac-Man) 是 1982 年由 GCC 與 Midway/Namco 推出的傳世街機經典。2026 年 11 月，Jawaid Bazyar 完成了一項驚人的壯舉——將街機原版直接移植至 Apple IIgs 平台。作者透過嚴格的測試驅動工程，將原始 Z80 街機 ROM 程式碼精確轉換為原生 65816 組合語言，確保所有幽靈 AI 演算法、角色移動、水果跳躍與迷宮邏輯與街機機台完全一致。本作具備精美的 16 色 Super Hi-Res 點陣畫面與原汁原味街機音效，為 Apple IIgs 帶來史上最完美還原的街機級精靈小姐體驗！",
     "developer": "Jawaid Bazyar (original: Midway / Namco)",
     "publisher": "Jawaid Bazyar",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/ms-pac-man-gs/cover.png",
+    "screenshot": "/screenshots/mspacman.png",
     "nameCh": "精靈小姐",
     "diskSlots": ["s7d1"]
   },
@@ -2650,7 +2650,7 @@ window.games = [
     "descCh": "《大蜜蜂 GS》(Galaga GS) 是由 Steve Vavruska 於 2026 年 9 月為 Apple IIgs 打造的熱血街機射擊名作，靈感源自 Joe Rumsey 的經典名作 Xgalaga 與 Namco 1981 年的街機始祖《大蜜蜂》。本作採用深度魔改的 Lucas Scharenbroich 通用圖塊引擎（GTE），大幅擴充至支援高達 128 個同屏精靈（Sprites），在 320×200 Super Hi-Res 畫面下呈現極速流暢的昆蟲外星艦隊編隊飛行與俯衝攻擊。支援鍵盤（方向鍵左右移動、空白鍵發射魚雷）與平滑滑鼠雙重操控模式（按 'm' 切換滑鼠、按 'k' 切回鍵盤），強烈建議搭配硬體加速運行！",
     "developer": "Steve Vavruska (inspired by Joe Rumsey / Namco)",
     "publisher": "Steve Vavruska",
-    "screenshot": "https://github.com/vavruska/GalagaGS/raw/master/assets/Galaga1.png",
+    "screenshot": "/screenshots/galagags.png",
     "nameCh": "大蜜蜂 GS",
     "diskSlots": ["s7d1", "s7d2"],
     "speed": "14.3mhz"
@@ -2667,7 +2667,7 @@ window.games = [
     "descCh": "《WORDLE GS》是由 Dan Malec 於 2022 年為 Apple IIgs 原生開發的開源字詞益智名作，完美移植了風靡全球的猜字遊戲《Wordle》。遊戲以 C 語言搭配 ORCA/C 編譯器與現代 CI 管線打造，玩家目標是在六次嘗試內猜出隨機抽取的五字母秘密單字。每次輸入猜測後，系統會以顏色回饋提示：綠色表示字母與位置完全正確、黃色代表包含該字母但位置錯誤、灰色則為不含此字母。遊戲具備完整的 GS/OS 桌面視窗介面、遊戲統計數據、無暴雷分享代碼，並支援輸入自訂代碼與好友進行同一題目的對決！",
     "developer": "Dan Malec",
     "publisher": "Dan Malec",
-    "screenshot": "https://github.com/dmalec/Wordle.GS/raw/main/docs/WordleGS_play.png",
+    "screenshot": "/screenshots/wordle.gs.png",
     "nameCh": "WORDLE GS (字詞解謎)",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2683,7 +2683,7 @@ window.games = [
     "descCh": "《冒險 GS》(GS.Adventure) 是由著名復古遊戲移植名家 Peter Hirschberg 於 2021 年為 Apple IIgs 打造的經典重製版，完美移植了 Warren Robinett 於 1979/1980 年在雅達利 Atari 2600 主機上開創的動作冒險遊戲始祖《Adventure》（也是電玩史上首個著名彩蛋的誕生之處）。玩家操控方形小方塊勇者，探索城堡迷宮、尋找鑰匙、避開或以魔劍斬殺三條惡龍（Yorgle、Grundle、Rhindle），並防範會到處搬走道具的搗蛋蝙蝠，將魔法聖杯帶回金色城堡以贏得勝利。操作說明：WASD 移動、空白鍵放下攜帶物品、按 '1' 鍵開始/重置、按 '2' 鍵選擇關卡模式、按 'J' 鍵切換搖桿模式。",
     "developer": "Peter Hirschberg (Original: Warren Robinett / Atari)",
     "publisher": "Peter Hirschberg",
-    "screenshot": "https://github.com/peterhirschberg/GS.Adventure/raw/main/screenshot4.png",
+    "screenshot": "/screenshots/gs.adventure.png",
     "nameCh": "冒險 GS",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2698,7 +2698,7 @@ window.games = [
     "descCh": "《爆破彗星 GS》(GS.Asteroids) 是由 Peter Hirschberg 於 2021 年為 Apple IIgs 精心打造的 Atari 1979 年傳奇向量街機經典《Asteroids》復刻版。本作借鑒了 Jeremy Rand 開發的 BuGS 音效與建置管線，呈現原汁原味的太空射擊體驗：玩家駕駛三角太空飛船在危機四伏的小行星群中穿梭、擊碎岩石並與敵方飛碟展開激烈交火。遊戲支援雙重畫面模式：按 'F' 鍵可隨時在「Fast」（針對標準 Apple IIgs 速度最佳化）與「Fancy」（針對加速卡設計的精美增強畫面）之間切換。操作說明：Option 鍵向左旋轉、Command (Open Apple / Alt) 鍵向右旋轉、Enter 鍵推進噴射、空白鍵開火/開始遊戲、'H' 鍵進入超空間躍遷、'P' 鍵暫停、'Q' 鍵退出。",
     "developer": "Peter Hirschberg (Original: Atari)",
     "publisher": "Peter Hirschberg",
-    "screenshot": "https://github.com/peterhirschberg/GS.Asteroids/raw/main/screenshot3.png",
+    "screenshot": "/screenshots/gs.asteroids.png",
     "nameCh": "爆破彗星 GS",
     "diskSlots": ["s7d1"]
   },
@@ -2714,7 +2714,7 @@ window.games = [
     "descCh": "《小精靈 (2021)》(GS.Pacman) 是由 Peter Hirschberg 於 2021 年以原生 65816 組合語言從零打造的 Apple IIgs 專屬移植版，完美重現 Namco 1980 年風靡全球的街機始祖《小精靈》(Pac-Man)。遊戲在 GS/OS 桌面環境下原生運行，忠實還原了經典藍色迷宮、能量球、水果獎勵以及四隻各具性格的幽靈（Blinky、Pinky、Inky、Clyde）。操作說明：W/A/S/D 或方向鍵操控移動、按 '1' 鍵開始遊戲、按 '8' 鍵啟用無敵作弊模式（幽靈不會造成傷害但無法得分）、按 '9' 鍵跳關、按 'J' 鍵啟用搖桿、按 'K' 鍵停用搖桿、Command+Q 退出。",
     "developer": "Peter Hirschberg (Original: Namco)",
     "publisher": "Peter Hirschberg",
-    "screenshot": "https://github.com/peterhirschberg/GS.Pacman/raw/main/screenshot1.png",
+    "screenshot": "/screenshots/gs.pacman.png",
     "nameCh": "小精靈",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2729,7 +2729,7 @@ window.games = [
     "descCh": "《絕命快打：柴犬格鬥場》(Flatline: The Shiba Circuit) 是由 CoGS Project 於 2026 年 11 月為 Apple IIgs 打造的劃時代一對一格鬥遊戲名作。背景設定於賽博龐克反烏托邦世界，各路格鬥家投身由柴犬黑市生化診所資助的秘密冬季地下格鬥擂台，爭奪全新身份、全新器官與脫離賽道的自由。遊戲收錄 8 位性格鮮明的格鬥家（拳手 Wade、居合刀客 Sable、機械臂重擊手 Rook、音波鬥士 Kessel 等），全動作採用 Blender 動作捕捉技術並於載入時直接在 IIgs 上動態編譯為原生 65816 機械碼！具備 320×200 Super Hi-Res 掃描線動態調色盤、每秒 30 tick 物理判定引擎，以及 Ensoniq DOC 晶片帶來的 11 首原聲音樂、播報員語音與拳腳音效。採 32 MB ProDOS 自開機硬碟映像，支援單人爬梯模式、雙人本機鍵盤/搖桿對戰與 CoGS 聯網對戰。操作說明：P1 方向鍵移動、Z 拳、X 腳、後退防禦、↓↘→+拳 發動必殺技；P2 使用 WASD 與 G、H 鍵。",
     "developer": "CoGS Project / Marais-Rand",
     "publisher": "CoGS Project",
-    "screenshot": "https://a2cogs.com/flatline/img/screens/special-ice-break.png",
+    "screenshot": "/screenshots/flatline.png",
     "nameCh": "絕命快打：柴犬格鬥場",
     "diskSlots": ["s7d1"]
   },
@@ -2744,7 +2744,7 @@ window.games = [
     "descCh": "《俠盜蘋果》(Grand Theft Apple) 是由 Walter Tengler 於 2026 年 11 月為 Apple IIgs 打造的俯視角開放世界犯罪與駕駛動作大作（向經典初代 GTA 致敬）。本作完全以 Merlin 32 / 原生 65816 組合語言從零開發，在 320×200 16 色 Super Hi-Res 畫面下呈現橫跨六大城區、256×192 地圖規模的 Solana Bay 海灣都市。玩家可八向步行或搶奪街道上 40 輛各式車輛奔馳，車內支援切換五個 Ensoniq 合成音樂電台；並可前往公用電話亭接取八項限時黑幫任務（兼顧存檔）、累積高達五星級的警車圍捕通緝、利用烤漆廠消星、前往槍店與醫院補給，按 'M' 鍵可開啟全城地圖。",
     "developer": "Walter Tengler",
     "publisher": "Walter Tengler",
-    "screenshot": "https://portwally.com/GTApple/screens/chase.png",
+    "screenshot": "/screenshots/gtapple.png",
     "nameCh": "俠盜蘋果",
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz"
@@ -2760,7 +2760,7 @@ window.games = [
     "descCh": "《終極動員令 GS》(Conquer GS) 是由 Walter Tengler 於 2026 年 10 月以純 65816 組合語言為 Apple IIgs 從零開發的即時戰略（RTS）經典致敬名作。遊戲在 320×200 Super Hi-Res 畫面下以 60fps 流暢運行，搭配 Ensoniq 武器音效與兩首原創配樂。玩家需建設指揮中心、電廠、兵營、戰車工廠、精煉廠、雷達站與防禦砲塔，派遣採礦車開採再生礦脈，同時透過四條平行生產佇列訓練五種步兵與裝甲部隊，在四張具備戰爭迷霧與全圖雷達的地圖中擊潰電腦基地。操作說明：滑鼠點擊或拖曳框選部隊、點擊空地移動、點擊敵方攻擊、空白鍵取消選取、方向鍵捲動視野、Esc 暫停與查看說明。",
     "developer": "Walter Tengler",
     "publisher": "Walter Tengler",
-    "screenshot": "https://github.com/portwally/Conquer-GS/raw/main/docs/images/start.png",
+    "screenshot": "/screenshots/conquer-gs.png",
     "nameCh": "終極動員令 GS",
     "diskSlots": ["s7d1"]
   },
@@ -2775,7 +2775,7 @@ window.games = [
     "descCh": "《方塊小鎮》(TileTown) 是由 Walter Tengler 於 2026 年以純 65816 組合語言為 Apple IIgs 開發的城市建造模擬名作（向經典《模擬城市》致敬）。玩家在 128×128 格的 Super Hi-Res 地圖上以兩萬美元起始資金規劃道路、鐵路與電力網，劃分住宅區、商業區與工業區，並依市民需求興建醫院、學校、體育場、機場與海港。遊戲收錄 16 張地形地圖、預算稅率調整面板、公害與交通熱圖，以及火災、洪水、龍捲風、地震與核電廠熔毀等五大災難考驗，並內建八組城市存檔欄位與八首 Ensoniq 原創背景音樂。",
     "developer": "Walter Tengler",
     "publisher": "Walter Tengler",
-    "screenshot": "https://portwally.com/TileTown/screens/city.png",
+    "screenshot": "/screenshots/tiletown.png",
     "nameCh": "方塊小鎮 (模擬城市 GS)",
     "diskSlots": ["s7d1"]
   },
@@ -2791,7 +2791,7 @@ window.games = [
     "descCh": "《魔界村 GS》(Ghosts'n Goblins GS) 由 Michele Di Paola 於 2026 年採用 Lucas Scharenbroich 的 silky-gs 原生轉譯架構，將 Capcom 1986 年紅白機名作《魔界村》原生移植至 Apple IIgs 平台。遊戲並非透過模擬器運行，而是讓原版 6502 程式碼直接於 65816 CPU 執行，即時轉換至 Super Hi-Res 畫面並由 Ensoniq 晶片演奏音樂音效。操作騎士亞瑟突破墓地、幽暗森林與魔王城堡救出公主！掛載於 SystemDisk 旁進入桌面後啟動 GHOSTSGS。操作說明：WASD 或方向鍵移動/爬梯、Command (Alt) 或空白鍵投擲武器、Option 鍵跳躍、Return 開始/暫停、Tab 切換單雙人或續關、'?' 開啟設定、'R' 重置。",
     "developer": "Michele Di Paola (Original: Capcom)",
     "publisher": "Michele Di Paola",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/ghosts-n-goblins-gs/shot1.png",
+    "screenshot": "/screenshots/silky-gs_2.png",
     "nameCh": "魔界村 GS",
     "diskSlots": ["s7d1", "s7d2"],
     "speed": "14.3mhz"
@@ -2808,7 +2808,7 @@ window.games = [
     "descCh": "《瘋狂大樓 / 扎克·麥克萊肯 (SCUMM v2)》由 Michele Di Paola 於 2026 年以純 65816 組合語言開發原生 SCUMM v2 直譯器（原理同 ScummVM），將 Lucasfilm Games 兩部傳奇點擊式冒險名作《瘋狂大樓》(Maniac Mansion, 1987) 與《扎克·麥克萊肯》(Zak McKracken, 1988) 收錄於同一張磁碟中！引擎直接讀取原版 .LFL 遊戲檔，支援角色自動尋路、動詞指令列、道具欄、手電筒黑屋照明、Amiga Ensoniq 取樣音效與原生存檔讀檔。開機進入系統桌面後，開啟 SCUMM 磁碟並執行 SCUMM 程式，即可選擇啟動 MM/L00.LFL（瘋狂大樓）或 ZAK/L00.LFL（扎克·麥克萊肯）。操作說明：滑鼠點擊互動、空白鍵暫停、Esc 跳過過場、'Q' 退出。",
     "developer": "Michele Di Paola (Original: Lucasfilm Games)",
     "publisher": "Michele Di Paola",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/scumm-v2-iigs/shot1.png",
+    "screenshot": "/screenshots/scumm.gs.png",
     "nameCh": "瘋狂大樓 / 扎克·麥克萊肯 (SCUMM v2)",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2823,7 +2823,7 @@ window.games = [
     "descCh": "《竿位賽車》(Pole Position) 2026 年 Apple IIgs 原生 65816 移植版，完美重現 Namco 於 1982 年奠定賽車遊戲視角模板的經典大型機台名作。玩家須先在富士賽道進行單圈計時排位賽，接著於正式賽程中避開路邊廣告牌與對手賽車全力衝刺！磁片採 800K GS/OS 6.0.2 自開機架構，並支援 CoGS 聯網對戰模式。操作說明：上方向鍵油門、下方向鍵或 Option 煞車、左右鍵轉向、空白鍵或 Open-Apple (Alt) 切換高低速檔位（LO/HI）、'H' 鍵切換道路解析度、Esc 暫停。",
     "developer": "CoGS Project (Original: Namco)",
     "publisher": "CoGS Project",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/pole-position/shot1.png",
+    "screenshot": "/screenshots/pole-position.png",
     "nameCh": "竿位賽車",
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz"
@@ -2839,7 +2839,7 @@ window.games = [
     "descCh": "《瘋狂麥斯 GS》(Mad Max GS) 是 8-Bit Shack 團隊（Dan Henderson 與 Walter Tengler 聯手打造）於 2026 年 11 月釋出的 Apple IIgs 強化重製版街機迷宮遊戲。玩家必須在危機四伏的迷宮關卡中一邊閃避敵人追擊，一邊收集地圖上的所有骨頭過關。本作保留原版所有經典關卡謎題設計，並全面升級為 Super Hi-Res 精美標題與結局插圖、可自訂按鍵配置，以及 Ensoniq DOC 晶片專屬配樂與音效，採 800K ProDOS 自開機設計。",
     "developer": "Dan Henderson & Walter Tengler",
     "publisher": "8-Bit Shack",
-    "screenshot": "https://github.com/8-Bit-Shack/8-Bit-Shack-Free-Games/raw/main/game_mad_max_gs/source/title.png",
+    "screenshot": "/screenshots/game_mad_max_gs.png",
     "nameCh": "瘋狂麥斯 GS",
     "diskSlots": ["s7d1"]
   },
@@ -2855,7 +2855,7 @@ window.games = [
     "descCh": "《奧菲斯：地獄之旅》(Orphée: voyage aux enfers) 是 Brutal Deluxe Software 於 2026 年 11 月為 Apple IIgs 推出的最新力作，改編自 Laurent Benes 於 1985 年在 Loriciels 發行的法國經典圖文冒險名作。主角在暴風雨夜駕車時遭遇雷擊，靈魂墜入地獄面對撒旦的試煉。作者將原版 Z80 引擎徹底重寫為原生 65816 組合語言，完整保留豐富劇情、插圖、影響解謎的語音合成線索與九組存檔槽，並新增巴哈與莫札特古典 MIDI 音樂（支援 Command+M 開關音樂以利聆聽語音提示）。註：本作為法文版本，開機進入 SystemDisk 桌面後開啟磁碟執行 ORPHEE 即可遊玩。",
     "developer": "Brutal Deluxe Software (Original: Laurent Benes / Loriciels)",
     "publisher": "Brutal Deluxe Software",
-    "screenshot": "https://github.com/antoinevignau/source/raw/main/orphee/images/orphee1.jpg",
+    "screenshot": "/screenshots/orphee.jpg",
     "nameCh": "奧菲斯：地獄之旅 (法文)",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2871,7 +2871,7 @@ window.games = [
     "descCh": "《倉庫番 GS》(Sokoban) 是由 Chris Vavruska（《大蜜蜂 GS》作者）於 2025 年 10 月採用 Lucas Scharenbroich 的 Tool160 / GTE 引擎為 Apple IIgs 開發的經典推箱子益智名作，完整收錄 XSokoban 經典關卡集並支援進度與高分寫入磁碟保存。開機進入 SystemDisk 桌面後啟動 SOKOBAN 程式即可遊玩。操作說明：方向鍵或 H/J/K/L 移動推箱、Ctrl+方向鍵快速跑圖、Shift+方向鍵邊跑邊推箱、按 '?' 鍵查看完整指令列表。",
     "developer": "Chris Vavruska",
     "publisher": "Chris Vavruska",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/sokoban/shot1.png",
+    "screenshot": "/screenshots/sokoban.png",
     "nameCh": "倉庫番 GS",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -2886,7 +2886,7 @@ window.games = [
     "descCh": "《危險瑞克》(Rick Dangerous) 是 Jason Andersen (xrick2gs) 於 2019 年將開源引擎 xrick 移植至 Apple IIgs 平台的經典橫向動作冒險遊戲，忠實重現 Core Design 1989 年著名的印第安納瓊斯風格名作。玩家操控頭戴探險帽的冒險家 Rick，從南美洲巨石滾落陷阱逃生，陸續闖蕩埃及古墓、納粹城堡與秘密飛彈基地，善用手中手槍、手杖與炸藥突破重重機關陷阱！採 800K 自開機磁片映像。操作說明：方向鍵或 Z/X/O/K 移動、跳躍與匍匐，空白鍵開火（搭配方向鍵可揮杖、射擊或放置炸藥），'P' 鍵暫停。",
     "developer": "Jason Andersen (Original: Core Design / BigOrno)",
     "publisher": "Jason Andersen",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/rick-dangerous/shot1.png",
+    "screenshot": "/screenshots/xrick2gs.png",
     "nameCh": "危險瑞克",
     "diskSlots": ["s7d1"]
   },
@@ -2901,7 +2901,7 @@ window.games = [
     "descCh": "《GS/OS95 (Win95 桌面系統)》是由 Marc A. Golombeck (8-Bit Shack) 於 2026 年以超過 11 萬行純 65816 組合語言為 Apple IIgs 打造的夢幻級 Windows 95 風格桌面環境（基於 GS/OS 6.0.4），並專為 GS² 核心調校測試！系統具備完整的開始功能表、工作列、檔案總管（Explorer）、資源回收筒、MS-DOS 命令提示字元、小畫家、記事本與 ShrinkIt 解壓工具，更直接內建了經典「接龍 (Solitaire)」、「新接龍 (FreeCell)」、「傷心小棧 (Hearts)」、「連環新接龍」、「立體彈珠台 (Pinball)」、「滑雪 (Ski)」與「踩地雷」等豐富小遊戲！採 32 MB ProDOS 自開機硬碟映像（支援啟動時自動偵測 GitHub 最新版本）。",
     "developer": "Marc A. Golombeck (8-Bit Shack)",
     "publisher": "8-Bit Shack",
-    "screenshot": "https://raw.githubusercontent.com/8-Bit-Shack/gsos95/main/docs/screenshots/startmenu.png",
+    "screenshot": "/screenshots/gsos95.png",
     "nameCh": "GS/OS95 (Win95 桌面系統)",
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz"
@@ -2919,7 +2919,7 @@ window.games = [
     "descCh": "《另一個世界》(Out of This World / Another World) 是法國大師 Éric Chahi 於 1991 年開創電影化動作冒險先河的傳奇鉅作，1992 年由知名開發者 Rebecca 'Burger' Heineman（Interplay）移植至 Apple IIgs。以流暢的動態描繪動畫（Rotoscoping）、無對白敘事與 Ensoniq 震撼音效聞名，玩家將扮演因粒子實驗意外傳送至異星球的科學家 Lester 展開驚險求生。註：因原版 Disk 1 不含 PRODOS 開機檔，已自動於 S7D1 掛載 SystemDisk 開機、S7D2 掛載 Disk 1（/OOTW1）並於 S7D3 掛載 Disk 2（/OOTW2 音效磁碟），三磁碟同時就緒無需換片（點擊標題旁 💽 圖示可一鍵切換為 `s7d1, s5d1, s5d2` 軟碟模式）；進入桌面後雙擊 OUTOFTHISWORLD 執行即可。",
     "developer": "Delphine Software / Rebecca Heineman",
     "publisher": "Interplay Productions",
-    "screenshot": "https://whatisthe2gs.com/files/OutofthisWorld/ScreenGrab_1/ootwshot1.gif",
+    "screenshot": "/screenshots/out_of_this_world.gif",
     "nameCh": "另一個世界",
     "diskSlots": ["s7d1", "s7d2", "s7d3"]
   },
@@ -2937,7 +2937,7 @@ window.games = [
     "descCh": "《不朽者》(The Immortal) 是 Will Harvey（Sandcastle）於 1990 年在 Apple IIgs 平台首發的經典等角視角暗黑動作 RPG 名作，由 Electronic Arts 發行。玩家扮演法師深入機關密布的地下迷宮尋找失蹤導師 Mordamir，必須避開致命陷阱、調配藥水、施放魔法並與獸人及巨魔進行高難度即時劍術決鬥。因原版兩片磁碟卷宗名稱皆為 `/DISK`（撞名），已採單槽 `S5D1` + `.gs2pack` 待命換片設定；提示放入 Play Disk 時按 `F4`（或點標題旁堆疊磁片圖示 / 畫面左上角 `>`）打開 GS² 左抽屜 → **點兩下 `S5 D1`**（第 1 下退片 → 第 2 下開啟待命清單）選入 Disk 2。",
     "developer": "Sandcastle (Will Harvey)",
     "publisher": "Electronic Arts",
-    "screenshot": "https://whatisthe2gs.com/files/ImmortalThe/ScreenGrab_1/immortalshot1.gif",
+    "screenshot": "/screenshots/the_immortal.gif",
     "nameCh": "不朽者",
     "diskSlots": ["s5d1"],
     "floppyOnly": true
@@ -2953,7 +2953,7 @@ window.games = [
     "descCh": "《炸彈超人GS》(Kaboom! v1.02) 是德國頂尖 Demo 團隊 Ninjaforce 為 Apple IIgs 打造的極致免費動作大作，完美致敬經典《炸彈超人》(Bomberman)！支援極為流暢的雙人/單人闖關、豐富道具強化（火力加長、連環爆彈、遙控引爆、踢炸彈等）、創意頭目戰與熱血 Ensoniq 電子配樂，畫面與手感到位度堪稱 IIgs 自製遊戲巔峰。採 3.14 MB ProDOS 自開機映像於 Slot 7 直接啟動。",
     "developer": "Ninjaforce",
     "publisher": "Ninjaforce",
-    "screenshot": "https://whatisthe2gs.com/files/Kaboom/ScreenGrab_1/Kaboom_01.gif",
+    "screenshot": "/screenshots/kaboom_gs.gif",
     "nameCh": "炸彈超人GS",
     "diskSlots": ["s7d1"]
   },
@@ -2970,7 +2970,7 @@ window.games = [
     "descCh": "《彈跳爆破2》(Bouncing Bluster II) 是法國傳奇團隊 Free Tools Association (FTA，代表作《Nucleus》) 於 1990 年推出的炫技級打磚塊動作名作！充分利用 Apple IIgs 硬體掃描線與圖層捲軸技巧呈現媲美街機的 60 fps 順暢畫面，收錄創意關卡、多樣強化膠囊、頭目戰與立體聲 Ensoniq 配樂。註：原版 Disk 1 不含 PRODOS 開機檔，已自動於 S7D1 掛載 SystemDisk、S7D2 掛載 Disk 1（/BB.PROGRAMS）並於 S7D3 掛載 Disk 2（/BB.DATA）無需換片（點擊標題旁 💽 圖示可一鍵切換為 `s7d1, s5d1, s5d2` 軟碟模式）；進入桌面後啟動 B.BLUSTER 即可。",
     "developer": "Free Tools Association (FTA)",
     "publisher": "Free Tools Association (FTA)",
-    "screenshot": "https://whatisthe2gs.com/files/BouncingBlusterII/ScreenGrab_1/bouncin_bluster_2_shot.gif",
+    "screenshot": "/screenshots/bouncing_bluster_ii.gif",
     "nameCh": "彈跳爆破2",
     "diskSlots": ["s7d1", "s7d2", "s7d3"]
   },
@@ -2985,7 +2985,7 @@ window.games = [
     "descCh": "《太空哈利 FTA 試玩版》(Space Harrier FTA Preview) 是法國傳奇團隊 Free Tools Association (FTA) 於 1990 年打造的驚世技術試玩作，成功在無 3D 硬體加速的 Apple IIgs 上重現 SEGA 大型電玩名作的超高速偽 3D 棋盤地面捲動與縮放敵機特效，並配備逼真數位音效！採自訂底層軟碟啟動磁區，直接掛載於 S5D1 3.5 吋軟碟機並以標準 2.8 MHz 時脈運行。",
     "developer": "Free Tools Association (FTA)",
     "publisher": "Free Tools Association (FTA)",
-    "screenshot": "https://whatisthe2gs.com/assets/titles/space-harrier-fta/shot1.png",
+    "screenshot": "/screenshots/space_harrier_fta.png",
     "nameCh": "太空哈利 FTA 試玩版",
     "diskSlots": ["s5d1"],
     "floppyOnly": true
@@ -3004,7 +3004,7 @@ window.games = [
     "descCh": "《保皇騎士》(Defender of the Crown) 是 Cinemaware 於 1989 年在 Apple IIgs 推出的中世紀奇幻戰略動作鉅作，以當時震撼業界的電影級手繪 Super Hi-Res 畫面著稱！玩家將扮演四位撒克遜領主之一，透過馬上長矛比武大賽、夜襲諾曼城堡救出美人、投石機攻城掠地與羅賓漢結盟，奪回英格蘭王冠。因兩片磁碟卷宗名稱皆為 `/DOTC`（撞名），開機僅掛載 Dk1 於 S5D1 並將 Dk2 置於 `.gs2pack` 待命清單；當要求放入 REEL 2 時按 `F4`（或點標題旁堆疊磁片圖示）打開左抽屜 → **點兩下 `S5 D1`**（第 1 下退片 → 第 2 下選 Dk2）即可。",
     "developer": "Cinemaware / Master Designer Software",
     "publisher": "Cinemaware",
-    "screenshot": "https://whatisthe2gs.com/files/DefenderoftheCrown/ScreenGrab_1/defendershot1.gif",
+    "screenshot": "/screenshots/defender_of_the_crown.gif",
     "nameCh": "保皇騎士",
     "diskSlots": ["s5d1"],
     "floppyOnly": true
@@ -3026,7 +3026,7 @@ window.games = [
     "descCh": "《名車大賽2: 對決》(Test Drive II: The Duel) 是 Accolade 於 1989 年推出的經典公路競速代表作！駕駛 Porsche 959 或 Ferrari F40 等夢幻超跑，在懸崖海岸、沙漠與歐洲公路上與對手展開生死極速對決，還得隨時閃避落石與警車追緝。本遊戲採用 **Apple IIgs ROM 01 (`apple2gs`)** 啟動，主片改採可直接單片開機遊玩的 `Test Drive II (LoGo crack).po`（S5D1，不會再跳出要求 `/PLAYDISK` 提示），並同時隨附 4 片擴充光碟於 `.gs2pack`（S5D2: 加州挑戰 California、待命槽: 歐洲挑戰 European / 肌肉車 Muscle Cars / 超跑 Super Cars）。需要切換擴充賽道或車款時，按 `F4`（或點標題旁堆疊磁片圖示）點兩下 `S5 D2` 換片即可！",
     "developer": "Distinctive Software (DSI)",
     "publisher": "Accolade",
-    "screenshot": "https://www.whatisthe2gs.apple2.org.za/files/TestDriveII/ScreenGrab_1/testshot1.gif",
+    "screenshot": "/screenshots/test_drive_ii.gif",
     "nameCh": "名車大賽2: 對決",
     "diskSlots": ["s5d1", "s5d2"],
     "floppyOnly": true,
@@ -3044,7 +3044,7 @@ window.games = [
     "descCh": "《似曾相識：惡夢成真》(Déjà Vu: A Nightmare Comes True) 是 ICOM Simulations 經典 MacVenture 系列首部曲（1988 年由 Mindscape 發行 Apple IIgs 版），也是本館《Deja Vu II》的正宗前作！故事設定於 1941 年芝加哥：失去記憶的你在一間髒亂酒館浴室醒來，樓上竟躺著遭槍殺的屍體，而你成了頭號通緝犯，必須靠純滑鼠點選式多視窗介面抽絲剝繭洗刷冤屈。註：S7D1 掛載 SystemDisk 開機，進入桌面後開啟 Deja Vu 磁碟執行 DEJAVU 即可。",
     "developer": "ICOM Simulations",
     "publisher": "Mindscape",
-    "screenshot": "https://whatisthe2gs.com/files/DejaVu/ScreenGrab_1/dejavushot1.gif",
+    "screenshot": "/screenshots/deja_vu_gs.gif",
     "nameCh": "似曾相識：惡夢成真",
     "diskSlots": ["s7d1", "s7d2"]
   },
@@ -3064,7 +3064,7 @@ window.games = [
     "descCh": "《克萊蘭任務 2088》(Cryllan Mission 2088) 是 Victory Software 於 1989 年為 Apple IIgs 獨家打造的硬派科幻角色扮演大作！融合俯視角行星荒野探索、第一人稱 3D 迷宮冒險、小隊回合制戰術戰鬥與科幻解謎，率領五人太空探險隊前往神祕星球 Cryllan 追查失聯星艦「休士頓號」的真相。已收錄完整 **4 片裝原版 WOZ2** `.gs2pack`（S5D1: Disk 1 System、S5D2: Disk 2 Program、待命: Disk 3 Indoors / Disk 4 Outdoors）。注意：按 `F4` 打開的 GS² 左抽屜只會顯示 `S5 D1` 與 `S5 D2` 兩個實體磁碟機，要看到全部 4 片清單必須**對 `S5 D1` 點第 1 下退片 → 再點第 2 下空的 `S5 D1`**，就會跳出 `Disks in this pack` 完整換片視窗！",
     "developer": "Victory Software",
     "publisher": "Victory Software",
-    "screenshot": "https://whatisthe2gs.com/files/CryllanMission2088/ScreenGrab_1/cryllanshot.gif",
+    "screenshot": "/screenshots/cryllan_mission_2088.gif",
     "nameCh": "克萊蘭任務 2088",
     "diskSlots": ["s5d1", "s5d2"],
     "floppyOnly": true
@@ -3084,7 +3084,7 @@ window.games = [
     "descCh": "《圓桌武士1》(Spirit of Excalibur) 是 Synergistic Software 於 1991 年製作的亞瑟王傳奇戰略 RPG 大作，接續《Camelot》神話之後：亞瑟王逝去、圓桌武士四散，玩家必須指派高文與蘭斯洛特等英雄奔走不列顛各地解決危機、討伐邪惡巫師並抵禦撒克遜軍團入侵！本作為 3 片裝多碟版 `.gs2pack`（Dk1 於 S5D1、Dk2 於 S5D2、Dk3 在待命槽），換片時按 `F4`（或點標題旁堆疊磁片圖示）打開左抽屜 → **點兩下 `S5 D1` 或 `S5 D2`**（第 1 下退片 → 第 2 下選目標磁片）即可！",
     "developer": "Synergistic Software",
     "publisher": "Virgin Mastertronic",
-    "screenshot": "https://whatisthe2gs.com/files/SpiritofExcalibur/ScreenGrab_1/spiritshot1.gif",
+    "screenshot": "/screenshots/spirit_of_excalibur.gif",
     "nameCh": "圓桌武士1",
     "diskSlots": ["s5d1", "s5d2"],
     "floppyOnly": true
@@ -3196,7 +3196,7 @@ window.games = [
     "descCh": "《田徑大賽 GS》(Track & Field GS) 是義大利開發者 Michele Di Paola 繼《魔界村 GS》之後，於 2026 年再度採用 Lucas Scharenbroich 的 `silky-gs` 原生 65816 轉譯架構，將 Konami 1987 年經典紅白機運動競技大作完整移植至 Apple IIgs！收錄全部八大項目：百米短跑、跳遠、110 米跨欄、標槍、飛靶射擊、三級跳、射箭與跳高，支援 1–2 人同樂（Game A/B）與多圖層捲動體育場視角。註：由 `s7d1` SystemDisk 開機進入桌面後，開啟 `/TRACK` 執行 `TRACKGS` 即可（操作：`Z/J/Alt(Command)` 交替連打加速・調整角度、`X/K/Option` 交替加速・跳躍/投擲、方向鍵移動、`Enter` 開始/暫停、`Tab` 切換 1P/2P・模式、`?` 設定）。",
     "developer": "Michele Di Paola (Original: Konami)",
     "publisher": "Michele Di Paola",
-    "screenshot": "https://www.dipaola.me/IIGS/assets/img/shots/track-title.png?v=5040c72f",
+    "screenshot": "/screenshots/track_and_field_gs.png",
     "nameCh": "田徑大賽 GS",
     "diskSlots": ["s7d1", "s7d2"],
     "speed": "14.3mhz"

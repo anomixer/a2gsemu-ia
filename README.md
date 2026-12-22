@@ -18,6 +18,7 @@
 
 - ⚡ **雙核心切換架構 Dual-Kernel (GS² + MAME)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 MAME / GS² 品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速）。核心設定自動以 localStorage 與 URL 參數持久化！
 - 🎯 **211款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
+- 🖼️ **本機遊戲截圖** - 211 款遊戲截圖全部下載並託管於本地 `screenshots/`，點選遊戲立即顯示、不再因外部圖床改址或 404 破圖；可用 `node tools/download-screenshots.js` 批次下載缺少的遠端截圖並改寫 `games.js` 路徑
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
 - 📱 **響應式設計 & 雙側滑動抽屜** - 支援桌面和行動裝置；全新設計的左右側邊欄抽屜佈局，支援滑鼠拖曳調整寬度、桌面小螢幕（寬度 < 1200px）自動收合優化
 - 🔍 **畫面比例切換** - 右上方控制列新增「切到原生模式1x / 切到縮放適應」一鍵切換，支援設定記憶持久化與完美的 RWD 比例縮放
@@ -147,10 +148,11 @@ python -m http.server 8000
 - **模擬** - Pirates!、Balance of Power 等
 
 ### 📊 統計資訊
-- **總計**: 194款遊戲與軟體
+- **總計**: 211款遊戲與軟體
 - **年代**: 1986-2026年
 - **語言**: 單鍵切換的完整中英文雙語介面
 - **描述**: 每款遊戲都有詳細的400字介紹
+- **截圖**: 211款遊戲截圖全部託管於本地 `screenshots/`
 - **代理支援**: 44個完整 URL 已轉換為 `/proxy/url/` 格式，提升載入穩定性
 
 ---
@@ -229,7 +231,11 @@ a2gsemu-ia/
 ├── 💾 硬碟映像與本機縮圖
 │   ├── roms/GSOS601.zip       # 壓縮後的 ProDOS 硬碟映像（載入時解壓）
 │   ├── roms/SystemDisk.2mg    # ProDOS / GS/OS 系統開機磁碟
-│   └── screenshots/           # 本機託管的遊戲縮圖（Double Dragon II、Combat Chess、Monkey Island、Ultima VI、XT/GS、Flashback）
+│   └── screenshots/           # 本機託管全部 211 款遊戲截圖（tools/download-screenshots.js 批次更新）
+│
+├── 🛠️ 開發工具
+│   ├── tools/download-screenshots.js  # 下載遠端截圖到 screenshots/ 並改寫 games.js
+│   └── tools/woz2po.py / debug_*.py / dump_info.py / woz2raw.py  # WOZ 磁碟工具
 │
 ├── ☁️ Cloudflare Pages (根目錄)
 │   ├── functions/proxy/[[path]].js  # Pages Functions 代理服務
@@ -245,7 +251,7 @@ a2gsemu-ia/
 ├── 📚 文檔
 │   ├── README.md              # 專案說明文檔 (中文版)
 │   ├── README_EN.md           # 專案說明文檔 (英文版)
-│   ├── agent.md               # 開發文檔
+│   ├── AGENTS.md              # 開發文檔
 │   └── LICENSE                # MIT 授權條款
 │
 ├── ⚙️ CI/CD
@@ -284,6 +290,9 @@ a2gsemu-ia/
 - **`browserfs.min.js`** - 瀏覽器檔案系統模擬
 - **`loader.js`** - Emularity 模擬器載入器
 - **MAME 核心與 BIOS** - 不自帶於 repo，執行時透過 `/proxy/mame/`、`/proxy/bios/` 代理載入
+
+#### 🛠️ 開發工具
+- **`tools/download-screenshots.js`** - 讀取 `games.js`，把遠端截圖（完整 URL、`/proxy/url/...`、Archive.org 裸檔名）下載到 `screenshots/`，並將成功的欄位改寫為 `/screenshots/<檔名>`；支援 `--dry-run` 預覽與 `--force` 強制重新下載，會自動處理檔名衝突、重試與防盜鏈 Referer
 
 #### 📋 配置檔案
 - **`package.json`** - 專案配置，依賴管理，腳本定義
