@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple IIgs 線上模擬器 v2.3 快速載入版 ⚡</title>
+    <title>Apple IIgs 線上模擬器 v2.5 三核心版 (Triple-Kernel) ⚡</title>
     <style>
         * {
             box-sizing: border-box;
@@ -48,7 +48,7 @@
             font-size: 24px;
             text-shadow: 0 0 15px rgba(76, 175, 80, 0.5);
             margin-bottom: 5px;
-            padding: 0 310px 0 90px;
+            padding: 0 360px 0 90px;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
@@ -57,7 +57,7 @@
         .header .subtitle {
             color: #888;
             font-size: 12px;
-            padding: 0 310px 0 90px;
+            padding: 0 360px 0 90px;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
@@ -158,10 +158,48 @@
             transform: scale(1.1);
         }
 
-        .lang-switch {
+        .gts-link {
             position: absolute;
             top: 15px;
             right: 212px;
+            width: 34px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .gts-link img {
+            width: 30px;
+            height: 30px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gts-link.active img {
+            filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.75));
+            opacity: 1;
+            transform: scale(1.08);
+        }
+
+        .gts-link.inactive img {
+            filter: grayscale(1) contrast(0.7);
+            opacity: 0.35;
+        }
+
+        .gts-link.inactive:hover img {
+            filter: grayscale(0.2) drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
+            opacity: 0.85;
+            transform: scale(1.1);
+        }
+
+        .lang-switch {
+            position: absolute;
+            top: 15px;
+            right: 258px;
         }
 
         .lang-btn {
@@ -667,6 +705,17 @@
             max-height: 100%;
         }
 
+        #gtsFrame {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 5px;
+            background: #000;
+            box-shadow: 0 0 20px rgba(255, 92, 51, 0.3);
+            z-index: 6;
+        }
+
         .info-panel {
             width: 280px;
             min-width: 200px;
@@ -924,7 +973,8 @@
             }
 
             .gs2-link,
-            .mame-link {
+            .mame-link,
+            .gts-link {
                 display: none !important;
             }
             
@@ -1083,6 +1133,10 @@
             title="GS² Kernel" aria-label="GS² Kernel">
             <img src="gs2/gssquared-mark.png" alt="GS²">
         </a>
+        <a href="javascript:void(0)" class="gts-link" id="coreGtsBtn"
+            title="Apple2GTS Kernel" aria-label="Apple2GTS Kernel">
+            <img src="logo/apple2ts.png" alt="Apple2TS">
+        </a>
         <a href="https://github.com/anomixer/a2gsemu-ia" target="_blank" class="github-link" title="View on GitHub">
             <svg width="32" height="32" viewBox="0 0 16 16" fill="currentColor">
                 <path
@@ -1136,12 +1190,7 @@
                         <button class="btn btn-speed" id="speedBtn" title="切換 MAME 運行速度">
                             2.8MHz ▼
                         </button>
-                        <div class="speed-menu" id="speedMenu">
-                            <div class="speed-opt" data-speed="1MHz">1MHz (相容模式)</div>
-                            <div class="speed-opt" data-speed="2.8MHz">2.8MHz (原生標準)</div>
-                            <div class="speed-opt" data-speed="8MHz">8MHz (ZipGS)</div>
-                            <div class="speed-opt" data-speed="16MHz">16MHz (極速加速)</div>
-                        </div>
+                        <div class="speed-menu" id="speedMenu"></div>
                     </div>
                     <button class="btn btn-archive sound-btn" id="archiveBtn" title="">
                         🌐 開啟 IA 網站
@@ -1302,28 +1351,30 @@
             }
 
             // 核心設定初始化（優先順序：URL param > localStorage > 預設 'gs2'）
+            const normalizeCoreValue = (value) => value === 'apple2gts' ? 'gts' : value;
+            const validCores = ['gs2', 'mame', 'gts'];
             let currentCore = 'gs2';
-            const urlCore = initialUrlParams.get('core');
-            if (urlCore === 'mame' || urlCore === 'gs2') {
+            const urlCore = normalizeCoreValue(initialUrlParams.get('core'));
+            if (validCores.includes(urlCore)) {
                 currentCore = urlCore;
                 localStorage.setItem('emulatorCore', urlCore);
             } else {
-                const storedCore = localStorage.getItem('emulatorCore');
-                if (storedCore === 'mame' || storedCore === 'gs2') {
+                const storedCore = normalizeCoreValue(localStorage.getItem('emulatorCore'));
+                if (validCores.includes(storedCore)) {
                     currentCore = storedCore;
                 }
             }
 
-            // 核心切換功能（點擊右上角 MAME / GS² Logo）
+            // 核心切換功能（點擊右上角 GS² / MAME / Apple2GTS Logo）
             function setCore(targetCore) {
+                if (!validCores.includes(targetCore)) return;
                 if (targetCore === currentCore) return;
                 localStorage.setItem('emulatorCore', targetCore);
                 const url = new URL(window.location.href);
                 url.searchParams.set('core', targetCore);
                 url.searchParams.set('lang', currentLanguage);
-                if (targetCore === 'gs2') {
-                    url.searchParams.delete('speed');
-                }
+                // MAME / Apple2GTS each restore their own per-game speed preference.
+                url.searchParams.delete('speed');
                 if (currentGame) {
                     url.searchParams.set('game', currentGame.id);
                 }
@@ -1333,13 +1384,13 @@
             // 完整的 i18n 翻譯對象
             const i18n = {
                 zh: {
-                    title: 'Apple IIgs 線上模擬器 v2.4 雙核心版 ⚡',
+                    title: 'Apple IIgs 線上模擬器 v2.5 三核心版 (Triple-Kernel) ⚡',
                     subtitle: '共 {count} 款精選遊戲與軟體',
                     searchPlaceholder: '🔍 搜尋遊戲...',
-                    welcomeTitle: '歡迎使用 Apple IIgs 雙核心模擬器',
+                    welcomeTitle: '歡迎使用 Apple IIgs 三核心模擬器',
                     welcomeText: '👈 請從左側選擇一款遊戲或軟體開始',
                     welcomeDesc: 'Apple IIgs 是 Apple II 系列的第五代產品<br>於 1986 年發布,擁有 16 位元處理器和彩色圖形能力',
-                    welcomeFeatures: '🎮 Apple IIgs 線上雙核心模擬器<br>• 預設 <strong>GS²</strong> 核心 (輕巧高速 14.3MHz，ProDOS 原生)<br>• 可切換 <strong>MAME</strong> 核心 (經典完整相容、存檔支援)<br>• 🔊 聲音完全正常！',
+                    welcomeFeatures: '🎮 Apple IIgs 線上三核心模擬器<br>• 預設 <strong>GS²</strong> 核心 (輕巧高速 14.3MHz，ProDOS 原生)<br>• 可切換 <strong>MAME</strong> 核心 (經典完整相容、存檔支援)<br>• 新增 <strong>Apple2GTS</strong> 核心 (TypeScript 原生 65816 模擬器，直接呼叫 apple2gts.com)<br>• 🔊 聲音完全正常！',
                     openIA: '🌐 開啟來源網站',
                     mute: '🔇 靜音',
                     unmute: '🔊 有聲',
@@ -1351,6 +1402,9 @@
                     coreGs2SwitchHint: '點擊切換為 GS² 核心',
                     coreMameActiveHint: '目前使用 MAME 核心 (經典完整相容 / 支援存檔)',
                     coreMameSwitchHint: '點擊切換為 MAME 核心',
+                    coreGtsActiveHint: '目前使用 Apple2GTS 核心 (TypeScript 原生 65816 / apple2gts.com)',
+                    coreGtsSwitchHint: '點擊切換為 Apple2GTS 核心',
+                    loadingGts: '🌐 正在啟動 Apple2GTS 核心 (apple2gts.com)...',
                     loadingMame: '載入 MAME 核心中 (~66MB，請稍候)...',
                     loadingCffa2: '載入 CFFA2 硬碟控制器韌體...',
                     downloadingFile: '📥 下載中: {name}...',
@@ -1358,6 +1412,7 @@
                     loadingDeps: '⚡ 啟動模擬器中... ({done}/{total})',
                     gs2CoreLoadFailed: '❌ GS² 核心載入失敗',
                     mameStartFailed: '❌ 啟動 MAME 失敗: {err}',
+                    gtsStartFailed: '❌ 啟動 Apple2GTS 失敗: {err}',
                     sortAZ: '🔤 A→Z',
                     sortZA: '🔡 Z→A',
                     sortOldNew: '📅 舊→新',
@@ -1379,6 +1434,7 @@
                     controls: '⌨️ 一般操作說明',
                     gs2ControlsTitle: '🎮 GS² 模擬器操作',
                     mameControlsTitle: '🎮 MAME 模擬器操作',
+                    gtsControlsTitle: '🎮 Apple2GTS 模擬器操作',
                     mameControls: '🎮 GS² 模擬器操作',
                     about: 'ℹ️ 關於 Apple IIgs',
                     year: '年份',
@@ -1408,6 +1464,15 @@
                         '⌨️ 若按鍵無法輸入遊戲，請按 Scroll Lock 切換遊戲模式',
                         '💾 支援 F7 / Shift+F7 隨時存檔與讀檔',
                         '🔄 遇到問題可按 🔄 或 F3 重置'
+                    ],
+                    // 使用提示 (Apple2GTS)
+                    gtsTipsList: [
+                        '🌐 Apple2GTS 核心由 apple2gts.com 提供，首次載入需下載模擬器與磁碟',
+                        '🖼️ 此核心以嵌入式 iframe 載入，畫面與聲音由 Apple2GTS 原生處理',
+                        '🖱️ 點一下畫面後即可使用鍵盤/滑鼠；按 F1 捕捉滑鼠，Esc 恢復游標',
+                        '💾 多片換片遊戲會開啟 Apple2GTS 磁碟介面，可在該介面切換待命磁片',
+                        '⚡ 上方速度選單可切換 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous（預設依遊戲自動選擇，切換後立即重新載入 iframe）',
+                        '🔄 遇到問題可按 🔄 重新載入核心'
                     ],
                     // 一般控制
                     controlsList: [
@@ -1458,6 +1523,22 @@
                         '<strong>Apple 鍵:</strong> 左/右 Alt = Open / Closed Apple',
                         '<strong>ZipGS 16MHz:</strong> 針對加速遊戲自動啟用 16MHz 高速模式'
                     ],
+                    // Apple2GTS 控制
+                    gtsBasicTitle: '📋 Apple2GTS 操作',
+                    gtsBasicList: [
+                        '點擊畫面讓 iframe 取得鍵盤焦點，按鍵直接送至 Apple IIgs',
+                        '按 <span class="key-combo">F1</span> 捕捉/釋放滑鼠，<span class="key-combo">Esc</span> 恢復游標',
+                        '多片待命磁碟：使用 Apple2GTS 磁碟面板切換',
+                        '頂部速度下拉選單可切換 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous；選擇會記住並即時重載畫面'
+                    ],
+                    gtsMachineTitle: '🖱️ 滑鼠與系統鍵',
+                    gtsMachineDesc: 'Apple2GTS 支援滑鼠捕捉：按 <span class="key-combo">F1</span> 鎖定指標，按 <span class="key-combo">Esc</span> 釋放；左/右 Alt 對應 Open / Closed Apple。',
+                    gtsMachineList: [
+                        '<strong>Apple 鍵:</strong> 左/右 Alt = Open / Closed Apple',
+                        '<strong>磁碟槽位:</strong> 依遊戲設定自動掛載 Slot 5 / Slot 7；可點標題旁 💽 切換 S7/S5 後重新載入',
+                        '<strong>換片:</strong> 使用 Apple2GTS 內建磁碟機圖示開啟待命清單',
+                        '<strong>ROM:</strong> 標有 ROM 01 需求的遊戲會自動傳入 <code>rom=rom01</code>'
+                    ],
                     mameBasicTitle_legacy: '📋 基本控制',
                     mameBasicList_legacy: [
                         '<span class="key-combo">F1</span> 捕捉/釋放滑鼠',
@@ -1497,13 +1578,13 @@
                     gs2DrawerHint: '開啟或關閉 GS² 左側換片抽屜 (等同按 F4；抽屜內對 S5 D1 點第 1 下退片 → 第 2 下選待命磁片)'
                 },
                 en: {
-                    title: 'Apple IIgs Online Emulator v2.4 Dual-Kernel Edition ⚡',
+                    title: 'Apple IIgs Online Emulator v2.5 Triple-Kernel Edition ⚡',
                     subtitle: '{count} Selected Games & Software',
                     searchPlaceholder: '🔍 Search games...',
-                    welcomeTitle: 'Welcome to Apple IIgs Dual-Kernel Emulator',
+                    welcomeTitle: 'Welcome to Apple IIgs Triple-Kernel Emulator',
                     welcomeText: '👈 Please select a game or software from the left to start',
                     welcomeDesc: 'Apple IIgs is the fifth generation of Apple II series<br>Released in 1986 with 16-bit processor and color graphics capability',
-                    welcomeFeatures: '🎮 Apple IIgs Online Dual-Kernel Emulator<br>• Default <strong>GS²</strong> Kernel (Fast & Lightweight 14.3MHz, Native ProDOS)<br>• Switchable <strong>MAME</strong> Kernel (Classic Compatibility & Save States)<br>• 🔊 Sound works perfectly!',
+                    welcomeFeatures: '🎮 Apple IIgs Online Triple-Kernel Emulator<br>• Default <strong>GS²</strong> Kernel (Fast & Lightweight 14.3MHz, Native ProDOS)<br>• Switchable <strong>MAME</strong> Kernel (Classic Compatibility & Save States)<br>• New <strong>Apple2GTS</strong> Kernel (TypeScript native 65816 emulator calling apple2gts.com)<br>• 🔊 Sound works perfectly!',
                     openIA: '🌐 Open Source Site',
                     mute: '🔇 Mute',
                     unmute: '🔊 Sound',
@@ -1515,6 +1596,9 @@
                     coreGs2SwitchHint: 'Click to switch to GS² Kernel',
                     coreMameActiveHint: 'Currently using MAME Kernel (Classic compatibility / Save states)',
                     coreMameSwitchHint: 'Click to switch to MAME Kernel',
+                    coreGtsActiveHint: 'Currently using Apple2GTS Kernel (TypeScript native 65816 / apple2gts.com)',
+                    coreGtsSwitchHint: 'Click to switch to Apple2GTS Kernel',
+                    loadingGts: '🌐 Loading Apple2GTS kernel (apple2gts.com)...',
                     loadingMame: 'Downloading MAME kernel (~66MB, please wait)...',
                     loadingCffa2: 'Loading CFFA2 hard disk controller ROM...',
                     downloadingFile: '📥 Downloading: {name}...',
@@ -1522,6 +1606,7 @@
                     loadingDeps: '⚡ Loading emulator... ({done}/{total})',
                     gs2CoreLoadFailed: '❌ Failed to load GS² kernel',
                     mameStartFailed: '❌ Failed to start MAME: {err}',
+                    gtsStartFailed: '❌ Failed to start Apple2GTS: {err}',
                     sortAZ: '🔤 A→Z',
                     sortZA: '🔡 Z→A',
                     sortOldNew: '📅 Old→New',
@@ -1543,6 +1628,7 @@
                     controls: '⌨️ General Controls',
                     gs2ControlsTitle: '🎮 GS² Emulator Controls',
                     mameControlsTitle: '🎮 MAME Emulator Controls',
+                    gtsControlsTitle: '🎮 Apple2GTS Emulator Controls',
                     mameControls: '🎮 GS² Emulator Controls',
                     about: 'ℹ️ About Apple IIgs',
                     year: 'Year',
@@ -1572,6 +1658,15 @@
                         '⌨️ Press Scroll Lock if keyboard keys are not registering in-game',
                         '💾 Supports F7 / Shift+F7 to save and load state anytime',
                         '🔄 Press 🔄 or F3 to reset if encountering problems'
+                    ],
+                    // Usage Tips (Apple2GTS)
+                    gtsTipsList: [
+                        '🌐 Apple2GTS kernel is served by apple2gts.com; first load downloads the emulator and disks',
+                        '🖼️ This kernel runs in an embedded iframe; video and audio are handled natively by Apple2GTS',
+                        '🖱️ Click the screen to give it keyboard focus; press F1 to capture the mouse and Esc to release it',
+                        '💾 Multi-disk swapper games open Apple2GTS disk controls where you can switch standby disks',
+                        '⚡ Top speed menu switches 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous (per-game default, iframe reloads immediately after switching)',
+                        '🔄 Press 🔄 to reload the kernel if encountering problems'
                     ],
                     // General Controls
                     controlsList: [
@@ -1621,6 +1716,22 @@
                         '<strong>Click Canvas:</strong> Click to capture/lock mouse (Esc to release)',
                         '<strong>Apple Keys:</strong> Left / Right Alt = Open / Closed Apple',
                         '<strong>ZipGS 16MHz:</strong> Automatically enabled 16MHz turbo for accelerated games'
+                    ],
+                    // Apple2GTS Controls
+                    gtsBasicTitle: '📋 Apple2GTS Controls',
+                    gtsBasicList: [
+                        'Click the screen to give the iframe keyboard focus; keys go straight to the Apple IIgs',
+                        'Press <span class="key-combo">F1</span> to capture/release the mouse; <span class="key-combo">Esc</span> restores the cursor',
+                        'Multi-disk standby sets: switch disks from the Apple2GTS drive controls',
+                        'Top speed dropdown switches 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous; selection is remembered and the iframe reloads immediately'
+                    ],
+                    gtsMachineTitle: '🖱️ Mouse & System Keys',
+                    gtsMachineDesc: 'Apple2GTS supports mouse capture: press <span class="key-combo">F1</span> to lock the pointer and <span class="key-combo">Esc</span> to release it; Left/Right Alt map to Open / Closed Apple.',
+                    gtsMachineList: [
+                        '<strong>Apple Keys:</strong> Left / Right Alt = Open / Closed Apple',
+                        '<strong>Disk Slots:</strong> Mounted according to the game settings on Slot 5 / Slot 7; click the 💽 icon next to the title to toggle S7/S5 and reload',
+                        '<strong>Disk Swapping:</strong> Use Apple2GTS built-in drive icons to open the standby disk list',
+                        '<strong>ROM:</strong> Games that require ROM 01 automatically receive <code>rom=rom01</code>'
                     ],
                     mameBasicTitle_legacy: '📋 Basic Controls',
                     mameBasicList_legacy: [
@@ -1773,6 +1884,7 @@
             // 更新資訊面板
             function updateInfoPanel() {
                 const isMame = currentCore === 'mame';
+                const isGts = currentCore === 'gts';
 
                 // 更新遊戲資訊標題
                 const gameInfoTitle = document.querySelector('.info-section:first-child h3');
@@ -1787,7 +1899,8 @@
 
                 const tipsList = document.querySelector('.info-section:nth-child(2) ul');
                 if (tipsList) {
-                    tipsList.innerHTML = (isMame ? t('mameTipsList') : t('tipsList')).map(tip => `<li>${tip}</li>`).join('');
+                    const tips = isMame ? t('mameTipsList') : (isGts ? t('gtsTipsList') : t('tipsList'));
+                    tipsList.innerHTML = tips.map(tip => `<li>${tip}</li>`).join('');
                 }
 
                 // 更新一般控制
@@ -1804,19 +1917,46 @@
                     controlsList2.innerHTML = t('controlsList').slice(6).map(control => `<li>${control}</li>`).join('');
                 }
 
-                // 更新模擬器控制（依核心動態切換 GS² / MAME）
+                // 更新模擬器控制（依核心動態切換 GS² / MAME / Apple2GTS）
+                const coreControls = isMame
+                    ? {
+                        title: t('mameControlsTitle'),
+                        basicTitle: t('mameBasicTitle'),
+                        basicList: t('mameBasicList'),
+                        machineTitle: t('mameMachineTitle'),
+                        machineDesc: t('mameMachineDesc'),
+                        machineList: t('mameMachineList')
+                    }
+                    : (isGts
+                        ? {
+                            title: t('gtsControlsTitle'),
+                            basicTitle: t('gtsBasicTitle'),
+                            basicList: t('gtsBasicList'),
+                            machineTitle: t('gtsMachineTitle'),
+                            machineDesc: t('gtsMachineDesc'),
+                            machineList: t('gtsMachineList')
+                        }
+                        : {
+                            title: t('gs2ControlsTitle'),
+                            basicTitle: t('gs2BasicTitle'),
+                            basicList: t('gs2BasicList'),
+                            machineTitle: t('gs2MachineTitle'),
+                            machineDesc: t('gs2MachineDesc'),
+                            machineList: t('gs2MachineList')
+                        });
+
                 const mameTitle = document.querySelector('.info-section:nth-child(4) h3');
-                if (mameTitle) mameTitle.textContent = isMame ? t('mameControlsTitle') : t('gs2ControlsTitle');
+                if (mameTitle) mameTitle.textContent = coreControls.title;
 
                 // 基本控制
                 const mameSections = document.querySelectorAll('.mame-section');
                 if (mameSections.length >= 1) {
                     const mameBasicTitle = mameSections[0].querySelector('h4');
-                    if (mameBasicTitle) mameBasicTitle.innerHTML = isMame ? t('mameBasicTitle') : t('gs2BasicTitle');
+                    if (mameBasicTitle) mameBasicTitle.innerHTML = coreControls.basicTitle;
 
                     const mameBasicList = mameSections[0].querySelector('ul');
                     if (mameBasicList) {
-                        mameBasicList.innerHTML = (isMame ? t('mameBasicList') : t('gs2BasicList')).map(item => `<li>${item}</li>`).join('');
+                        mameBasicList.innerHTML = coreControls.basicList.map(item => `<li>${item}</li>`).join('');
                     }
                 }
 
@@ -1824,19 +1964,19 @@
                 if (mameSections.length >= 2) {
                     const mameMachineTitle = mameSections[1].querySelector('h4');
                     if (mameMachineTitle) {
-                        mameMachineTitle.innerHTML = isMame ? t('mameMachineTitle') : t('gs2MachineTitle');
+                        mameMachineTitle.innerHTML = coreControls.machineTitle;
                     }
                 }
 
                 const mameMachineDesc = document.querySelector('.mame-section p');
                 if (mameMachineDesc) {
-                    mameMachineDesc.innerHTML = isMame ? t('mameMachineDesc') : t('gs2MachineDesc');
+                    mameMachineDesc.innerHTML = coreControls.machineDesc;
                 }
 
                 if (mameSections.length >= 2) {
                     const mameMachineList = mameSections[1].querySelector('ul');
                     if (mameMachineList) {
-                        mameMachineList.innerHTML = (isMame ? t('mameMachineList') : t('gs2MachineList')).map(item => `<li>${item}</li>`).join('');
+                        mameMachineList.innerHTML = coreControls.machineList.map(item => `<li>${item}</li>`).join('');
                     }
                 }
 
@@ -1948,31 +2088,23 @@
 
             // 更新核心 Logo 切換按鈕樣式（選中彩色，未選中灰色）
             function updateCoreUI() {
-                const gs2Btn = document.getElementById('coreGs2Btn');
-                const mameBtn = document.getElementById('coreMameBtn');
-                if (currentCore === 'mame') {
-                    if (mameBtn) {
-                        mameBtn.classList.remove('inactive');
-                        mameBtn.classList.add('active');
-                        mameBtn.title = t('coreMameActiveHint') || '目前使用 MAME 核心';
-                    }
-                    if (gs2Btn) {
-                        gs2Btn.classList.remove('active');
-                        gs2Btn.classList.add('inactive');
-                        gs2Btn.title = t('coreGs2SwitchHint') || '點擊切換為 GS² 核心';
-                    }
-                } else {
-                    if (gs2Btn) {
-                        gs2Btn.classList.remove('inactive');
-                        gs2Btn.classList.add('active');
-                        gs2Btn.title = t('coreGs2ActiveHint') || '目前使用 GS² 核心';
-                    }
-                    if (mameBtn) {
-                        mameBtn.classList.remove('active');
-                        mameBtn.classList.add('inactive');
-                        mameBtn.title = t('coreMameSwitchHint') || '點擊切換為 MAME 核心';
-                    }
-                }
+                const coreButtons = [
+                    { key: 'gs2', btn: document.getElementById('coreGs2Btn'), activeKey: 'coreGs2ActiveHint', switchKey: 'coreGs2SwitchHint', activeFallback: '目前使用 GS² 核心', switchFallback: '點擊切換為 GS² 核心' },
+                    { key: 'mame', btn: document.getElementById('coreMameBtn'), activeKey: 'coreMameActiveHint', switchKey: 'coreMameSwitchHint', activeFallback: '目前使用 MAME 核心', switchFallback: '點擊切換為 MAME 核心' },
+                    { key: 'gts', btn: document.getElementById('coreGtsBtn'), activeKey: 'coreGtsActiveHint', switchKey: 'coreGtsSwitchHint', activeFallback: '目前使用 Apple2GTS 核心', switchFallback: '點擊切換為 Apple2GTS 核心' }
+                ];
+                coreButtons.forEach(({ key, btn, activeKey, switchKey, activeFallback, switchFallback }) => {
+                    if (!btn) return;
+                    const active = currentCore === key;
+                    btn.classList.toggle('active', active);
+                    btn.classList.toggle('inactive', !active);
+                    btn.title = active ? (t(activeKey) || activeFallback) : (t(switchKey) || switchFallback);
+                });
+
+                // Apple2GTS 的 iframe 會自行縮放，不需要本頁的原生 1x/縮放按鈕
+                const scaleBtnEl = document.getElementById('scaleBtn');
+                if (scaleBtnEl) scaleBtnEl.style.display = currentCore === 'gts' ? 'none' : '';
+
                 updateSpeedDropdown(currentGame);
             }
 
@@ -2022,66 +2154,91 @@
                 }
             }
 
-            const mameSpeedLabels = {
-                zh: {
-                    '1MHz': '1MHz (相容模式)',
-                    '2.8MHz': '2.8MHz (原生標準)',
-                    '8MHz': '8MHz (ZipGS)',
-                    '16MHz': '16MHz (極速加速)'
-                },
-                en: {
-                    '1MHz': '1MHz (Compatibility)',
-                    '2.8MHz': '2.8MHz (Standard)',
-                    '8MHz': '8MHz (ZipGS)',
-                    '16MHz': '16MHz (Turbo Max)'
-                }
-            };
+            const mameSpeedOptions = [
+                { value: '1MHz', zh: '1MHz (相容模式)', en: '1MHz (Compatibility)' },
+                { value: '2.8MHz', zh: '2.8MHz (原生標準)', en: '2.8MHz (Standard)' },
+                { value: '8MHz', zh: '8MHz (ZipGS)', en: '8MHz (ZipGS)' },
+                { value: '16MHz', zh: '16MHz (極速加速)', en: '16MHz (Turbo Max)' }
+            ];
 
-            // 更新速度選單按鈕與下拉選單狀態
-            function updateSpeedDropdown(game) {
+            // Apple2GTS (Apple2TS GS profile) speed ladder: 1.02 / 2.8 / 7.1 / 14.3 MHz + Ludicrous
+            const gtsSpeedOptions = [
+                { value: '1.02mhz', zh: '1.02MHz (相容模式)', en: '1.02MHz (Compatibility)' },
+                { value: '2.8mhz', zh: '2.8MHz (原生標準)', en: '2.8MHz (Native Standard)' },
+                { value: '7.1mhz', zh: '7.1MHz (ZipGS 基本)', en: '7.1MHz (ZipGS Basic)' },
+                { value: '14.3mhz', zh: '14.3MHz (ZipGSX Supra)', en: '14.3MHz (ZipGSX Supra)' },
+                { value: 'ludicrous', zh: 'Ludicrous (極速加速)', en: 'Ludicrous (Turbo Max)' }
+            ];
+
+            function formatSpeedDisplay(speed) {
+                if (speed === 'ludicrous') return 'Ludicrous';
+                return String(speed).replace(/mhz$/i, 'MHz');
+            }
+
+            // 保存目前核心／遊戲的速度到 URL，讓頁面重載或截圖點擊後沿用
+            function applyCoreSpeedParam(url, game, core) {
+                if (!url || !game) return url;
+                url.searchParams.delete('speed');
+                let storageKey = null;
+                let options = null;
+                if (core === 'mame') {
+                    storageKey = 'mame.speed.';
+                    options = mameSpeedOptions;
+                } else if (core === 'gts') {
+                    storageKey = 'gts.speed.';
+                    options = gtsSpeedOptions;
+                }
+                if (!storageKey) return url;
+                const saved = localStorage.getItem(storageKey + game.id);
+                if (saved && options.some(opt => opt.value === saved)) {
+                    url.searchParams.set('speed', saved);
+                }
+                return url;
+            }
+
+            // 更新速度選單按鈕與下拉選單狀態（MAME / Apple2GTS 共用）
+            function updateSpeedDropdown(game, speedOverride = null) {
                 const speedWrapper = document.getElementById('speedDropdownWrapper');
                 const speedBtn = document.getElementById('speedBtn');
-                if (!speedWrapper || !speedBtn) return;
+                const speedMenu = document.getElementById('speedMenu');
+                if (!speedWrapper || !speedBtn || !speedMenu) return;
 
-                if (currentCore === 'mame') {
-                    speedWrapper.style.display = 'inline-flex';
-                } else {
+                if (currentCore !== 'mame' && currentCore !== 'gts') {
                     speedWrapper.style.display = 'none';
                     return;
                 }
+                speedWrapper.style.display = 'inline-flex';
 
-                const currentSpeed = getGameMameSpeed(game || currentGame);
-                speedBtn.innerHTML = `${currentSpeed} ▼`;
-                speedBtn.title = (currentLanguage === 'zh' ? '切換 MAME 運行速度 (目前: ' : 'Switch MAME Speed (Current: ') + currentSpeed + ')';
+                const targetGame = game || currentGame || pendingStartGame;
+                const currentSpeed = speedOverride || (currentCore === 'gts'
+                    ? getGameGtsSpeed(targetGame)
+                    : getGameMameSpeed(targetGame));
+                const displaySpeed = formatSpeedDisplay(currentSpeed);
+                speedBtn.innerHTML = `${displaySpeed} ▼`;
+                const coreName = currentCore === 'gts' ? 'Apple2GTS' : 'MAME';
+                speedBtn.title = (currentLanguage === 'zh' ? `切換 ${coreName} 運行速度 (目前: ` : `Switch ${coreName} Speed (Current: `) + displaySpeed + ')';
 
-                const langMap = mameSpeedLabels[currentLanguage] || mameSpeedLabels.zh;
-                document.querySelectorAll('.speed-opt').forEach(opt => {
-                    const optSpeed = opt.getAttribute('data-speed');
-                    if (langMap[optSpeed]) {
-                        opt.textContent = langMap[optSpeed];
-                    }
-                    if (optSpeed === currentSpeed) {
-                        opt.classList.add('selected');
-                    } else {
-                        opt.classList.remove('selected');
-                    }
-                });
+                const options = currentCore === 'gts' ? gtsSpeedOptions : mameSpeedOptions;
+                const lang = currentLanguage === 'en' ? 'en' : 'zh';
+                speedMenu.innerHTML = options.map(opt =>
+                    `<div class="speed-opt${opt.value === currentSpeed ? ' selected' : ''}" data-speed="${opt.value}">${opt[lang]}</div>`
+                ).join('');
             }
 
-            // 選擇並即時切換 MAME 速度
-            function selectMameSpeed(speed) {
+            // 選擇並即時切換目前核心（MAME / Apple2GTS）的速度
+            function selectCoreSpeed(speed) {
                 const targetGame = currentGame || pendingStartGame;
-                if (targetGame && targetGame.id) {
-                    localStorage.setItem('mame.speed.' + targetGame.id, speed);
-                }
-
                 const speedMenu = document.getElementById('speedMenu');
                 if (speedMenu) speedMenu.classList.remove('show');
 
-                updateSpeedDropdown(targetGame);
-
-                // 即時重新載入並以新速度運行 MAME
                 if (currentCore === 'mame') {
+                    if (!mameSpeedOptions.some(opt => opt.value === speed)) return;
+                    if (targetGame && targetGame.id) {
+                        localStorage.setItem('mame.speed.' + targetGame.id, speed);
+                    }
+                    updateSpeedDropdown(targetGame, speed);
+
+                    // 即時重新載入並以新速度運行 MAME
                     const url = new URL(window.location.href);
                     url.searchParams.set('speed', speed);
                     url.searchParams.set('core', 'mame');
@@ -2090,6 +2247,27 @@
                     }
                     url.searchParams.set('lang', currentLanguage);
                     window.location.href = url.toString();
+                } else if (currentCore === 'gts') {
+                    if (!gtsSpeedOptions.some(opt => opt.value === speed)) return;
+                    if (targetGame && targetGame.id) {
+                        localStorage.setItem('gts.speed.' + targetGame.id, speed);
+                    }
+
+                    const frame = document.getElementById('gtsFrame');
+                    if (targetGame && frame) {
+                        // 已啟動時更新 URL 並只重載 Apple2GTS iframe，保留其他核心狀態
+                        const url = new URL(window.location.href);
+                        url.searchParams.set('game', targetGame.id);
+                        url.searchParams.set('core', 'gts');
+                        url.searchParams.set('lang', currentLanguage);
+                        url.searchParams.set('speed', speed);
+                        window.history.replaceState({}, '', url.toString());
+                        updateSpeedDropdown(targetGame, speed);
+                        reloadGtsFrame();
+                    } else {
+                        // 尚未開始遊戲：只記住選擇，等點截圖啟動時再帶入 URL
+                        updateSpeedDropdown(targetGame, speed);
+                    }
                 }
             }
 
@@ -2108,7 +2286,7 @@
                     langToggle.title = t('langSwitch');
                 }
 
-                // 綁定核心切換事件（點擊右上角 MAME / GS² Logo）
+                // 綁定核心切換事件（點擊右上角 GS² / MAME / Apple2GTS Logo）
                 const gs2Btn = document.getElementById('coreGs2Btn');
                 if (gs2Btn) {
                     gs2Btn.addEventListener('click', (e) => {
@@ -2123,8 +2301,15 @@
                         setCore('mame');
                     });
                 }
+                const gtsBtn = document.getElementById('coreGtsBtn');
+                if (gtsBtn) {
+                    gtsBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        setCore('gts');
+                    });
+                }
 
-                // 綁定 MAME 速度切換下拉選單事件
+                // 綁定 MAME / Apple2GTS 速度切換下拉選單事件（選項由 updateSpeedDropdown 動態產生）
                 const speedBtn = document.getElementById('speedBtn');
                 const speedMenu = document.getElementById('speedMenu');
                 const speedDropdownWrapper = document.getElementById('speedDropdownWrapper');
@@ -2133,12 +2318,11 @@
                         e.stopPropagation();
                         speedMenu.classList.toggle('show');
                     });
-                    document.querySelectorAll('.speed-opt').forEach(opt => {
-                        opt.addEventListener('click', (e) => {
-                            e.stopPropagation();
-                            const chosenSpeed = opt.getAttribute('data-speed');
-                            selectMameSpeed(chosenSpeed);
-                        });
+                    speedMenu.addEventListener('click', (e) => {
+                        const opt = e.target.closest('.speed-opt');
+                        if (!opt) return;
+                        e.stopPropagation();
+                        selectCoreSpeed(opt.getAttribute('data-speed'));
                     });
                     document.addEventListener('click', (e) => {
                         if (speedDropdownWrapper && !speedDropdownWrapper.contains(e.target)) {
@@ -2156,6 +2340,9 @@
             let isResizing = false;
             let currentZoom = 1.0;
             const SERVER_URL = window.location.origin;
+            // apple2gts.com is HTTPS; browsers block mixed-content http://localhost disk
+            // fetches from the iframe, so local http development uses the deployed HTTPS proxy.
+            const GTS_DISK_BASE = window.location.protocol === 'http:' ? 'https://a2gsemu-ia.pages.dev' : SERVER_URL;
 
             const gameList = document.getElementById('gameList');
             const searchBox = document.getElementById('searchBox');
@@ -2219,12 +2406,17 @@
                 muteBtn.onclick = () => {
                     uiMuted = !uiMuted;
                     updateMuteButton();
+                    if (currentCore === 'gts') {
+                        // Apple2GTS 的 iframe 屬不同來源，需以 sound=off 重新載入來切換靜音
+                        reloadGtsFrame();
+                        return;
+                    }
                     const ctx = getGs2AudioContext();
                     if (ctx) {
                         if (uiMuted) ctx.suspend();
                         else ctx.resume();
                     }
-                    if (currentCore !== 'mame') {
+                    if (currentCore === 'gs2') {
                         const canvas = document.getElementById('canvas');
                         if (canvas && canvas.focus) canvas.focus();
                     }
@@ -2245,13 +2437,13 @@
                             canvas.style.height = '';
                         }
                         window.dispatchEvent(new Event('resize'));
-                        if (currentCore !== 'mame' && canvas.focus) canvas.focus();
+                        if (currentCore === 'gs2' && canvas.focus) canvas.focus();
                     }
                 };
             }
 
             function triggerGs2Drawer() {
-                if (currentCore === 'mame') return;
+                if (currentCore !== 'gs2') return;
                 const canvas = document.getElementById('canvas');
                 if (!canvas) return;
                 if (document.pointerLockElement === canvas && document.exitPointerLock) {
@@ -2483,12 +2675,7 @@
                     url.searchParams.set('game', pendingStartGame.id);
                     url.searchParams.set('lang', currentLanguage);
                     if (currentCore) url.searchParams.set('core', currentCore);
-                    const savedSpeed = localStorage.getItem('mame.speed.' + pendingStartGame.id);
-                    if (savedSpeed) {
-                        url.searchParams.set('speed', savedSpeed);
-                    } else {
-                        url.searchParams.delete('speed');
-                    }
+                    applyCoreSpeedParam(url, pendingStartGame, currentCore);
                     window.location.href = url.toString(); // 同頁重載，確保乾淨環境
                 });
             }
@@ -2590,7 +2777,7 @@
                 const showSlotIcon = gameCanUseSlot7(currentGame);
                 const slot7 = gameUsesSlot7(currentGame);
                 let icon = '';
-                if (isPackGame && currentCore !== 'mame') {
+                if (isPackGame && currentCore === 'gs2') {
                     const stackedDisksSvg =
                         `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">` +
                         `<rect x="6" y="2" width="14" height="14" rx="2" fill="#3a6ea5" stroke="#90caf9" stroke-width="1.2"/>` +
@@ -3020,6 +3207,9 @@
                 if (!game) return;
                 if (currentCore === 'mame') {
                     return startMameEmulator(game, canvas);
+                }
+                if (currentCore === 'gts') {
+                    return startGtsEmulator(game, canvas);
                 }
                 return startGs2Emulator(game, canvas);
             }
@@ -3514,6 +3704,225 @@
                 currentGame = game;
             }
 
+            // ===== Apple2GTS (apple2gts.com) 核心啟動 =====
+
+            // Apple2GTS URL 的磁碟槽位：S7D1/S7D2 -> drive 0/1，S5D1/S5D2 -> drive 4/5，S6D1/S6D2 -> drive 2/3。
+            // GS² 的 s7d3..s7d8 沒有對應的 Apple2GTS 磁碟機；3 片遊戲改用 S7D1 + S5D1 + S5D2 三台實體磁碟機。
+            function planGtsDiskBays(game) {
+                const bayOrder = ['s7d1', 's7d2', 's5d1', 's5d2', 's6d1', 's6d2'];
+                const bays = {};
+                bayOrder.forEach(bay => { bays[bay] = []; });
+
+                const slots = Array.isArray(game.diskSlots) ? game.diskSlots : [];
+                const fields = ['file', 'file2', 'file3'];
+                const hasHighS7 = fields.some((field, idx) => game[field] && /^s7d[3-8]$/i.test(slots[idx] || ''));
+                let lastBay = null;
+                const add = (bay, rawPath) => {
+                    if (!bay || !rawPath || !bays[bay]) return;
+                    bays[bay].push(rawPath);
+                    lastBay = bay;
+                };
+
+                fields.forEach((field, idx) => {
+                    const rawPath = game[field];
+                    if (!rawPath) return;
+                    const spec = String(slots[idx] || (idx === 0 ? 's5d1' : (idx === 1 ? 's5d2' : 's7d1'))).toLowerCase();
+                    let bay = null;
+                    if (hasHighS7 && /^s7d[2-8]$/.test(spec)) {
+                        // S7 has only two drives in Apple2GTS: keep SystemDisk on S7D1,
+                        // move game disks onto the two S5 3.5" drives.
+                        if (spec === 's7d2') bay = 's5d1';
+                        else if (spec === 's7d3') bay = 's5d2';
+                    } else if (/^s(?:5|6|7)d[12]$/.test(spec)) {
+                        bay = spec;
+                    }
+                    add(bay, rawPath);
+                });
+                if (game.hard1) add('s7d1', game.hard1);
+                if (game.hard2) add('s7d2', game.hard2);
+
+                // Apple2GTS drive params accept a swapper playlist as {url1,url2,...}.
+                // Attach standby disks to the last mounted drive (D2 when a data disk exists).
+                if (Array.isArray(game.standbyFiles)) {
+                    const standby = game.standbyFiles.filter(Boolean);
+                    if (standby.length) {
+                        const targetBay = lastBay || 's5d1';
+                        bays[targetBay].push(...standby);
+                    }
+                }
+                const hasStandby = Boolean((Array.isArray(game.standbyFiles) && game.standbyFiles.length > 0) || game.useGs2Pack);
+                return { bayOrder, bays, hasStandby };
+            }
+
+            function getGtsDefaultSpeed(game) {
+                if (game && game.speed === 'ludicrous') return 'ludicrous';
+                if (game && (game.speed === '14.3mhz' || game.speed === '16mhz')) return '14.3mhz';
+                return '2.8mhz';
+            }
+
+            // Apple2GTS speed priority: URL param (current game) -> per-game localStorage -> game default
+            function getGameGtsSpeed(game) {
+                const validSpeeds = gtsSpeedOptions.map(opt => opt.value);
+                const targetGame = game || currentGame || pendingStartGame;
+                const urlParams = new URLSearchParams(window.location.search);
+                const urlGame = urlParams.get('game');
+                const urlSpeedRaw = urlParams.get('speed');
+                const urlSpeed = urlSpeedRaw ? urlSpeedRaw.toLowerCase() : '';
+                if (urlSpeed && validSpeeds.includes(urlSpeed) && (!urlGame || !targetGame || urlGame === targetGame.id)) {
+                    return urlSpeed;
+                }
+                if (targetGame && targetGame.id) {
+                    const saved = localStorage.getItem('gts.speed.' + targetGame.id);
+                    if (saved && validSpeeds.includes(saved)) {
+                        return saved;
+                    }
+                }
+                return getGtsDefaultSpeed(targetGame);
+            }
+
+            function getGtsSpeedParam(game) {
+                return getGameGtsSpeed(game);
+            }
+
+            async function buildGtsDiskUrl(game, rawPath) {
+                if (!rawPath) return null;
+                const { path } = parseDiskPath(rawPath);
+                if (!path) return null;
+                if (path.startsWith('/')) {
+                    const localArchiveMatch = /^(.*\.(?:zip|7z|gz))\/(.+)$/i.exec(path);
+                    if (localArchiveMatch) {
+                        // Apple2GTS archive member syntax: <archive url>::<member name>
+                        return `${GTS_DISK_BASE}${localArchiveMatch[1]}::${decodeURIComponent(localArchiveMatch[2])}`;
+                    }
+                    return `${GTS_DISK_BASE}${path}`;
+                }
+                const resolvedPath = await resolveLatestDiskPath(path);
+                const fileUrl = buildFileUrl(game.id, resolvedPath);
+                return fileUrl.startsWith(SERVER_URL) ? `${GTS_DISK_BASE}${fileUrl.slice(SERVER_URL.length)}` : fileUrl;
+            }
+
+            async function buildGtsUrlForGame(game) {
+                const { bayOrder, bays, hasStandby } = planGtsDiskBays(game);
+                const params = new URLSearchParams();
+                params.set('machine', 'iigs');
+                params.set('boot', '1');
+                params.set('speed', getGtsSpeedParam(game));
+                if (game.platform === 'apple2gs' || game.platform === 'apple2gs_rom1') {
+                    params.set('rom', 'rom01');
+                } else if (game.platform === 'apple2gs_rom3') {
+                    params.set('rom', 'rom03');
+                }
+                params.set('monitormode', 'rgb');
+                if (!hasStandby) {
+                    // Embed mode shows only the Apple2GTS canvas; swapper games keep
+                    // the normal UI so their drive icons/standby list remain reachable.
+                    params.set('appmode', 'embed');
+                }
+                if (uiMuted) params.set('sound', 'off');
+
+                let mountedBayCount = 0;
+                for (const bay of bayOrder) {
+                    const rawPaths = bays[bay];
+                    if (!rawPaths.length) continue;
+                    const urls = [];
+                    for (const rawPath of rawPaths) {
+                        const diskUrl = await buildGtsDiskUrl(game, rawPath);
+                        if (diskUrl) urls.push(diskUrl);
+                    }
+                    if (!urls.length) continue;
+                    params.set(bay, urls.length === 1 ? urls[0] : `{${urls.join(',')}}`);
+                    mountedBayCount++;
+                }
+                if (!mountedBayCount) throw new Error('找不到可掛載的遊戲磁碟檔');
+
+                const launchUrl = new URL('https://apple2gts.com/');
+                launchUrl.search = params.toString();
+                return launchUrl.toString();
+            }
+
+            async function reloadGtsFrame() {
+                if (currentCore !== 'gts' || !currentGame) return;
+                const frame = document.getElementById('gtsFrame');
+                if (!frame) return;
+                try {
+                    showLoadStatus(t('loadingGts') || '🌐 Loading Apple2GTS...');
+                    const launchUrl = await buildGtsUrlForGame(currentGame);
+                    frame.addEventListener('load', () => {
+                        const tip = document.getElementById('loadingTip');
+                        if (tip) tip.classList.add('hidden');
+                        try { frame.focus(); } catch (e) { }
+                    }, { once: true });
+                    frame.src = launchUrl;
+                } catch (err) {
+                    console.error('Apple2GTS 重新載入失敗:', err);
+                }
+            }
+
+            async function startGtsEmulator(game, canvas) {
+                if (!game) return;
+
+                console.log(`\n======== 啟動 Apple2GTS 模擬器: ${game.name} ========`);
+
+                resetEmulatorState('start');
+
+                document.querySelectorAll('.game-item.playing').forEach(el => el.classList.remove('playing'));
+                const itemEl = document.querySelector(`.game-item[data-id="${game.id}"]`);
+                if (itemEl) itemEl.classList.add('playing');
+
+                try {
+                    showLoadStatus(t('loadingGts') || '🌐 Loading Apple2GTS (apple2gts.com)...');
+                    hideScreenshot();
+
+                    const launchUrl = await buildGtsUrlForGame(game);
+                    console.log('🚀 Apple2GTS URL:', launchUrl);
+
+                    if (canvas) canvas.style.display = 'none';
+                    const wrapper = document.querySelector('.iframe-wrapper');
+                    if (!wrapper) throw new Error('找不到模擬器畫面容器');
+
+                    const oldFrame = document.getElementById('gtsFrame');
+                    if (oldFrame) oldFrame.remove();
+
+                    const frame = document.createElement('iframe');
+                    frame.id = 'gtsFrame';
+                    frame.title = `${game.name} - Apple2GTS`;
+                    frame.setAttribute('allow', 'autoplay; fullscreen; clipboard-write; clipboard-read');
+                    // COEP (require-corp) on this page would otherwise reject a cross-origin iframe.
+                    frame.setAttribute('credentialless', '');
+                    frame.tabIndex = 0;
+                    wrapper.appendChild(frame);
+
+                    let loadTipCleared = false;
+                    const finishLoad = () => {
+                        if (loadTipCleared) return;
+                        loadTipCleared = true;
+                        const tip = document.getElementById('loadingTip');
+                        if (tip) tip.classList.add('hidden');
+                        try { frame.focus(); } catch (e) { }
+                    };
+                    frame.addEventListener('load', finishLoad);
+                    setTimeout(finishLoad, 15000);
+                    frame.src = launchUrl;
+
+                    currentEmulator = { game, core: 'gts', frame };
+                    currentGame = game;
+                    renderGameTitle();
+                    updateSpeedDropdown(game);
+                    const scaleBtnEl = document.getElementById('scaleBtn');
+                    if (scaleBtnEl) scaleBtnEl.style.display = 'none';
+                    console.log('========\n');
+                } catch (err) {
+                    console.error('Apple2GTS 啟動失敗:', err);
+                    gameTitleBar.textContent = `${game.name} - ${currentLanguage === 'zh' ? '啟動失敗' : 'Launch Failed'}`;
+                    hideScreenshot();
+                    alert((t('gtsStartFailed') || '❌ Failed to start Apple2GTS: {err}').replace('{err}', err.message));
+                }
+
+                pendingStartGame = null;
+                pendingStartCanvas = null;
+                currentGame = game;
+            }
+
             async function loadGame(game, itemElement) {
                 console.log(`\n======== 載入: ${game.name} ========`);
 
@@ -3524,12 +3933,7 @@
                     url.searchParams.set('game', game.id);
                     url.searchParams.set('lang', currentLanguage);
                     if (currentCore) url.searchParams.set('core', currentCore);
-                    const savedSpeed = localStorage.getItem('mame.speed.' + game.id);
-                    if (savedSpeed) {
-                        url.searchParams.set('speed', savedSpeed);
-                    } else {
-                        url.searchParams.delete('speed');
-                    }
+                    applyCoreSpeedParam(url, game, currentCore);
                     window.location.href = url.toString();
                     return;
                 }
@@ -3804,6 +4208,18 @@
                         // 移除綠框
                         canvas.style.border = 'none';
                     }
+
+                    // Apple2GTS iframe 全螢幕
+                    const frame = document.querySelector('#gtsFrame');
+                    if (frame) {
+                        frame.style.position = 'fixed';
+                        frame.style.top = '0';
+                        frame.style.left = '0';
+                        frame.style.width = '100vw';
+                        frame.style.height = '100vh';
+                        frame.style.zIndex = '9999';
+                        frame.style.borderRadius = '0';
+                    }
                 } else {
                     // 退出全螢幕：恢復正常顯示
                     if (header) header.style.display = '';
@@ -3824,6 +4240,18 @@
                         canvas.style.transform = '';
                         canvas.style.zIndex = '';
                         canvas.style.border = '';
+                    }
+
+                    // 恢復 Apple2GTS iframe 正常樣式
+                    const frame = document.querySelector('#gtsFrame');
+                    if (frame) {
+                        frame.style.position = '';
+                        frame.style.top = '';
+                        frame.style.left = '';
+                        frame.style.width = '';
+                        frame.style.height = '';
+                        frame.style.zIndex = '';
+                        frame.style.borderRadius = '';
                     }
                 }
 
@@ -4104,11 +4532,20 @@
                         searchBox.blur();
                     }
 
-                    const canvas = document.getElementById('canvas');
-                    if (canvas && currentEmulator) {
-                        setTimeout(() => {
-                            canvas.focus();
-                        }, 10);
+                    if (currentCore === 'gts') {
+                        const frame = document.getElementById('gtsFrame');
+                        if (frame && currentEmulator) {
+                            setTimeout(() => {
+                                frame.focus();
+                            }, 10);
+                        }
+                    } else {
+                        const canvas = document.getElementById('canvas');
+                        if (canvas && currentEmulator) {
+                            setTimeout(() => {
+                                canvas.focus();
+                            }, 10);
+                        }
                     }
                 }
             });

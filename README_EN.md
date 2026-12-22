@@ -1,4 +1,4 @@
-# <img src="favicon.ico" alt="Apple" height="24" style="vertical-align: middle; margin-right: 8px;"> Apple IIgs Online Emulator v2.4 Dual-Kernel Edition ⚡
+# <img src="favicon.ico" alt="Apple" height="24" style="vertical-align: middle; margin-right: 8px;"> Apple IIgs Online Emulator v2.5 Triple-Kernel Edition ⚡
 
 🎮 **Experience classic Apple IIgs games and software in your browser!**
 
@@ -16,7 +16,7 @@
 
 ## ✨ Key Features
 
-- ⚡ **Dual-Kernel Architecture (GS² + MAME)** - Powered by default by the lightweight and blazingly fast **GS² (GSSquared)** kernel; includes intuitive top-right MAME / GS² logo switchers (active kernel in color with glow, inactive in grayscale) to switch to the classic and fully featured **MAME** kernel (with TAB config menu, F7 save/load states, and ZipGS 16MHz acceleration). Kernel preference is saved automatically via localStorage and URL parameters!
+- ⚡ **Triple-Kernel Architecture (GS² + MAME + Apple2GTS)** - Powered by default by the lightweight and blazingly fast **GS² (GSSquared)** kernel; includes intuitive top-right GS² / MAME / Apple2GTS logo switchers (active kernel in color with glow, inactive in grayscale) to switch to the classic and fully featured **MAME** kernel (with TAB config menu, F7 save/load states, and ZipGS 16MHz acceleration) or directly to the **Apple2GTS** kernel (the TypeScript native 65816 emulator at `apple2gts.com`, with live 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous speed switching, ROM 01/03, Slot 5/7 disks and multi-disk swap lists). Kernel preference is saved automatically via localStorage and URL parameters!
 - 🎯 **211 Selected Games** - Including classic RPGs, action, puzzle games (*Out of This World*, *The Immortal*, *Kaboom!*, *Bouncing Bluster II*, *Space Harrier FTA*, *Defender of the Crown*, *Test Drive II*, *Déjà Vu*, *Cryllan Mission 2088*, *Spirit of Excalibur*), and modern community homebrews/ports such as *Grand Theft Apple (2026)*, *Conquer GS (2026)*, *TileTown (2026)*, *Ghosts'n Goblins GS (2026)*, *Track & Field GS (2026)*, *Flashback (2026)*, *Double Dragon II (2026 Demo)*, *Combat Chess (2026)*, *The Secret of Monkey Island (2026 Remix)*, *Ultima VI (2026 Remix)*, *XT/GS (2026 PC XT Emulator)*, *Maniac Mansion / Zak McKracken (SCUMM v2)*, and *GS/OS95*
 - 🖼️ **Local Game Screenshots** - All 211 screenshots are downloaded and hosted locally under `screenshots/`, so they appear immediately and no longer break when external image hosts move files or return 404s; refresh with `node tools/download-screenshots.js`
 - 🔊 **Full Audio Support** - Complete sound output via proxy backend (Cloudflare Pages / local server.js)
@@ -28,7 +28,7 @@
 - 📦 **Multi-Format Support** - Supports .woz, .2mg, .po, .dsk and other disk formats
 - 🌐 **Multiple Data Sources** - Supports Archive.org, custom URLs, ZIP files
 - ⚡ **Fast Loading** - 24-hour file caching for improved loading speed
-- 📄 **Multiple Runtime Versions** - Dual-Kernel accelerated, MAME standalone, and zero-backend simple versions
+- 📄 **Multiple Runtime Versions** - Triple-Kernel accelerated, MAME standalone, and zero-backend simple versions
 
 ---
 
@@ -36,9 +36,9 @@
 
 ### Kernel Selection & Running Versions
 
-This project features a fully integrated **Dual-Kernel architecture**, giving users the best of both worlds:
+This project features a fully integrated **Triple-Kernel architecture**, giving users the best of speed, compatibility and the new TypeScript core:
 
-#### ⚡ Dual-Kernel Edition (`main` branch / GS² default + MAME switchable / Highly Recommended)
+#### ⚡ Triple-Kernel Edition (`main` branch / GS² default + MAME + Apple2GTS switchable / Highly Recommended)
 - 🚀 **Default GS² Kernel**:
   - Extremely compact: ~5MB wasm + ~3MB data, loads in seconds with minimal memory usage.
   - **Automatic 14.3MHz & Ludicrous Acceleration**: Automatically launches *XT/GS* in GS² **Ludicrous** mode (auto-calibrated `N × 14.3MHz` above 14MHz / MAME 16MHz), and boots high-demand titles (e.g. GS/OS95, Grand Theft Apple, Pole Position, Ghosts'n Goblins GS, Galaga GS, Wolfenstein 3D, DOOM IIgs, SilkyGS, The Secret of Monkey Island Remix, Ultima VI Remix, Alter Ego, Space Ace series, Dragon's Lair series) at 14.3MHz for smooth gameplay.
@@ -46,12 +46,19 @@ This project features a fully integrated **Dual-Kernel architecture**, giving us
   - **Multi-Disk Standby & Hot-Swapping (`.gs2pack`)**: Multi-disk swapper titles (*Test Drive II* 5-disk, *Cryllan Mission 2088* 4-disk, *Spirit of Excalibur* 3-disk, *Defender of the Crown* 2-disk, *The Immortal* 2-disk) are dynamically packaged into a POSIX ustar `.gs2pack` bundle in the browser with all disks under `disks/`. Press **F4** (or click the stacked-disks icon next to the title) and click a drive (e.g., `S5 D1`) twice to pop up *Disks in this pack* (backed by GS² `v1.1.2111` with fixed Slot 5 runtime 3.5" disk-switched detection).
   - **Direct WOZ / 2MG / PO Support**: Direct browser virtual filesystem mounting.
 - 🕹️ **Switchable MAME Kernel**:
-  - Switch anytime by clicking the MAME / GS² logo in the top right or by appending `?core=mame`.
+  - Switch anytime by clicking the GS² / MAME / Apple2GTS logo in the top right or by appending `?core=mame`.
   - **CFFA2 Slot 7 Hard Drive & 8MB RAM**: Upgrades MAME to 8MB memory and integrates the CFFA2 controller for accelerated hard disk booting and 💽 S7/S5 slot toggling.
   - **Save States**: Full support for F7 (Load State) / Shift + F7 (Save State).
   - **MAME In-Game Menu**: Press TAB anytime to adjust key mappings and machine settings.
   - **ZipGS 16MHz Turbo & Speed Switcher**: Automatically configures ZipGS 16MHz for high-demand games, with an on-the-fly speed selector dropdown (1MHz / 2.8MHz / 8MHz / 16MHz).
   - **Clean On-Demand Loading**: MAME's loader and BrowserFS are only loaded when MAME is selected, keeping the default GS² experience ultra-light and fast.
+- 🌐 **Switchable Apple2GTS Kernel**:
+  - Click the Apple2GTS logo in the top right or use `?core=gts` (alias `?core=apple2gts`) to switch.
+  - Calls `https://apple2gts.com/` directly in a cross-origin iframe, passing `machine=iigs&boot=1`, disk bays (`s7d1` / `s7d2` / `s5d1` / `s5d2`), speed, ROM and display parameters automatically.
+  - **Automatic Speed & ROM Mapping**: fast titles launch at 14.3MHz (*XT/GS* uses Ludicrous) while normal titles use 2.8MHz; ROM 01 titles (e.g. *Test Drive II*) receive `rom=rom01`.
+  - **Live Speed Switcher**: the top control bar exposes the same speed dropdown as MAME, switching `1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous`. Choices are remembered per game in `localStorage` (`gts.speed.<gameId>`) and the Apple2GTS iframe reloads immediately.
+  - **Disk Bays & Swapping**: regular games use compact `appmode=embed` to show only the screen; multi-disk swapper games keep the Apple2GTS disk interface so standby disks remain selectable. GS²'s `s7d3` three-disk layout is remapped onto the three physical drives S7D1 + S5D1 + S5D2.
+  - **Connectivity Notes**: this page is COOP/COEP cross-origin isolated (required by GS² pthreads), so the embedded iframe uses the `credentialless` attribute (best supported in Chromium). When developing on `http://localhost`, disks are loaded through the deployed HTTPS proxy to avoid mixed-content blocking.
 
 #### 🔊 Legacy Standalone MAME (`mame0239` branch)
 Historical single-core MAME branch.
@@ -246,7 +253,8 @@ a2gsemu-ia/
 │   ├── favicon.ico            # Website icon
 │   └── logo/                  # Logo resources
 │       ├── iigs-40th.png      # 40th anniversary logo
-│       └── emularity_color_small.png
+│       ├── emularity_color_small.png
+│       └── apple2ts.png       # Apple2TS running-person kernel mark
 │
 ├── 📚 Documentation
 │   ├── README.md              # Project documentation (Chinese)

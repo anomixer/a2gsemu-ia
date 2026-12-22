@@ -1,4 +1,4 @@
-# <img src="favicon.ico" alt="Apple" height="24" style="vertical-align: middle; margin-right: 8px;"> Apple IIgs 線上模擬器 v2.4 雙核心版 (Dual-Kernel) ⚡
+# <img src="favicon.ico" alt="Apple" height="24" style="vertical-align: middle; margin-right: 8px;"> Apple IIgs 線上模擬器 v2.5 三核心版 (Triple-Kernel) ⚡
 
 🎮 **在瀏覽器中體驗經典的 Apple IIgs 遊戲與軟體！**
 
@@ -16,7 +16,7 @@
 
 ## ✨ 特色功能
 
-- ⚡ **雙核心切換架構 Dual-Kernel (GS² + MAME)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 MAME / GS² 品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速）。核心設定自動以 localStorage 與 URL 參數持久化！
+- ⚡ **三核心切換架構 Triple-Kernel (GS² + MAME + Apple2GTS)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 GS² / MAME / Apple2GTS 三個品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速），或直接呼叫 **Apple2GTS** 核心（`apple2gts.com` 的 TypeScript 原生 65816 模擬器，支援 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous 即時速度切換、ROM 01/03、Slot 5/7 磁碟與多片換片清單）。核心設定自動以 localStorage 與 URL 參數持久化！
 - 🎯 **211款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》等
 - 🖼️ **本機遊戲截圖** - 211 款遊戲截圖全部下載並託管於本地 `screenshots/`，點選遊戲立即顯示、不再因外部圖床改址或 404 破圖；可用 `node tools/download-screenshots.js` 批次下載缺少的遠端截圖並改寫 `games.js` 路徑
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
@@ -28,7 +28,7 @@
 - 📦 **多格式支援** - 支援 .woz、.2mg、.po、.dsk 等磁片格式
 - 🌐 **多重資料源** - 支援 Archive.org、自訂 URL、ZIP 檔案
 - ⚡ **快速載入** - 24小時檔案快取，提升載入速度
-- 📄 **多種運行版本** - 雙核心 (Dual-Kernel) 加速版、MAME 完整版與零後端簡易版
+- 📄 **多種運行版本** - 三核心 (Triple-Kernel) 加速版、MAME 完整版與零後端簡易版
 
 ---
 
@@ -36,9 +36,9 @@
 
 ### 核心選擇與運行版本
 
-本專案現已全面整合 **雙核心 (Dual-Kernel) 架構**，讓使用者兼得極致速度與經典功能：
+本專案現已全面整合 **三核心 (Triple-Kernel) 架構**，讓使用者兼得極致速度、經典功能與 TypeScript 新核心：
 
-#### ⚡ 雙核心版 (`main` 分支 / GS² 預設 + MAME 可切換 / 極推薦)
+#### ⚡ 三核心版 (`main` 分支 / GS² 預設 + MAME + Apple2GTS 可切換 / 極推薦)
 - 🚀 **預設 GS² 核心**：
   - 核心檔案僅 ~5MB wasm + ~3MB data，啟動快如閃電，資源佔用極低。
   - **14.3MHz / Ludicrous 自動超頻加速**：針對 *XT/GS* 自動啟用 GS² `Ludicrous`（自校準 N×14.3MHz，超越 14MHz / MAME 16MHz），並針對 GS/OS95、Grand Theft Apple、Pole Position、Ghosts'n Goblins GS、Galaga GS、Wolfenstein 3D、DOOM IIgs、SilkyGS、猴島小英雄 Remix、創世紀6 Remix、Alter Ego、Space Ace 系列、Dragon's Lair 系列等高需求作品，開機自動啟用 14.3MHz 高速運行。
@@ -46,12 +46,19 @@
   - **`.gs2pack` 多片待命與即時換片**：針對 *Test Drive II*（5 片）、*Cryllan Mission 2088*（4 片）、*Spirit of Excalibur*（3 片）、*保皇騎士 (Defender of the Crown)*（2 片）與 *The Immortal*（2 片）等多磁片換片遊戲，瀏覽器即時封裝 `.gs2pack` (ustar) 套件並將所有待命磁片置入 `disks/`；遊戲要求換片時按 **F4**（或點標題旁堆疊磁片圖示）再點兩下磁碟機（如 `S5 D1`）即可開啟待命清單換片（GS² `v1.1.2111` 核心已修復 S5 3.5" 軟碟動態換片偵測）。
   - **直接支援 WOZ / 2MG / PO**：原生磁碟映像掛載。
 - 🕹️ **可切換 MAME 核心**：
-  - 右上角點擊 MAME / GS² 圖標或帶入 `?core=mame` 即可切換。
+  - 右上角點擊 GS² / MAME / Apple2GTS 圖標，或帶入 `?core=mame` 即可切換。
   - **CFFA2 Slot 7 硬碟控制器與 8MB 記憶體**：升級 MAME 為 8MB RAM，並整合 CFFA2 虛擬硬碟控制器，支援 💽 S7/S5 自由切換與高速開機。
   - **存檔功能**：支援 F7 讀檔 / Shift + F7 存檔。
   - **MAME 選單**：按 TAB 鍵隨時調整鍵盤對應與機器設定。
   - **ZipGS 16MHz 加速與速度切換**：高需求遊戲自動預設 ZipGS 16MHz，並提供即時速度選單按鈕（1MHz / 2.8MHz / 8MHz / 16MHz）。
   - **純淨按需載入**：MAME 所需的 loader 與 BrowserFS 僅在切換至 MAME 時動態載入，完全不拖慢 GS² 預設體驗。
+- 🌐 **可切換 Apple2GTS 核心**：
+  - 右上角點擊 Apple2GTS 圖標，或帶入 `?core=gts`（別名 `?core=apple2gts`）即可切換。
+  - 以跨來源 iframe 直接呼叫 `https://apple2gts.com/`：自動傳入 `machine=iigs&boot=1`、磁碟槽位（`s7d1` / `s7d2` / `s5d1` / `s5d2`）、速度、ROM 與顯示參數。
+  - **速度與 ROM 自動對應**：高速遊戲自動使用 14.3MHz（*XT/GS* 使用 Ludicrous），一般遊戲使用 2.8MHz；需要 ROM 01 的遊戲（如 *Test Drive II*）自動帶入 `rom=rom01`。
+  - **即時速度選單**：頂部控制列提供與 MAME 相同的位置的下拉按鈕，可切換 `1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous`；選擇會依遊戲記住於 `localStorage`（`gts.speed.<gameId>`），並即時重新載入 Apple2GTS iframe。
+  - **磁碟槽位與換片**：一般遊戲以精簡 `appmode=embed` 只顯示畫面；多片換片遊戲保留 Apple2GTS 磁碟介面，可切換待命磁片。GS² 的 `s7d3` 三片配置會自動改掛 S7D1 + S5D1 + S5D2 三台磁碟機。
+  - **連線需求**：本頁為 COOP/COEP（GS² pthreads）跨來源隔離環境，內嵌 iframe 使用 `credentialless` 屬性（Chromium 為佳）；本機 `http://localhost` 開發時，磁碟會透過已部署的 HTTPS 代理載入，避免 mixed-content 阻擋。
 
 #### 🔊 舊版獨立 MAME 分支 (`mame0239` 分支)
 保留單一 MAME 核心的歷史分支。
@@ -246,7 +253,8 @@ a2gsemu-ia/
 │   ├── favicon.ico            # 網站圖示
 │   └── logo/                  # 標誌資源
 │       ├── iigs-40th.png      # 40 週年標誌
-│       └── emularity_color_small.png
+│       ├── emularity_color_small.png
+│       └── apple2ts.png       # Apple2TS 跑步小人核心圖示
 │
 ├── 📚 文檔
 │   ├── README.md              # 專案說明文檔 (中文版)
