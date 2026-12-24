@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 211 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 216 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (211 games with English/Chinese names)
+- **Game Database**: `games.js` (216 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -76,7 +76,7 @@ GS²'s `bazfast3` supports `.woz` directly. When the original WOZ is available, 
   - Run: `python tools/woz2po.py <in.woz> <out.po>` (Windows: pass the full temp path, since Python's `/tmp` maps to a nonexistent `C:\TMP`).
 - **4th & Inches** uses the original `"file": "00playable.woz"` entry from `origin/v0.284`; it is fetched through the proxy and mounted unchanged.
 - The previous `4th-and-inches.po` experiment was a bad conversion and has been removed from the repository.
-- **Local screenshots**: all 211 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
+- **Local screenshots**: all 216 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
 
 ### COOP/COEP (required for SharedArrayBuffer / pthreads)
 GS² is compiled with pthreads, which needs Cross-Origin Isolation. Both are set in `server.js` (applied to every response) and, for Cloudflare Pages, in the repo-root `_headers`:
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript); Triple-Kernel selector (GS² / MAME / Apple2GTS iframe) and per-core disk/URL adapters
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (211 games)
+- `games.js` - Game database (216 games)
 - `package.json` - Dependencies and scripts
 - `logo/apple2ts.png` - Apple2TS running-person kernel mark (copied from Apple2TS `public/logo512.png`)
 
@@ -289,7 +289,8 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 - `gs2/coi-serviceworker.js` - COI service worker (for hosts that can't set COOP/COEP)
 - `_headers` - Cloudflare Pages COOP/COEP headers (required for `SharedArrayBuffer`)
 - `00playable.woz` - Archive.org disk asset fetched at launch for 4th & Inches (its screenshot is now local under `screenshots/`)
-- `screenshots/` - Local screenshots for all 211 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
+- `screenshots/` - Local screenshots for all 216 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
+- `roms/SystemDisk.po` - 1,024,000-byte GS/OS `SystemDisk.po` extracted from Apple2TS `public/disks/SystemDisk.po.zip`; mounted at S7D1 for Colors By Deluxe.
 - `roms/GSOS601.zip` / `roms/SpaceAce2.po` - Space Ace 2 hard-disk images (slot 7); `GSOS601.zip` contains `GSOS601.po` and is unpacked in-browser because Cloudflare Pages limits individual files to 25 MiB.
 - `tools/download-screenshots.js` - Downloads every remote `games.js` screenshot into `screenshots/` and rewrites successful entries to local `/screenshots/...` paths (`--dry-run`, `--force`)
 - `tools/woz2po.py` - WOZ2 3.5" 800K → raw `.po` block-image converter (GCR decoder)
@@ -332,7 +333,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
   descCh: "400字中文描述",        // Chinese description
   file: "disk1.woz",             // Primary game file (name, full URL, or "zip.zip/inner.po")
   file2: "disk2.woz",            // Secondary game file (optional)
-  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 211 screenshots are under screenshots/)
+  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 216 screenshots are under screenshots/)
 }
 ```
 
@@ -539,7 +540,7 @@ const actualUncompressedSize = uncompressedSize || view.getUint32(offset + 24, t
 - **GS² needs Cross-Origin Isolation** (COOP/COEP) for `SharedArrayBuffer` (pthreads); without it the core won't run — set in `server.js` and `_headers`
 - **The "browser virtual FS" already exists** — `index.html` fetches the disk (including `.woz`) and `FS.writeFile`s the unchanged bytes into `/uploads/`, then mounts with `-ds…=`
 - **Canvas sizing for GS²**: the canvas must keep the IIgs `1288:928` (≈1.39) landscape ratio; forcing `width:100%` *and* `height:100%` in a tall wrapper makes GS² letterbox into a tiny band (and a missing definite width collapses it to `1x1` → black screen). Keep a definite width and derive height from the aspect ratio.
-- **archive.org download endpoints are flaky** (intermittent 502/503) and third-party image hosts can move or delete assets: for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/`. All 211 game screenshots are now local under `screenshots/`; refresh them with `node tools/download-screenshots.js`
+- **archive.org download endpoints are flaky** (intermittent 502/503) and third-party image hosts can move or delete assets: for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/`. All 216 game screenshots are now local under `screenshots/`; refresh them with `node tools/download-screenshots.js`
 - **Cross-origin iframes under COEP**: this app serves COOP `same-origin` + COEP `require-corp` for GS² SharedArrayBuffer. A normal `<iframe>` to `apple2gts.com` is rejected and displays Chrome's sad-page icon; the iframe must set `credentialless`, which asks the embedder to load it without credentials and is supported by Chromium. Also, disk URLs passed to the HTTPS apple2gts.com iframe must be HTTPS; `http://localhost` disk URLs are blocked as mixed content, so local http development routes disks through the deployed `https://a2gsemu-ia.pages.dev` proxy (`GTS_DISK_BASE`).
 - **Apple2GTS params**: title links accept `machine=iigs`, `boot=1`, `appmode=embed`, `speed=1.02mhz|2.8mhz|7.1mhz|14.3mhz|ludicrous`, `rom=rom01|rom03`, `monitormode=rgb`, plus one value per drive (`s7d1`/`s7d2`/`s5d1`/`s5d2`/`s6d1`/`s6d2`). Multiple disks on one drive use `{url1,url2,...}`; `appmode=embed` hides the drive UI, so swapper games must omit it.
 - **Windows + Python**: `/tmp` maps to a nonexistent `C:\TMP`; pass the real temp path (`%LOCALAPPDATA%\Temp`) when running `tools/woz2po.py`
@@ -881,6 +882,14 @@ unless a regression investigation specifically requires it.
   - **COEP compatibility**: the parent page sets COEP `require-corp` for GS² pthreads, which rejects a normal cross-origin iframe. `#gtsFrame` sets `credentialless` (and `allow="autoplay; fullscreen; clipboard-write; clipboard-read"`), which loaded and booted Apple2GTS in Chromium headless tests. This relies on Chromium's credentialless iframe support.
   - **Toolbar behavior**: GTS mute toggles reload the iframe with/without `sound=off`; fullscreen stretches `#gtsFrame` to `100vw/100vh`; clicks focus the iframe rather than the hidden HTML canvas; GS² F4 drawer hotkey is restricted to `currentCore === 'gs2'`; the `.gs2pack` drawer icon is hidden under GTS; per-core info-drawer tips/shortcut tables were added (`gtsTipsList`, `gtsBasic*`, `gtsMachine*`, `gtsControlsTitle`, `coreGts*Hint`, `loadingGts`, `gtsStartFailed`) and `updateInfoPanel()` now picks GS²/MAME/GTS text via a core profile object.
   - **Verification**: inline script parse check passed; headless Chrome + CDP on local server (`PORT=3010`, since another app occupied 3000) generated valid launch URLs for all 211 games (206 embed / 5 normal; 192×2.8MHz, 18×14.3MHz, 1×ludicrous; only `test_drive_ii` gets `rom=rom01`). Boot tests confirmed Alter Ego to its title screen, Aaargh! to its Arcade title screen from a bare Archive.org disk, and Out of This World to the GS/OS Finder with its volumes mounted over the remapped S7D1+S5D1+S5D2 layout; Test Drive II loaded its S5D1/S5D2 drives and standby playlist in the Apple2GTS drive interface. `?core=apple2gts` alias normalization, mute → `sound=off` reload, hidden scale control, the Apple2GTS speed dropdown (default button + 5 options, switching to `2.8mhz` updates the iframe URL and URL param), and the MAME 4-option list were also verified.
+
+- **v2.5 Addition: Defender, Elevator Redux, Aztec gS, Colors By Deluxe, and Iron Front (total: 216 entries)**:
+  - **Defender (2026)**: StewBC's native 65816 Apple IIgs port of Williams' 1980 arcade classic Defender (from his 2014 macOS homage), released 2026-12-24. Uses `defender.2mg` (10 MB bootable GS/OS hard disk that starts the game automatically), `diskSlots: ["s7d1"]`, `platform: "apple2gs"` (ROM 01), `speed: "14.3mhz"`, `poLarge: true`, screenshot `/screenshots/defender.png`. ROM 01 is required: booting the image with Apple2GTS's default ROM 03 produced GS/OS error `$0201 while loading the desk accessory Snooper.CDA`; passing `rom=rom01` (or GS² with `platform: "apple2gs"`) booted to the Hall of Fame screen. The 10 MB image is served through the GitHub release asset via `/proxy/url`.
+  - **Elevator Redux (2026)**: pmwasson's 65816 assembly remake of his 1991 Apple IIgs shareware game Elavators, released 2026-12-23. `file: "https://raw.githubusercontent.com/pmwasson/ElevatorRedux/main/disk/elevators.po"` (800K ProDOS 8 boot disk that starts `ELEVATOR.SYSTEM`), `diskSlots: ["s7d1"]`, screenshot `/screenshots/elevator_redux.png` from `images/screenshots/building1.png`.
+  - **Aztec gS (2026)**: 01craft's Apple IIgs Ensoniq-audio edition of the 1982 Apple II game Aztec, release `v1.0.0` 2026-12-13/14. `file: "https://github.com/01craft/aztec_ensoniq/releases/latest/download/aztec_ensoniq.po"` (5 MB bootable ProDOS 8 `.po`), `diskSlots: ["s7d1"]`, `poLarge: true`, screenshot `/screenshots/aztec_gs.png` is the 640×400 AZTEC gS title graphic (user-updated image; earlier Apple2GTS intro/title capture replaced).
+  - **Colors By Deluxe (2026)**: Brutal Deluxe's 15-minute Apple IIgs megademo by Antoine Vignau and Olivier Zardini, type `special`. Mounts `/roms/SystemDisk.po` at `s7d1` and `https://www.brutaldeluxe.fr/products/apple2gs/colorsbydeluxe/ColorsByDeluxe.zip/ColorsByDeluxe.po` at `s7d2`, `poLarge: true`. `SystemDisk.po` is the 1,024,000-byte image extracted from Apple2TS `public/disks/SystemDisk.po.zip` (added to `roms/`); `ColorsByDeluxe.po` has no ProDOS kernel and must be launched from the Finder in GS/OS (System 6.0.1+). Screenshot `/screenshots/colors_by_deluxe.png`.
+  - **Iron Front (2026)**: Walter Tengler's native 65816 Apple IIgs tower-defense game released 2026-12-02. `file: "https://www.whatisthe2gs.com/files/IronFront/2Image/IronFront.zip/IronFront.po"` (800K ProDOS boot disk; ZIP member `IronFront.po`), `diskSlots: ["s7d1"]`, screenshot `/screenshots/iron_front.png`. The `.zip/IronFront.po` path routes through `/proxy/zip` on GS²/Apple2GTS; `IRON.SYSTEM` can also be launched from GS/OS Finder.
+  - **Verification (new entries)**: `node --check games.js`, 216 games total, zero remote screenshot fields, all 216 screenshots exist on disk. GS² boot tests passed for Defender (Hall of Fame, ROM 01), Elevator Redux (title screen), Aztec gS (intro screen), Iron Front (title screen), and Colors By Deluxe (GS/OS desktop with SystemDisk.po and ColorsByDeluxe volumes mounted at S7D1/S7D2). Apple2GTS launch URLs for the five new entries generate the expected bays/speed/ROM settings (Defender gets `rom=rom01`; Colors By Deluxe uses `/roms/SystemDisk.po` and the ZIP-extracted `ColorsByDeluxe.po`); direct Apple2GTS boot/capture was verified for Defender (with `rom=rom01`) and Aztec gS.
 
 ---
 
