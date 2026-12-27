@@ -17,7 +17,7 @@
 ## ✨ 特色功能
 
 - ⚡ **三核心切換架構 Triple-Kernel (GS² + MAME + Apple2GTS)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 GS² / MAME / Apple2GTS 三個品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速），或直接呼叫 **Apple2GTS** 核心（`apple2gts.com` 的 TypeScript 原生 65816 模擬器，支援 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous 即時速度切換、ROM 01/03、Slot 5/7 磁碟與多片換片清單）。核心設定自動以 localStorage 與 URL 參數持久化！
-- 🧩 **依遊戲指定核心 (`requiredCore`)** - 個別遊戲可在 `games.js` 標記 `requiredCore`；《捍衛者 Defender (2026)》因 GS²/GSSquared 未實作 Apple ADB service request 鍵盤命令，會啟動後直接退回 GS/OS 桌面，已設定 `requiredCore: "mame"`，開啟時自動切換到 MAME 核心，即使 localStorage 或 URL 指定 GS² 也以 MAME 為準。
+- 🧩 **完整 ADB SRQ 支援與依遊戲指定核心 (`requiredCore`)** - GS²/GSSquared 核心已補上 Apple ADB `ENABLE/DISABLE SRQ ON DEVICE` 命令，解決《捍衛者 Defender (2026)》鍵盤接管失敗、啟動後閃退回 GS/OS 桌面的問題；Defender 條目設定 `requiredCore: "gs2"`，以 14.3MHz GS² 核心執行，優先於 localStorage 與 URL 的 mame/gts 設定。
 - 🎯 **216款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《GS/OS95 (Win95 桌面系統)》、《捍衛者 Defender (2026)》、《電梯重製版 Elevator Redux (2026)》、《阿茲特克 gS (2026)》、《色彩盛宴 By Deluxe (2026)》、《鋼鐵前線 Iron Front (2026)》等
 - 🖼️ **本機遊戲截圖** - 216 款遊戲截圖全部下載並託管於本地 `screenshots/`，點選遊戲立即顯示、不再因外部圖床改址或 404 破圖；可用 `node tools/download-screenshots.js` 批次下載缺少的遠端截圖並改寫 `games.js` 路徑
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
@@ -53,7 +53,7 @@
   - **MAME 選單**：按 TAB 鍵隨時調整鍵盤對應與機器設定。
   - **ZipGS 16MHz 加速與速度切換**：高需求遊戲自動預設 ZipGS 16MHz，並提供即時速度選單按鈕（1MHz / 2.8MHz / 8MHz / 16MHz）。
   - **純淨按需載入**：MAME 所需的 loader 與 BrowserFS 僅在切換至 MAME 時動態載入，完全不拖慢 GS² 預設體驗。
-  - **Defender 自動改用 MAME**：Defender 的鍵盤接管需要 ADB service request 命令；GS²/GSSquared 缺這部分，會直接退回 GS/OS 桌面，因此遊戲條目設定 `requiredCore: "mame"`，開啟時自動使用 MAME 核心。
+  - **Defender 使用已修補的 GS² 核心**：Defender 的鍵盤接管需要 ADB `ENABLE/DISABLE SRQ ON DEVICE` 命令；GSSquared 原本未實作，造成啟動後直接退回 GS/OS 桌面。現已補上並重建 GS² WASM，遊戲條目以 `requiredCore: "gs2"` 固定使用 14.3MHz GS² 核心。
 - 🌐 **可切換 Apple2GTS 核心**：
   - 右上角點擊 Apple2GTS 圖標，或帶入 `?core=gts`（別名 `?core=apple2gts`）即可切換。
   - 以跨來源 iframe 直接呼叫 `https://apple2gts.com/`：自動傳入 `machine=iigs&boot=1`、磁碟槽位（`s7d1` / `s7d2` / `s5d1` / `s5d2`）、速度、ROM 與顯示參數。

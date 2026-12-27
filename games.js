@@ -3218,7 +3218,7 @@ window.games = [
     "speed": "14.3mhz",
     "platform": "apple2gs",
     "poLarge": true,
-    "requiredCore": "mame"
+    "requiredCore": "gs2"
   },
   {
     "id": "https://github.com/pmwasson/ElevatorRedux",
