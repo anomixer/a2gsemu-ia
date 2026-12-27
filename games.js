@@ -3208,8 +3208,8 @@ window.games = [
     "name": "Defender",
     "year": "2026",
     "type": "game",
-    "desc": "Defender V1.0.0 (2026) is StewBC's native 65816 Apple IIgs port of Williams' 1980 arcade classic Defender and his own 2014 macOS homage. It features 320×200 Super Hi-Res graphics in 16 colours and Ensoniq sound effects, with the arcade's wave-defense action: shoot down alien attackers and blimps, rescue falling humans from landers, use smart bombs, hyperspace and high-score initials. The bootable 10 MB GS/OS hard-disk image boots into the Hall of Fame and starts the game automatically; it uses ROM 01 and 14.3MHz acceleration for 60fps. Controls: 1/2 chooses one- or two-player mode; A/Z climb/dive; O thrust; I reverse; Space fire; P smart bomb; Q hyperspace; Esc pauses; Esc twice quits.",
-    "descCh": "《捍衛者》(Defender V1.0.0) 是 StewBC 於 2026 年以純 65816 組合語言打造的 Apple IIgs 原生移植版：改編自 Williams 1980 年經典街機名作 Defender，也承襲作者自己 2014 年的 macOS 致敬作。採用 320×200、16 色 Super Hi-Res 畫面與 Ensoniq 音效，玩法包括抵禦一波波外星敵機與飛艇、營救從 lander 掉下的落難人類，並使用 smart bomb、hyperspace 與高分縮寫輸入。10 MB 可開機 GS/OS 硬碟映像採 ROM 01，開機直接進入 Hall of Fame 畫面並自動啟動遊戲；已設定 14.3MHz 加速以維持 60fps 流暢度。操作：`1`/`2` 單人或雙人；`A`/`Z` 上升/俯衝；`O` 推進；`I` 反轉；空白鍵射擊；`P` smart bomb；`Q` hyperspace；`Esc` 暫停、連按兩次退出。",
+    "desc": "Defender (2026) is StewBC's native 65816 Apple IIgs port of Williams' 1980 arcade classic Defender and his own 2014 macOS homage. It features 320×200 Super Hi-Res graphics in 16 colours and Ensoniq sound effects, with the arcade's wave-defense action: shoot down alien attackers and blimps, rescue falling humans from landers, use smart bombs, hyperspace and high-score initials. The bootable 10 MB GS/OS hard-disk image boots into the Hall of Fame and starts the game automatically; it uses ROM 01 and 14.3MHz acceleration for 60fps. Controls: 1/2 chooses one- or two-player mode; A/Z climb/dive; O thrust; I reverse; Space fire; P smart bomb; Q hyperspace; Esc pauses; Esc twice quits.",
+    "descCh": "《捍衛者》(Defender) 是 StewBC 於 2026 年以純 65816 組合語言打造的 Apple IIgs 原生移植版：改編自 Williams 1980 年經典街機名作 Defender，也承襲作者自己 2014 年的 macOS 致敬作。採用 320×200、16 色 Super Hi-Res 畫面與 Ensoniq 音效，玩法包括抵禦一波波外星敵機與飛艇、營救從 lander 掉下的落難人類，並使用 smart bomb、hyperspace 與高分縮寫輸入。10 MB 可開機 GS/OS 硬碟映像採 ROM 01，開機直接進入 Hall of Fame 畫面並自動啟動遊戲；已設定 14.3MHz 加速以維持 60fps 流暢度。操作：`1`/`2` 單人或雙人；`A`/`Z` 上升/俯衝；`O` 推進；`I` 反轉；空白鍵射擊；`P` smart bomb；`Q` hyperspace；`Esc` 暫停、連按兩次退出。",
     "developer": "StewBC",
     "publisher": "StewBC",
     "screenshot": "/screenshots/defender.png",
@@ -3217,7 +3217,8 @@ window.games = [
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz",
     "platform": "apple2gs",
-    "poLarge": true
+    "poLarge": true,
+    "requiredCore": "mame"
   },
   {
     "id": "https://github.com/pmwasson/ElevatorRedux",

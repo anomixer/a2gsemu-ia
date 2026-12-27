@@ -1310,17 +1310,24 @@
         </div>
 
         <script src="./jszip.min.js"></script>
+        <script src="./games.js?v=2.2"></script>
         <script>
             (function () {
                 const params = new URLSearchParams(window.location.search);
-                const core = params.get('core') || localStorage.getItem('emulatorCore') || 'gs2';
+                const gameId = params.get('game');
+                const game = gameId && Array.isArray(window.games)
+                    ? window.games.find(g => g.id === gameId)
+                    : null;
+                const required = game && ['gs2', 'mame', 'gts'].includes(game.requiredCore)
+                    ? game.requiredCore
+                    : null;
+                const core = required || params.get('core') || localStorage.getItem('emulatorCore') || 'gs2';
                 if (core === 'mame') {
                     document.write('<script src="./browserfs.min.js"><\/script>');
                     document.write('<script src="./loader.js"><\/script>');
                 }
             })();
         </script>
-        <script src="./games.js?v=2.2"></script>
 
         <script>
             let currentGame = null;
@@ -1350,12 +1357,23 @@
                 }
             }
 
-            // 核心設定初始化（優先順序：URL param > localStorage > 預設 'gs2'）
+            // 核心設定初始化（優先順序：遊戲指定 requiredCore > URL param > localStorage > 預設 'gs2'）
             const normalizeCoreValue = (value) => value === 'apple2gts' ? 'gts' : value;
             const validCores = ['gs2', 'mame', 'gts'];
+            const requiredCoreForGame = (game) => {
+                const required = game ? normalizeCoreValue(game.requiredCore) : undefined;
+                return validCores.includes(required) ? required : null;
+            };
+            const urlGameIdForCore = initialUrlParams.get('game');
+            const urlGameForCore = urlGameIdForCore && Array.isArray(window.games)
+                ? window.games.find(g => g.id === urlGameIdForCore)
+                : null;
+            const requiredUrlCore = requiredCoreForGame(urlGameForCore);
             let currentCore = 'gs2';
             const urlCore = normalizeCoreValue(initialUrlParams.get('core'));
-            if (validCores.includes(urlCore)) {
+            if (requiredUrlCore) {
+                currentCore = requiredUrlCore;
+            } else if (validCores.includes(urlCore)) {
                 currentCore = urlCore;
                 localStorage.setItem('emulatorCore', urlCore);
             } else {
@@ -2671,11 +2689,12 @@
                 gameScreenshot.style.cursor = 'pointer';
                 gameScreenshot.addEventListener('click', async () => {
                     if (!pendingStartGame) return;
+                    const targetCore = requiredCoreForGame(pendingStartGame) || currentCore;
                     const url = new URL(window.location.href);
                     url.searchParams.set('game', pendingStartGame.id);
                     url.searchParams.set('lang', currentLanguage);
-                    if (currentCore) url.searchParams.set('core', currentCore);
-                    applyCoreSpeedParam(url, pendingStartGame, currentCore);
+                    if (targetCore) url.searchParams.set('core', targetCore);
+                    applyCoreSpeedParam(url, pendingStartGame, targetCore);
                     window.location.href = url.toString(); // 同頁重載，確保乾淨環境
                 });
             }
@@ -2760,10 +2779,11 @@
                 }
                 renderGameTitle();
                 if (currentEmulator && currentGame === game) {
+                    const targetCore = requiredCoreForGame(game) || currentCore;
                     const url = new URL(window.location.href);
                     url.searchParams.set('game', game.id);
                     url.searchParams.set('lang', currentLanguage);
-                    if (currentCore) url.searchParams.set('core', currentCore);
+                    if (targetCore) url.searchParams.set('core', targetCore);
                     window.location.href = url.toString();
                 }
             }
@@ -3929,11 +3949,12 @@
                 // GS² / MAME 模式：一次一頁。在模擬器頁面點「不同」的遊戲 = 直接切換（整頁 reload）
                 const urlGameId = new URLSearchParams(window.location.search).get('game');
                 if (urlGameId && urlGameId !== game.id) {
+                    const targetCore = requiredCoreForGame(game) || currentCore;
                     const url = new URL(window.location.href);
                     url.searchParams.set('game', game.id);
                     url.searchParams.set('lang', currentLanguage);
-                    if (currentCore) url.searchParams.set('core', currentCore);
-                    applyCoreSpeedParam(url, game, currentCore);
+                    if (targetCore) url.searchParams.set('core', targetCore);
+                    applyCoreSpeedParam(url, game, targetCore);
                     window.location.href = url.toString();
                     return;
                 }
@@ -4267,10 +4288,11 @@
                     console.log('🔄 重置遊戲:', currentGame.name);
 
                     // 像點截圖一樣重新 refresh 網頁
+                    const targetCore = requiredCoreForGame(currentGame) || currentCore;
                     const url = new URL(window.location.href);
                     url.searchParams.set('game', currentGame.id);
                     url.searchParams.set('lang', currentLanguage);
-                    if (currentCore) url.searchParams.set('core', currentCore);
+                    if (targetCore) url.searchParams.set('core', targetCore);
                     window.location.href = url.toString(); // 同頁重載，確保乾淨環境
                 } else {
                     console.warn('⚠️ 沒有當前遊戲可以重置');
