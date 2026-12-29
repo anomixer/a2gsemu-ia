@@ -1789,7 +1789,7 @@ window.games = [
   {
     "id": "https://github.com/StewBC/Time-Pilot",
     "emu": "apple2gs",
-    "file": "https://github.com/StewBC/Time-Pilot/releases/latest/download/timepilot_gs_v1.6.po",
+    "file": "/roms/timepilot_gs_v1.6.po",
     "name": "Time Pilot GS",
     "year": "2024",
     "type": "game",
