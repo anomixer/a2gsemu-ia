@@ -3204,7 +3204,7 @@ window.games = [
   {
     "id": "https://github.com/StewBC/defender",
     "emu": "apple2gs",
-    "file": "https://github.com/StewBC/defender/releases/latest/download/defender800.2mg",
+    "file": "/roms/defender800.2mg",
     "name": "Defender",
     "year": "2026",
     "type": "game",
