@@ -2496,7 +2496,15 @@
 
             function fitCanvasToViewport() {
                 const canvas = document.getElementById('canvas');
-                if (!canvas || !iframeWrapper || !canvas.classList.contains('scale-fit')) return;
+                if (!canvas || !iframeWrapper) return;
+                if (!canvas.classList.contains('scale-fit')) {
+                    // Guard against SDL 3.4 CSS probe leaving a 1px x 1px inline style in Native 1x mode.
+                    if (parseFloat(canvas.style.width) <= 2 || parseFloat(canvas.style.height) <= 2) {
+                        canvas.style.width = '';
+                        canvas.style.height = '';
+                    }
+                    return;
+                }
                 const width = iframeWrapper.clientWidth;
                 const height = iframeWrapper.clientHeight;
                 if (width <= 0 || height <= 0) return;
@@ -3698,6 +3706,7 @@
                     currentEmulator = { game };
                     currentGame = game;
                     renderGameTitle();
+                    fitCanvasToViewport();
 
                     const s = document.createElement('script');
                     s.src = `${SERVER_URL}/gs2/GSSquared.js`;
