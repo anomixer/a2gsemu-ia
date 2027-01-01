@@ -85,7 +85,7 @@ if (ENVIRONMENT_IS_NODE) {
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\msys64\tmp\tmp8wsrnp8l.js
+// include: C:\msys64\tmp\tmp3p1k9kf9.js
 if (!Module["expectedDataFileDownloads"]) Module["expectedDataFileDownloads"] = 0;
 
 Module["expectedDataFileDownloads"]++;
@@ -231,431 +231,439 @@ Module["expectedDataFileDownloads"]++;
   }
   loadPackage({
     "files": [ {
-      "filename": "/resources/floppyimages/.assembled.stamp",
+      "filename": "/resources/LICENSE",
       "start": 0,
-      "end": 0
+      "end": 35823
+    }, {
+      "filename": "/resources/floppyimages/.assembled.stamp",
+      "start": 35823,
+      "end": 35823
     }, {
       "filename": "/resources/floppyimages/blank-35-prodos.woz",
-      "start": 0,
-      "end": 1328824
+      "start": 35823,
+      "end": 1364647
     }, {
       "filename": "/resources/floppyimages/blank-525-dos33.woz",
-      "start": 1328824,
-      "end": 1563505
+      "start": 1364647,
+      "end": 1599328
     }, {
       "filename": "/resources/floppyimages/blank-525-prodos.woz",
-      "start": 1563505,
-      "end": 1798186
+      "start": 1599328,
+      "end": 1834009
     }, {
       "filename": "/resources/floppyimages/blank-525-unformatted.woz",
-      "start": 1798186,
-      "end": 1799804
+      "start": 1834009,
+      "end": 1835627
     }, {
       "filename": "/resources/floppyimages/prodos-boot.bin",
-      "start": 1799804,
-      "end": 1800316
+      "start": 1835627,
+      "end": 1836139
     }, {
       "filename": "/resources/fonts/.assembled.stamp",
-      "start": 1800316,
-      "end": 1800316
+      "start": 1836139,
+      "end": 1836139
     }, {
       "filename": "/resources/fonts/OpenSans-Regular.ttf",
-      "start": 1800316,
-      "end": 2017676
+      "start": 1836139,
+      "end": 2053499
     }, {
       "filename": "/resources/fonts/OxygenMono-Regular.ttf",
-      "start": 2017676,
-      "end": 2086616
+      "start": 2053499,
+      "end": 2122439
     }, {
       "filename": "/resources/gs2-config.icns",
-      "start": 2086616,
-      "end": 2360619
+      "start": 2122439,
+      "end": 2396442
     }, {
       "filename": "/resources/gs2.icns",
-      "start": 2360619,
-      "end": 3407986
+      "start": 2396442,
+      "end": 3443809
     }, {
       "filename": "/resources/gs2/.assembled.stamp",
-      "start": 3407986,
-      "end": 3407986
+      "start": 3443809,
+      "end": 3443809
     }, {
       "filename": "/resources/gs2/DualMockingboard.gs2",
-      "start": 3407986,
-      "end": 3408351
+      "start": 3443809,
+      "end": 3444174
+    }, {
+      "filename": "/resources/gs2/DualPhasor.gs2",
+      "start": 3444174,
+      "end": 3444515
     }, {
       "filename": "/resources/gs2/IIPlus_ThunderClock.gs2",
-      "start": 3408351,
-      "end": 3408618
+      "start": 3444515,
+      "end": 3444782
     }, {
       "filename": "/resources/gs2/IIe_65816.gs2",
-      "start": 3408618,
-      "end": 3409037
+      "start": 3444782,
+      "end": 3445201
     }, {
       "filename": "/resources/gs2/IIe_AppleMouseIII.gs2",
-      "start": 3409037,
-      "end": 3409402
+      "start": 3445201,
+      "end": 3445566
     }, {
       "filename": "/resources/gs2/IIe_PAL.gs2",
-      "start": 3409402,
-      "end": 3409854
+      "start": 3445566,
+      "end": 3446018
     }, {
       "filename": "/resources/gs2/IIe_ThunderClock.gs2",
-      "start": 3409854,
-      "end": 3410134
+      "start": 3446018,
+      "end": 3446298
     }, {
       "filename": "/resources/gs2/IIgs_DiskII.gs2",
-      "start": 3410134,
-      "end": 3410304
+      "start": 3446298,
+      "end": 3446468
     }, {
       "filename": "/resources/img/.assembled.stamp",
-      "start": 3410304,
-      "end": 3410304
+      "start": 3446468,
+      "end": 3446468
     }, {
       "filename": "/resources/img/IBM_VGA_8x16.png",
-      "start": 3410304,
-      "end": 3412483
+      "start": 3446468,
+      "end": 3448647
     }, {
       "filename": "/resources/img/atlas.png",
-      "start": 3412483,
-      "end": 3665103
+      "start": 3448647,
+      "end": 3701267
     }, {
       "filename": "/resources/img/mimetype-gs2-128.png",
-      "start": 3665103,
-      "end": 3675867
+      "start": 3701267,
+      "end": 3712031
     }, {
       "filename": "/resources/img/mimetype-gs2-16.png",
-      "start": 3675867,
-      "end": 3676642
+      "start": 3712031,
+      "end": 3712806
     }, {
       "filename": "/resources/img/mimetype-gs2-256.png",
-      "start": 3676642,
-      "end": 3701862
+      "start": 3712806,
+      "end": 3738026
     }, {
       "filename": "/resources/img/mimetype-gs2-32.png",
-      "start": 3701862,
-      "end": 3703849
+      "start": 3738026,
+      "end": 3740013
     }, {
       "filename": "/resources/img/mimetype-gs2-48.png",
-      "start": 3703849,
-      "end": 3707144
+      "start": 3740013,
+      "end": 3743308
     }, {
       "filename": "/resources/roms/.assembled.stamp",
-      "start": 3707144,
-      "end": 3707144
+      "start": 3743308,
+      "end": 3743308
     }, {
       "filename": "/resources/roms/apple2/char.rom",
-      "start": 3707144,
-      "end": 3709192
+      "start": 3743308,
+      "end": 3745356
     }, {
       "filename": "/resources/roms/apple2/main.rom",
-      "start": 3709192,
-      "end": 3721480
+      "start": 3745356,
+      "end": 3757644
     }, {
       "filename": "/resources/roms/apple2_plus/char.rom",
-      "start": 3721480,
-      "end": 3723528
+      "start": 3757644,
+      "end": 3759692
     }, {
       "filename": "/resources/roms/apple2_plus/main.rom",
-      "start": 3723528,
-      "end": 3735816
+      "start": 3759692,
+      "end": 3771980
     }, {
       "filename": "/resources/roms/apple2e/char.rom",
-      "start": 3735816,
-      "end": 3739912
+      "start": 3771980,
+      "end": 3776076
     }, {
       "filename": "/resources/roms/apple2e/main.rom",
-      "start": 3739912,
-      "end": 3756296
+      "start": 3776076,
+      "end": 3792460
     }, {
       "filename": "/resources/roms/apple2e_enh/342-0265-A.bin",
-      "start": 3756296,
-      "end": 3760392
+      "start": 3792460,
+      "end": 3796556
     }, {
       "filename": "/resources/roms/apple2e_enh/342-0349-B.bin",
-      "start": 3760392,
-      "end": 3776776
+      "start": 3796556,
+      "end": 3812940
     }, {
       "filename": "/resources/roms/apple2e_enh/char.rom",
-      "start": 3776776,
-      "end": 3780872
+      "start": 3812940,
+      "end": 3817036
     }, {
       "filename": "/resources/roms/apple2e_enh/main.rom",
-      "start": 3780872,
-      "end": 3797256
+      "start": 3817036,
+      "end": 3833420
     }, {
       "filename": "/resources/roms/apple2gs/char.rom",
-      "start": 3797256,
-      "end": 3813640
+      "start": 3833420,
+      "end": 3849804
     }, {
       "filename": "/resources/roms/apple2gs/main.rom",
-      "start": 3813640,
-      "end": 3944712
+      "start": 3849804,
+      "end": 3980876
     }, {
       "filename": "/resources/roms/apple2gs_rom3/char.rom",
-      "start": 3944712,
-      "end": 3961096
+      "start": 3980876,
+      "end": 3997260
     }, {
       "filename": "/resources/roms/apple2gs_rom3/main.rom",
-      "start": 3961096,
-      "end": 4223240
+      "start": 3997260,
+      "end": 4259404
     }, {
       "filename": "/resources/roms/cards/applemouseiii/342-0270-C.bin",
-      "start": 4223240,
-      "end": 4225288
+      "start": 4259404,
+      "end": 4261452
     }, {
       "filename": "/resources/roms/cards/diskii/diskii_firmware.rom",
-      "start": 4225288,
-      "end": 4225544
+      "start": 4261452,
+      "end": 4261708
     }, {
       "filename": "/resources/roms/cards/keyglu/rom01-adb-341s0345.bin",
-      "start": 4225544,
-      "end": 4228616
+      "start": 4261708,
+      "end": 4264780
     }, {
       "filename": "/resources/roms/cards/keyglu/rom03-adb-341s0632-2.bin",
-      "start": 4228616,
-      "end": 4232712
+      "start": 4264780,
+      "end": 4268876
     }, {
       "filename": "/resources/roms/cards/memexp/memexp.rom",
-      "start": 4232712,
-      "end": 4236808
+      "start": 4268876,
+      "end": 4272972
     }, {
       "filename": "/resources/roms/cards/mouse/mouse.rom",
-      "start": 4236808,
-      "end": 4237064
+      "start": 4272972,
+      "end": 4273228
     }, {
       "filename": "/resources/roms/cards/parallel/parallel.rom",
-      "start": 4237064,
-      "end": 4237320
+      "start": 4273228,
+      "end": 4273484
     }, {
       "filename": "/resources/roms/cards/pdblock2/pdblock2.rom",
-      "start": 4237320,
-      "end": 4237576
+      "start": 4273484,
+      "end": 4273740
     }, {
       "filename": "/resources/roms/cards/pdblock3/pdblock3.rom",
-      "start": 4237576,
-      "end": 4239624
+      "start": 4273740,
+      "end": 4275788
     }, {
       "filename": "/resources/roms/cards/secondsight/font_ansi_8x16.bin",
-      "start": 4239624,
-      "end": 4243720
+      "start": 4275788,
+      "end": 4279884
     }, {
       "filename": "/resources/roms/cards/secondsight/font_ansi_8x8.bin",
-      "start": 4243720,
-      "end": 4245768
+      "start": 4279884,
+      "end": 4281932
     }, {
       "filename": "/resources/roms/cards/secondsight/font_apple_8x16.bin",
-      "start": 4245768,
-      "end": 4249864
+      "start": 4281932,
+      "end": 4286028
     }, {
       "filename": "/resources/roms/cards/ssc/341-0065-A.bin",
-      "start": 4249864,
-      "end": 4251912
+      "start": 4286028,
+      "end": 4288076
     }, {
       "filename": "/resources/roms/cards/tcp/tcp.rom",
-      "start": 4251912,
-      "end": 4253960
+      "start": 4288076,
+      "end": 4290124
     }, {
       "filename": "/resources/roms/cards/videx/videx-2.4.rom",
-      "start": 4253960,
-      "end": 4254984
+      "start": 4290124,
+      "end": 4291148
     }, {
       "filename": "/resources/roms/cards/videx/videx-apl.bin",
-      "start": 4254984,
-      "end": 4257032
+      "start": 4291148,
+      "end": 4293196
     }, {
       "filename": "/resources/roms/cards/videx/videx-epson.bin",
-      "start": 4257032,
-      "end": 4259080
+      "start": 4293196,
+      "end": 4295244
     }, {
       "filename": "/resources/roms/cards/videx/videx-french.bin",
-      "start": 4259080,
-      "end": 4261128
+      "start": 4295244,
+      "end": 4297292
     }, {
       "filename": "/resources/roms/cards/videx/videx-german.bin",
-      "start": 4261128,
-      "end": 4263176
+      "start": 4297292,
+      "end": 4299340
     }, {
       "filename": "/resources/roms/cards/videx/videx-inverse.bin",
-      "start": 4263176,
-      "end": 4265224
+      "start": 4299340,
+      "end": 4301388
     }, {
       "filename": "/resources/roms/cards/videx/videx-katakana.bin",
-      "start": 4265224,
-      "end": 4267272
+      "start": 4301388,
+      "end": 4303436
     }, {
       "filename": "/resources/roms/cards/videx/videx-lc.bin",
-      "start": 4267272,
-      "end": 4269320
+      "start": 4303436,
+      "end": 4305484
     }, {
       "filename": "/resources/roms/cards/videx/videx-normal.bin",
-      "start": 4269320,
-      "end": 4271368
+      "start": 4305484,
+      "end": 4307532
     }, {
       "filename": "/resources/roms/cards/videx/videx-spanish.bin",
-      "start": 4271368,
-      "end": 4273416
+      "start": 4307532,
+      "end": 4309580
     }, {
       "filename": "/resources/roms/cards/videx/videx-super.bin",
-      "start": 4273416,
-      "end": 4275464
+      "start": 4309580,
+      "end": 4311628
     }, {
       "filename": "/resources/roms/cards/videx/videx-symbol.bin",
-      "start": 4275464,
-      "end": 4277512
+      "start": 4311628,
+      "end": 4313676
     }, {
       "filename": "/resources/roms/cards/videx/videx-ultra.bin",
-      "start": 4277512,
-      "end": 4281608
+      "start": 4313676,
+      "end": 4317772
     }, {
       "filename": "/resources/roms/cards/videx/videx-unverified.bin",
-      "start": 4281608,
-      "end": 4285704
+      "start": 4317772,
+      "end": 4321868
     }, {
       "filename": "/resources/roms/cards/videx/videx-upper.bin",
-      "start": 4285704,
-      "end": 4287752
+      "start": 4321868,
+      "end": 4323916
     }, {
       "filename": "/resources/shaders/.assembled.stamp",
-      "start": 4287752,
-      "end": 4287752
+      "start": 4323916,
+      "end": 4323916
     }, {
       "filename": "/resources/shaders/crt.frag.dxil",
-      "start": 4287752,
-      "end": 4292420
+      "start": 4323916,
+      "end": 4328584
     }, {
       "filename": "/resources/shaders/crt.frag.hlsl",
-      "start": 4292420,
-      "end": 4294382
+      "start": 4328584,
+      "end": 4330546
     }, {
       "filename": "/resources/shaders/crt.frag.metal",
-      "start": 4294382,
-      "end": 4296058
+      "start": 4330546,
+      "end": 4332222
     }, {
       "filename": "/resources/shaders/crt.frag.metal.orig",
-      "start": 4296058,
-      "end": 4297320
+      "start": 4332222,
+      "end": 4333484
     }, {
       "filename": "/resources/shaders/crt.frag.spv",
-      "start": 4297320,
-      "end": 4299548
+      "start": 4333484,
+      "end": 4335712
     }, {
       "filename": "/resources/shaders/gscomposite.frag.dxil",
-      "start": 4299548,
-      "end": 4319096
+      "start": 4335712,
+      "end": 4355260
     }, {
       "filename": "/resources/shaders/gscomposite.frag.hlsl",
-      "start": 4319096,
-      "end": 4322310
+      "start": 4355260,
+      "end": 4358474
     }, {
       "filename": "/resources/shaders/gscomposite.frag.metal",
-      "start": 4322310,
-      "end": 4324421
+      "start": 4358474,
+      "end": 4360585
     }, {
       "filename": "/resources/shaders/gscomposite.frag.spv",
-      "start": 4324421,
-      "end": 4329377
+      "start": 4360585,
+      "end": 4365541
     }, {
       "filename": "/resources/shaders/gsrgb.frag.dxil",
-      "start": 4329377,
-      "end": 4334589
+      "start": 4365541,
+      "end": 4370753
     }, {
       "filename": "/resources/shaders/gsrgb.frag.hlsl",
-      "start": 4334589,
-      "end": 4336387
+      "start": 4370753,
+      "end": 4372551
     }, {
       "filename": "/resources/shaders/gsrgb.frag.metal",
-      "start": 4336387,
-      "end": 4337980
+      "start": 4372551,
+      "end": 4374144
     }, {
       "filename": "/resources/shaders/gsrgb.frag.spv",
-      "start": 4337980,
-      "end": 4341128
+      "start": 4374144,
+      "end": 4377292
     }, {
       "filename": "/resources/shaders/ntsc.frag.dxil",
-      "start": 4341128,
-      "end": 4348408
+      "start": 4377292,
+      "end": 4384572
     }, {
       "filename": "/resources/shaders/ntsc.frag.hlsl",
-      "start": 4348408,
-      "end": 4351918
+      "start": 4384572,
+      "end": 4388082
     }, {
       "filename": "/resources/shaders/ntsc.frag.metal",
-      "start": 4351918,
-      "end": 4359095
+      "start": 4388082,
+      "end": 4395259
     }, {
       "filename": "/resources/shaders/ntsc.frag.spv",
-      "start": 4359095,
-      "end": 4370463
+      "start": 4395259,
+      "end": 4406627
     }, {
       "filename": "/resources/shaders/voc.frag.dxil",
-      "start": 4370463,
-      "end": 4375051
+      "start": 4406627,
+      "end": 4411215
     }, {
       "filename": "/resources/shaders/voc.frag.hlsl",
-      "start": 4375051,
-      "end": 4376457
+      "start": 4411215,
+      "end": 4412621
     }, {
       "filename": "/resources/shaders/voc.frag.metal",
-      "start": 4376457,
-      "end": 4377660
+      "start": 4412621,
+      "end": 4413824
     }, {
       "filename": "/resources/shaders/voc.frag.spv",
-      "start": 4377660,
-      "end": 4379936
+      "start": 4413824,
+      "end": 4416100
     }, {
       "filename": "/resources/sounds/.assembled.stamp",
-      "start": 4379936,
-      "end": 4379936
+      "start": 4416100,
+      "end": 4416100
     }, {
       "filename": "/resources/sounds/shugart-close.wav",
-      "start": 4379936,
-      "end": 4418286
+      "start": 4416100,
+      "end": 4454450
     }, {
       "filename": "/resources/sounds/shugart-drive.wav",
-      "start": 4418286,
-      "end": 4573372
+      "start": 4454450,
+      "end": 4609536
     }, {
       "filename": "/resources/sounds/shugart-head.wav",
-      "start": 4573372,
-      "end": 4610058
+      "start": 4609536,
+      "end": 4646222
     }, {
       "filename": "/resources/sounds/shugart-open.wav",
-      "start": 4610058,
-      "end": 4654296
+      "start": 4646222,
+      "end": 4690460
     }, {
       "filename": "/resources/sounds/shugart-stop.wav",
-      "start": 4654296,
-      "end": 4663974
+      "start": 4690460,
+      "end": 4700138
     }, {
       "filename": "/resources/vdisk/BAZFAST.DRIVER",
-      "start": 4663974,
-      "end": 4667234
+      "start": 4700138,
+      "end": 4703398
     }, {
       "filename": "/resources/vdisk/drivers.hdv",
-      "start": 4667234,
-      "end": 5715810
+      "start": 4703398,
+      "end": 5751974
     } ],
-    "remote_package_size": 5715810
+    "remote_package_size": 5751974
   });
 })();
 
-// end include: C:\msys64\tmp\tmp8wsrnp8l.js
-// include: C:\msys64\tmp\tmpmhi78u6z.js
+// end include: C:\msys64\tmp\tmp3p1k9kf9.js
+// include: C:\msys64\tmp\tmpvt7r72ac.js
 // All the pre-js content up to here must remain later on, we need to run
 // it.
 if ((typeof ENVIRONMENT_IS_WASM_WORKER != "undefined" && ENVIRONMENT_IS_WASM_WORKER) || (typeof ENVIRONMENT_IS_PTHREAD != "undefined" && ENVIRONMENT_IS_PTHREAD) || (typeof ENVIRONMENT_IS_AUDIO_WORKLET != "undefined" && ENVIRONMENT_IS_AUDIO_WORKLET)) Module["preRun"] = [];
 
 var necessaryPreJSTasks = Module["preRun"].slice();
 
-// end include: C:\msys64\tmp\tmpmhi78u6z.js
-// include: C:\msys64\tmp\tmpdvz4lpm7.js
+// end include: C:\msys64\tmp\tmpvt7r72ac.js
+// include: C:\msys64\tmp\tmph3oqhia8.js
 if (!Module["preRun"]) throw "Module.preRun should exist because file support used it; did a pre-js delete it?";
 
 necessaryPreJSTasks.forEach(task => {
   if (Module["preRun"].indexOf(task) < 0) throw "All preRun tasks that exist before user pre-js code should remain after; did you replace Module or modify Module.preRun?";
 });
 
-// end include: C:\msys64\tmp\tmpdvz4lpm7.js
+// end include: C:\msys64\tmp\tmph3oqhia8.js
 var arguments_ = [];
 
 var thisProgram = "./this.program";
@@ -10302,12 +10310,12 @@ function checkIncomingModuleAPI() {
 }
 
 var ASM_CONSTS = {
-  612356: $0 => {
+  648900: $0 => {
     if (window.gssquaredSetStatus) {
       window.gssquaredSetStatus(UTF8ToString($0));
     }
   },
-  612440: () => {
+  648984: () => {
     var c = document.querySelector("#canvas");
     if (c) {
       c.style.aspectRatio = "1288 / 928";
@@ -10318,17 +10326,17 @@ var ASM_CONSTS = {
       var _forceReflow = c.offsetWidth;
     }
   },
-  612710: () => {
+  649254: () => {
     if (window.gssquaredConfirmQuit) {
       window.gssquaredConfirmQuit();
     }
   },
-  612782: () => {
+  649326: () => {
     if (window.gssquaredPrepareCanvasForRestart) {
       window.gssquaredPrepareCanvasForRestart();
     }
   },
-  612878: () => {
+  649422: () => {
     window.dispatchEvent(new Event("resize"));
     setTimeout(function() {
       window.dispatchEvent(new Event("resize"));
@@ -10340,15 +10348,15 @@ var ASM_CONSTS = {
       window.dispatchEvent(new Event("resize"));
     }, 200);
   },
-  613155: ($0, $1) => {
+  649699: ($0, $1) => {
     if (typeof window.__gs2OnPutDone === "function") {
       window.__gs2OnPutDone($0, UTF8ToString($1));
     }
   },
-  613257: () => {
+  649801: () => {
     window.dispatchEvent(new Event("resize"));
   },
-  613304: $0 => {
+  649848: $0 => {
     var want = $0 !== 0;
     window.gssquaredPointerLockPending = want;
     if (!want && document.pointerLockElement) {
@@ -10360,7 +10368,7 @@ var ASM_CONSTS = {
       } catch (e) {}
     }
   },
-  613663: () => {
+  650207: () => {
     if (typeof (Module["SDL3"]) === "undefined") {
       Module["SDL3"] = {};
     }
@@ -10376,7 +10384,7 @@ var ASM_CONSTS = {
       };
     }
   },
-  613977: $0 => {
+  650521: $0 => {
     var str = UTF8ToString($0) + "\n\n" + "Abort/Retry/Ignore/AlwaysIgnore? [ariA] :";
     var reply = window.prompt(str, "i");
     if (reply === null) {
@@ -10384,13 +10392,13 @@ var ASM_CONSTS = {
     }
     return reply.length === 1 ? reply.charCodeAt(0) : -1;
   },
-  614192: () => {
+  650736: () => {
     Module["SDL3"].dummy_audio = {};
     Module["SDL3"].dummy_audio.timers = [];
     Module["SDL3"].dummy_audio.timers[0] = undefined;
     Module["SDL3"].dummy_audio.timers[1] = undefined;
   },
-  614369: ($0, $1, $2, $3, $4) => {
+  650913: ($0, $1, $2, $3, $4) => {
     var a = Module["SDL3"].dummy_audio;
     if (a.timers[$0] !== undefined) {
       clearInterval(a.timers[$0]);
@@ -10399,14 +10407,14 @@ var ASM_CONSTS = {
       dynCall("vi", $3, [ $4 ]);
     }, ($1 / $2) * 1e3);
   },
-  614561: $0 => {
+  651105: $0 => {
     var a = Module["SDL3"].dummy_audio;
     if (a.timers[$0] !== undefined) {
       clearInterval(a.timers[$0]);
     }
     a.timers[$0] = undefined;
   },
-  614692: $0 => {
+  651236: $0 => {
     var parms = new URLSearchParams(window.location.search);
     for (const [key, value] of parms) {
       if (key.startsWith("SDL_")) {
@@ -10420,7 +10428,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  615033: () => {
+  651577: () => {
     if (typeof (AudioContext) !== "undefined") {
       return true;
     } else if (typeof (webkitAudioContext) !== "undefined") {
@@ -10428,13 +10436,13 @@ var ASM_CONSTS = {
     }
     return false;
   },
-  615180: () => {
+  651724: () => {
     if ((typeof (navigator.mediaDevices) !== "undefined") && (typeof (navigator.mediaDevices.getUserMedia) !== "undefined")) {
       return true;
     }
     return false;
   },
-  615334: () => {
+  651878: () => {
     var SDL3 = Module["SDL3"];
     if (typeof (SDL3.audio_playback) === "undefined") {
       SDL3.audio_playback = {};
@@ -10456,8 +10464,8 @@ var ASM_CONSTS = {
     }
     return (SDL3.audioContext !== undefined);
   },
-  615913: () => Module["SDL3"].audioContext.sampleRate,
-  615964: ($0, $1, $2, $3) => {
+  652457: () => Module["SDL3"].audioContext.sampleRate,
+  652508: ($0, $1, $2, $3) => {
     var SDL3 = Module["SDL3"];
     var have_microphone = function(stream) {
       if (SDL3.audio_recording.silenceTimer !== undefined) {
@@ -10494,7 +10502,7 @@ var ASM_CONSTS = {
       }).then(have_microphone).catch(no_microphone);
     }
   },
-  617655: ($0, $1, $2, $3) => {
+  654199: ($0, $1, $2, $3) => {
     var SDL3 = Module["SDL3"];
     SDL3.audio_playback.scriptProcessorNode = SDL3.audioContext["createScriptProcessor"]($1, 0, $0);
     SDL3.audio_playback.scriptProcessorNode["onaudioprocess"] = function(e) {
@@ -10526,7 +10534,7 @@ var ASM_CONSTS = {
       SDL3.audio_playback.silenceTimer = setInterval(silence_callback, ($1 / SDL3.audioContext.sampleRate) * 1e3);
     }
   },
-  618971: $0 => {
+  655515: $0 => {
     var SDL3 = Module["SDL3"];
     if ($0) {
       if (SDL3.audio_recording.silenceTimer !== undefined) {
@@ -10560,7 +10568,7 @@ var ASM_CONSTS = {
       SDL3.audioContext = undefined;
     }
   },
-  620127: ($0, $1) => {
+  656671: ($0, $1) => {
     var SDL3 = Module["SDL3"];
     var buf = SDL3.CPtrToHeap32Index($0);
     var numChannels = SDL3.audio_playback.currentPlaybackBuffer["numberOfChannels"];
@@ -10574,7 +10582,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  620660: ($0, $1) => {
+  657204: ($0, $1) => {
     var SDL3 = Module["SDL3"];
     var numChannels = SDL3.audio_recording.currentRecordingBuffer.numberOfChannels;
     for (var c = 0; c < numChannels; ++c) {
@@ -10593,14 +10601,14 @@ var ASM_CONSTS = {
       }
     }
   },
-  621287: $0 => {
+  657831: $0 => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad || !gamepad["vibrationActuator"] || !gamepad["vibrationActuator"]["effects"] || !gamepad["vibrationActuator"]["effects"]["includes"]("trigger-rumble")) {
       return false;
     }
     return true;
   },
-  621533: $0 => {
+  658077: $0 => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad) {
       return 0;
@@ -10616,7 +10624,7 @@ var ASM_CONSTS = {
     }
     return 0;
   },
-  621998: $0 => {
+  658542: $0 => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad) {
       return 0;
@@ -10632,14 +10640,14 @@ var ASM_CONSTS = {
     }
     return 0;
   },
-  622470: $0 => {
+  659014: $0 => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad) {
       return 0;
     }
     return gamepad["id"]["toLowerCase"]()["indexOf"]("xinput") >= 0;
   },
-  622613: () => {
+  659157: () => {
     const os = ([ "Android", "Linux", "iPhone", "Macintosh", "Windows" ]);
     const ua = navigator["userAgent"];
     for (let i = 0; i < os.length; i++) {
@@ -10649,7 +10657,7 @@ var ASM_CONSTS = {
     }
     return 0;
   },
-  622823: ($0, $1, $2) => {
+  659367: ($0, $1, $2) => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad) {
       stringToUTF8("\0", $1, $2);
@@ -10671,14 +10679,14 @@ var ASM_CONSTS = {
     }
     stringToUTF8(output.trim(), $1, $2);
   },
-  623501: $0 => {
+  660045: $0 => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad || !gamepad["vibrationActuator"]) {
       return false;
     }
     return true;
   },
-  623629: ($0, $1, $2, $3, $4) => {
+  660173: ($0, $1, $2, $3, $4) => {
     let gamepad = navigator["getGamepads"]()[$0];
     if (!gamepad) {
       return false;
@@ -10693,7 +10701,7 @@ var ASM_CONSTS = {
     });
     return true;
   },
-  623942: ($0, $1, $2, $3) => {
+  660486: ($0, $1, $2, $3) => {
     var w = $0;
     var h = $1;
     var pixels = $2;
@@ -10724,7 +10732,7 @@ var ASM_CONSTS = {
     SDL3.ctx.putImageData(SDL3.image, 0, 0);
     return true;
   },
-  624691: () => {
+  661235: () => {
     var SDL3 = Module["SDL3"];
     SDL3["mouse_x"] = 0;
     SDL3["mouse_y"] = 0;
@@ -10750,7 +10758,7 @@ var ASM_CONSTS = {
       }
     });
   },
-  625379: ($0, $1, $2, $3, $4) => {
+  661923: ($0, $1, $2, $3, $4) => {
     var w = $0;
     var h = $1;
     var hot_x = $2;
@@ -10771,20 +10779,20 @@ var ASM_CONSTS = {
     stringToUTF8(url, urlBuf, url.length + 1);
     return urlBuf;
   },
-  626037: $0 => {
+  662581: $0 => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = UTF8ToString($0);
     }
   },
-  626120: () => {
+  662664: () => {
     if (Module["canvas"]) {
       Module["canvas"].style["cursor"] = "none";
     }
   },
-  626189: () => Module["SDL3"]["mouse_x"],
-  626227: () => Module["SDL3"]["mouse_y"],
-  626265: $0 => Module["SDL3"]["mouse_buttons"][$0],
-  626313: $0 => {
+  662733: () => Module["SDL3"]["mouse_x"],
+  662771: () => Module["SDL3"]["mouse_y"],
+  662809: $0 => Module["SDL3"]["mouse_buttons"][$0],
+  662857: $0 => {
     var data = $0;
     if (document.sdlEventHandlerLockKeysCheck) {
       document.removeEventListener("keydown", document.sdlEventHandlerLockKeysCheck);
@@ -10796,10 +10804,10 @@ var ASM_CONSTS = {
     };
     document.addEventListener("keydown", document.sdlEventHandlerLockKeysCheck);
   },
-  626867: () => {
+  663411: () => {
     document.removeEventListener("keydown", document.sdlEventHandlerLockKeysCheck);
   },
-  626951: $0 => {
+  663495: $0 => {
     var target = document;
     if (target) {
       target.sdlEventHandlerMouseButtonUpGlobal = function(event) {
@@ -10813,7 +10821,7 @@ var ASM_CONSTS = {
       target.addEventListener("pointerup", target.sdlEventHandlerMouseButtonUpGlobal);
     }
   },
-  627312: $0 => {
+  663856: $0 => {
     var SDL3 = Module["SDL3"];
     if (SDL3.makePointerEventCStruct === undefined) {
       SDL3.makePointerEventCStruct = function(left, top, event) {
@@ -10851,7 +10859,7 @@ var ASM_CONSTS = {
       };
     }
   },
-  628304: $0 => {
+  664848: $0 => {
     var id = UTF8ToString($0);
     try {
       var canvas = document.querySelector(id);
@@ -10861,23 +10869,23 @@ var ASM_CONSTS = {
     } catch (e) {}
     return false;
   },
-  628470: () => document.hasFocus(),
-  628502: () => {
+  665014: () => document.hasFocus(),
+  665046: () => {
     var target = document;
     if (target) {
       target.removeEventListener("pointerup", target.sdlEventHandlerMouseButtonUpGlobal);
       target.sdlEventHandlerMouseButtonUpGlobal = undefined;
     }
   },
-  628684: () => document.body.clientWidth,
-  628722: () => document.body.clientHeight,
-  628761: () => window.innerWidth,
-  628791: () => window.innerHeight,
-  628822: () => window.outerWidth,
-  628852: () => window.outerHeight,
-  628883: () => window.pageXOffset,
-  628914: () => window.pageYOffset,
-  628945: ($0, $1) => {
+  665228: () => document.body.clientWidth,
+  665266: () => document.body.clientHeight,
+  665305: () => window.innerWidth,
+  665335: () => window.innerHeight,
+  665366: () => window.outerWidth,
+  665396: () => window.outerHeight,
+  665427: () => window.pageXOffset,
+  665458: () => window.pageYOffset,
+  665489: ($0, $1) => {
     var target = document.querySelector(UTF8ToString($1));
     if (target) {
       var SDL3 = Module["SDL3"];
@@ -10915,7 +10923,7 @@ var ASM_CONSTS = {
       target.addEventListener("pointerup", target.sdlEventHandlerPointerGeneric);
     }
   },
-  630333: ($0, $1, $2) => {
+  666877: ($0, $1, $2) => {
     var target = document.querySelector(UTF8ToString($1));
     if (target) {
       var data = $0;
@@ -10995,7 +11003,7 @@ var ASM_CONSTS = {
       target.addEventListener("dragleave", SDL3.eventHandlerDropDragend);
     }
   },
-  632700: $0 => {
+  669244: $0 => {
     var target = document.querySelector(UTF8ToString($0));
     if (target) {
       var SDL3 = Module["SDL3"];
@@ -11011,7 +11019,7 @@ var ASM_CONSTS = {
       SDL3.eventHandlerDropDragend = undefined;
     }
   },
-  633530: $0 => {
+  670074: $0 => {
     var target = document.querySelector(UTF8ToString($0));
     if (target) {
       target.removeEventListener("pointerenter", target.sdlEventHandlerPointerEnter);
@@ -11026,7 +11034,7 @@ var ASM_CONSTS = {
       target.sdlEventHandlerPointerGeneric = undefined;
     }
   },
-  634264: () => {
+  670808: () => {
     if (!window.matchMedia) {
       return -1;
     }
@@ -11038,7 +11046,7 @@ var ASM_CONSTS = {
     }
     return -1;
   },
-  634473: () => {
+  671017: () => {
     if (typeof (Module["SDL3"]) !== "undefined") {
       var SDL3 = Module["SDL3"];
       SDL3.themeChangedMatchMedia.removeEventListener("change", SDL3.eventHandlerThemeChanged);
@@ -11046,14 +11054,14 @@ var ASM_CONSTS = {
       SDL3.eventHandlerThemeChanged = undefined;
     }
   },
-  634726: () => window.innerWidth,
-  634756: () => window.innerHeight,
-  634787: $0 => {
+  671270: () => window.innerWidth,
+  671300: () => window.innerHeight,
+  671331: $0 => {
     Module["requestFullscreen"] = function(lockPointer, resizeCanvas) {
       _requestFullscreenThroughSDL($0);
     };
   },
-  634896: ($0, $1) => {
+  671440: ($0, $1) => {
     var ptr = Number($0);
     var len = Number($1);
     var pngData = (growMemViews(), HEAPU8).buffer instanceof ArrayBuffer ? (growMemViews(), 
@@ -11074,12 +11082,12 @@ var ASM_CONSTS = {
     }
     link.href = url;
   },
-  635439: () => {
+  671983: () => {
     Module["requestFullscreen"] = function(lockPointer, resizeCanvas) {};
   },
-  635513: () => window.innerWidth,
-  635543: () => window.innerHeight,
-  635574: $0 => {
+  672057: () => window.innerWidth,
+  672087: () => window.innerHeight,
+  672118: $0 => {
     var canvas = document.querySelector(UTF8ToString($0));
     canvas.SDL3_original_position = canvas.style.position;
     canvas.SDL3_original_top = canvas.style.top;
@@ -11100,7 +11108,7 @@ var ASM_CONSTS = {
     canvas.style.top = "0";
     canvas.style.left = "0";
   },
-  636272: () => {
+  672816: () => {
     var div = document.getElementById("SDL3_fill_document_background_elements");
     if (div) {
       if (div.SDL3_canvas_nextsib) {
@@ -11117,7 +11125,7 @@ var ASM_CONSTS = {
       div.remove();
     }
   },
-  636831: () => {
+  673375: () => {
     if (window.matchMedia) {
       var SDL3 = Module["SDL3"];
       SDL3.eventHandlerThemeChanged = function(event) {
@@ -11127,7 +11135,7 @@ var ASM_CONSTS = {
       SDL3.themeChangedMatchMedia.addEventListener("change", SDL3.eventHandlerThemeChanged);
     }
   },
-  637153: ($0, $1, $2, $3, $4) => {
+  673697: ($0, $1, $2, $3, $4) => {
     var title = UTF8ToString($0);
     var message = UTF8ToString($1);
     var background = UTF8ToString($2);
@@ -11147,7 +11155,7 @@ var ASM_CONSTS = {
     dialog.append(p);
     dialog.showModal();
   },
-  637694: ($0, $1, $2, $3, $4, $5, $6, $7) => {
+  674238: ($0, $1, $2, $3, $4, $5, $6, $7) => {
     var dialog_id = UTF8ToString($0);
     var text = UTF8ToString($1);
     var responseId = $2;
@@ -11188,7 +11196,7 @@ var ASM_CONSTS = {
     dialog.append(button);
     return true;
   },
-  638703: $0 => {
+  675247: $0 => {
     var dialog_id = UTF8ToString($0);
     var dialog = document.getElementById(dialog_id);
     if (!dialog) {
@@ -11196,7 +11204,7 @@ var ASM_CONSTS = {
     }
     return dialog.open;
   },
-  638841: $0 => {
+  675385: $0 => {
     var dialog_id = UTF8ToString($0);
     var dialog = document.getElementById(dialog_id);
     if (!dialog) {
@@ -11208,13 +11216,13 @@ var ASM_CONSTS = {
       return 0;
     }
   },
-  639023: ($0, $1) => {
+  675567: ($0, $1) => {
     alert(UTF8ToString($0) + "\n\n" + UTF8ToString($1));
   },
-  639080: $0 => {
+  675624: $0 => {
     window.open(UTF8ToString($0), "_blank");
   },
-  639120: () => {
+  675664: () => {
     if (window.__gs2FileGestureInstalled) return;
     window.__gs2FileGestureInstalled = true;
     var canvas = (typeof Module !== "undefined" && Module["canvas"]) || document.getElementById("canvas");
@@ -11227,7 +11235,7 @@ var ASM_CONSTS = {
       }
     }, false);
   },
-  639534: ($0, $1) => {
+  676078: ($0, $1) => {
     var accept = UTF8ToString($0);
     var generation = $1;
     try {
@@ -11295,7 +11303,7 @@ var ASM_CONSTS = {
       }
     }
   },
-  641112: ($0, $1, $2, $3) => {
+  677656: ($0, $1, $2, $3) => {
     var url = UTF8ToString($0);
     var path = UTF8ToString($1);
     var token = UTF8ToString($2);
@@ -11322,7 +11330,7 @@ var ASM_CONSTS = {
       ccall("gs2_web_put_done", null, [ "number", "number", "string" ], [ generation, 0, String(err) ]);
     });
   },
-  641788: $0 => {
+  678332: $0 => {
     var c = document.querySelector("#canvas");
     if (!c) {
       return;
@@ -11876,9 +11884,9 @@ function assignWasmImports() {
     /** @export */ invoke_iid,
     /** @export */ invoke_iif,
     /** @export */ invoke_iiff,
+    /** @export */ invoke_iiffff,
     /** @export */ invoke_iiffiii,
     /** @export */ invoke_iii,
-    /** @export */ invoke_iiif,
     /** @export */ invoke_iiifii,
     /** @export */ invoke_iiii,
     /** @export */ invoke_iiiiddddi,
@@ -12331,6 +12339,17 @@ function invoke_viff(index, a1, a2, a3) {
   }
 }
 
+function invoke_iiffff(index, a1, a2, a3, a4, a5) {
+  var sp = stackSave();
+  try {
+    return getWasmTableEntry(index)(a1, a2, a3, a4, a5);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
 function invoke_viiiiii(index, a1, a2, a3, a4, a5, a6) {
   var sp = stackSave();
   try {
@@ -12463,6 +12482,17 @@ function invoke_vifffffi(index, a1, a2, a3, a4, a5, a6, a7) {
   }
 }
 
+function invoke_vijiji(index, a1, a2, a3, a4, a5) {
+  var sp = stackSave();
+  try {
+    getWasmTableEntry(index)(a1, a2, a3, a4, a5);
+  } catch (e) {
+    stackRestore(sp);
+    if (!(e instanceof EmscriptenEH)) throw e;
+    _setThrew(1, 0);
+  }
+}
+
 function invoke_iiiiiji(index, a1, a2, a3, a4, a5, a6) {
   var sp = stackSave();
   try {
@@ -12475,17 +12505,6 @@ function invoke_iiiiiji(index, a1, a2, a3, a4, a5, a6) {
 }
 
 function invoke_iiij(index, a1, a2, a3) {
-  var sp = stackSave();
-  try {
-    return getWasmTableEntry(index)(a1, a2, a3);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_iiif(index, a1, a2, a3) {
   var sp = stackSave();
   try {
     return getWasmTableEntry(index)(a1, a2, a3);
@@ -12511,17 +12530,6 @@ function invoke_vij(index, a1, a2) {
   var sp = stackSave();
   try {
     getWasmTableEntry(index)(a1, a2);
-  } catch (e) {
-    stackRestore(sp);
-    if (!(e instanceof EmscriptenEH)) throw e;
-    _setThrew(1, 0);
-  }
-}
-
-function invoke_vijiji(index, a1, a2, a3, a4, a5) {
-  var sp = stackSave();
-  try {
-    getWasmTableEntry(index)(a1, a2, a3, a4, a5);
   } catch (e) {
     stackRestore(sp);
     if (!(e instanceof EmscriptenEH)) throw e;

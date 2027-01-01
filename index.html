@@ -1152,7 +1152,7 @@
         <h1><a href="#" id="homeTitleLink" style="color: #4CAF50; text-decoration: none;"><img src="favicon.ico" alt="Apple"
                     style="height: 24px; vertical-align: middle; margin-right: 8px;"> Apple
                 IIgs 線上模擬器 🎮</a></h1>
-        <p class="subtitle">共 <span id="totalCount">0</span> 款精選遊戲與軟體</p>
+        <p class="subtitle">共 <span id="totalCount">0</span> 款精選即玩遊戲與軟體</p>
     </div>
 
     <div class="main-container">
@@ -1403,7 +1403,7 @@
             const i18n = {
                 zh: {
                     title: 'Apple IIgs 線上模擬器 v2.5 三核心版 (Triple-Kernel) ⚡',
-                    subtitle: '共 {count} 款精選遊戲與軟體',
+                    subtitle: '共 {count} 款精選即玩遊戲與軟體',
                     searchPlaceholder: '🔍 搜尋遊戲...',
                     welcomeTitle: '歡迎使用 Apple IIgs 三核心模擬器',
                     welcomeText: '👈 請從左側選擇一款遊戲或軟體開始',
@@ -1597,7 +1597,7 @@
                 },
                 en: {
                     title: 'Apple IIgs Online Emulator v2.5 Triple-Kernel Edition ⚡',
-                    subtitle: '{count} Selected Games & Software',
+                    subtitle: '{count} Curated & Ready-to-Play Games & Software',
                     searchPlaceholder: '🔍 Search games...',
                     welcomeTitle: 'Welcome to Apple IIgs Triple-Kernel Emulator',
                     welcomeText: '👈 Please select a game or software from the left to start',
@@ -2901,11 +2901,11 @@
 
                 // 完整 URL (支援任何 HTTP/HTTPS URL)
                 if (filename && (filename.startsWith('http://') || filename.startsWith('https://'))) {
-                    if (filename.includes('.zip/')) {
-                        const zipIndex = filename.indexOf('.zip/');
-                        const zipUrl = filename.substring(0, zipIndex + 4);
-                        const innerFilename = filename.substring(zipIndex + 5);
-                        return `${SERVER_URL}/proxy/zip/${encodeURIComponent(zipUrl)}/${innerFilename}?t=${timestamp}`;
+                    const archiveMatch = /^(.*\.(?:zip|gs2pack))\/(.+)$/i.exec(filename);
+                    if (archiveMatch) {
+                        const archiveUrl = archiveMatch[1];
+                        const innerFilename = archiveMatch[2];
+                        return `${SERVER_URL}/proxy/zip/${encodeURIComponent(archiveUrl)}/${innerFilename}?t=${timestamp}`;
                     } else {
                         return `${SERVER_URL}/proxy/url/${encodeURIComponent(filename)}?t=${timestamp}`;
                     }
@@ -3196,8 +3196,65 @@
                 throw new Error(`下載失敗: ${name} (${lastErr && lastErr.message})`);
             };
 
-            // 通用 ZIP 內映像檔解壓縮
+            // 通用 ZIP / GS² Pack (.gs2pack, POSIX ustar) 內映像檔解壓縮
+            const extractUstarEntry = (bytes, entryName) => {
+                const decoder = new TextDecoder();
+                const readStr = (start, len) => {
+                    let end = start;
+                    const limit = start + len;
+                    while (end < limit && bytes[end] !== 0) end++;
+                    return decoder.decode(bytes.subarray(start, end)).trim();
+                };
+                const targetFull = decodeURIComponent(entryName).replace(/^\/+/, '').toLowerCase();
+                const targetBase = baseName(targetFull);
+                let offset = 0;
+                const diskCandidates = [];
+                while (offset + 512 <= bytes.length) {
+                    let allZero = true;
+                    for (let i = 0; i < 512; i++) {
+                        if (bytes[offset + i] !== 0) { allZero = false; break; }
+                    }
+                    if (allZero) break;
+                    const name = readStr(offset, 100);
+                    const prefix = readStr(offset + 345, 155);
+                    const fullName = prefix ? `${prefix}/${name}` : name;
+                    const sizeStr = readStr(offset + 124, 12);
+                    const size = parseInt(sizeStr, 8) || 0;
+                    const typeFlag = bytes[offset + 156];
+                    const dataStart = offset + 512;
+                    const dataEnd = dataStart + size;
+                    if (dataEnd > bytes.length) break;
+                    if (typeFlag === 0 || typeFlag === 48 /* '0' */) {
+                        const lowerFull = fullName.toLowerCase();
+                        const lowerBase = baseName(lowerFull);
+                        if (lowerFull === targetFull || lowerBase === targetBase) {
+                            return bytes.slice(dataStart, dataEnd);
+                        }
+                        if (/\.(?:2mg|po|woz|hdv|dsk)$/i.test(lowerBase)) {
+                            diskCandidates.push({ fullName, dataStart, dataEnd });
+                        }
+                    }
+                    offset = dataStart + Math.ceil(size / 512) * 512;
+                }
+                if (diskCandidates.length === 1) {
+                    const c = diskCandidates[0];
+                    console.log(`📦 .gs2pack 自動對應唯一磁碟映像: ${c.fullName}`);
+                    return bytes.slice(c.dataStart, c.dataEnd);
+                }
+                return null;
+            };
+
             const extractZipEntry = async (bytes, entryName, displayName) => {
+                // Support uncompressed POSIX ustar .gs2pack archives directly (e.g. arqyv.net titles)
+                const isUstar = bytes && bytes.length >= 263 &&
+                    String.fromCharCode(...bytes.subarray(257, 262)) === 'ustar';
+                if (isUstar) {
+                    showLoadStatus((t('extractingFile') || '📦 Extracting: {name}...').replace('{name}', displayName));
+                    const extracted = extractUstarEntry(bytes, entryName);
+                    if (!extracted) throw new Error(`.gs2pack 內找不到磁碟映像: ${entryName}`);
+                    console.log(`   ✅ 解包 ${displayName}: ${(extracted.length / 1048576).toFixed(2)} MB`);
+                    return extracted;
+                }
                 if (!window.JSZip) throw new Error(currentLanguage === 'zh' ? 'ZIP 解壓縮元件未載入' : 'ZIP extractor not loaded');
                 showLoadStatus((t('extractingFile') || '📦 Extracting: {name}...').replace('{name}', displayName));
                 const archive = await window.JSZip.loadAsync(bytes);
@@ -3302,7 +3359,7 @@
                     const pushDisk = (rawPath, label) => {
                         if (!rawPath) return;
                         const { path, hintName } = parseDiskPath(rawPath);
-                        const archiveMatch = typeof path === 'string' && /^(.*\.zip)\/(.+)$/i.exec(path);
+                        const archiveMatch = typeof path === 'string' && /^(.*\.(?:zip|gs2pack))\/(.+)$/i.exec(path);
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
                         disks.push({
                             label,
@@ -3521,7 +3578,7 @@
                     const pushDisk = (slot, drive, rawPath, standby = false) => {
                         if (!rawPath) return;
                         const { path, hintName } = parseDiskPath(rawPath);
-                        const archiveMatch = typeof path === 'string' && /^(.*\.zip)\/(.+)$/i.exec(path);
+                        const archiveMatch = typeof path === 'string' && /^(.*\.(?:zip|gs2pack))\/(.+)$/i.exec(path);
                         const sourcePath = archiveMatch ? archiveMatch[1] : path;
                         const name = hintName || (archiveMatch ? decodeURIComponent(baseName(archiveMatch[2])) : decodeURIComponent(baseName(path)));
                         disks.push({
@@ -4058,6 +4115,14 @@
             }
 
 
+            function normalizeSearchText(str) {
+                return String(str || '')
+                    .toLowerCase()
+                    .normalize('NFD')
+                    .replace(/[\u0300-\u036f]/g, '')
+                    .replace(/[^\p{L}\p{N}]+/gu, '');
+            }
+
             function renderGames(filter = '') {
                 gameList.innerHTML = '';
                 
@@ -4068,15 +4133,28 @@
                     // 沒有過濾條件時顯示所有遊戲
                     var filtered = games;
                 } else {
+                    const tokens = filter
+                        .trim()
+                        .split(/\s+/)
+                        .map(normalizeSearchText)
+                        .filter(Boolean);
                     const filterLower = filter.toLowerCase().trim();
                     var filtered = games.filter(g => {
-                        const nameMatch = String(g.name || '').toLowerCase().includes(filterLower);
-                        const nameChMatch = String(g.nameCh || '').toLowerCase().includes(filterLower);
-                        const descMatch = String(g.desc || '').toLowerCase().includes(filterLower);
-                        const yearMatch = String(g.year || '').includes(filter.trim());
-                        const developerMatch = String(g.developer || '').toLowerCase().includes(filterLower);
-
-                        return nameMatch || nameChMatch || descMatch || yearMatch || developerMatch;
+                        if (tokens.length === 0) {
+                            return String(g.name || '').toLowerCase().includes(filterLower) ||
+                                String(g.nameCh || '').toLowerCase().includes(filterLower);
+                        }
+                        const fields = [
+                            normalizeSearchText(g.name),
+                            normalizeSearchText(g.nameCh),
+                            normalizeSearchText(g.desc),
+                            normalizeSearchText(g.descCh),
+                            normalizeSearchText(g.year),
+                            normalizeSearchText(g.developer),
+                            normalizeSearchText(g.publisher),
+                            normalizeSearchText(g.id)
+                        ];
+                        return tokens.every(tok => fields.some(f => f.includes(tok)));
                     });
                 }
 

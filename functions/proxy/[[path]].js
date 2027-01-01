@@ -228,8 +228,78 @@ function getContentType(filename) {
     }
 }
 
+// 支援未壓縮 POSIX ustar (.gs2pack) 提取
+function extractFromUstar(arrayBuffer, filename) {
+    const bytes = new Uint8Array(arrayBuffer);
+    if (bytes.length < 263) return null;
+    const magic = String.fromCharCode(...bytes.subarray(257, 262));
+    if (magic !== 'ustar') return null;
+
+    const decoder = new TextDecoder();
+    const readStr = (start, len) => {
+        let end = start;
+        const limit = start + len;
+        while (end < limit && bytes[end] !== 0) end++;
+        return decoder.decode(bytes.subarray(start, end)).trim();
+    };
+    const base = (p) => (p || '').split(/[\\/]/).pop() || '';
+    const targetFull = filename.replace(/^\/+/, '').toLowerCase();
+    const targetBase = base(targetFull);
+
+    let offset = 0;
+    const diskCandidates = [];
+    while (offset + 512 <= bytes.length) {
+        let allZero = true;
+        for (let i = 0; i < 512; i++) {
+            if (bytes[offset + i] !== 0) { allZero = false; break; }
+        }
+        if (allZero) break;
+        const name = readStr(offset, 100);
+        const prefix = readStr(offset + 345, 155);
+        const fullName = prefix ? `${prefix}/${name}` : name;
+        const size = parseInt(readStr(offset + 124, 12), 8) || 0;
+        const typeFlag = bytes[offset + 156];
+        const dataStart = offset + 512;
+        const dataEnd = dataStart + size;
+        if (dataEnd > bytes.length) break;
+        if (typeFlag === 0 || typeFlag === 48) {
+            const lowerFull = fullName.toLowerCase();
+            const lowerBase = base(lowerFull);
+            if (lowerFull === targetFull || lowerBase === targetBase) {
+                return {
+                    success: true,
+                    buffer: arrayBuffer.slice(dataStart, dataEnd),
+                    entryName: fullName,
+                    compressionMethod: 0
+                };
+            }
+            if (/\.(?:2mg|po|woz|hdv|dsk)$/i.test(lowerBase)) {
+                diskCandidates.push({ fullName, dataStart, dataEnd });
+            }
+        }
+        offset = dataStart + Math.ceil(size / 512) * 512;
+    }
+    if (diskCandidates.length === 1) {
+        const c = diskCandidates[0];
+        return {
+            success: true,
+            buffer: arrayBuffer.slice(c.dataStart, c.dataEnd),
+            entryName: c.fullName,
+            compressionMethod: 0
+        };
+    }
+    return { success: false, error: `File '${filename}' not found in .gs2pack archive` };
+}
+
 // 改進的 ZIP 提取函數，支援更多壓縮格式
 async function extractFromZipImproved(zipBuffer, filename, reqId) {
+    const ustarResult = extractFromUstar(zipBuffer, filename);
+    if (ustarResult) {
+        if (ustarResult.success) {
+            console.log(`📦 TAR [${reqId}] 🎯 Extracted from .gs2pack: ${ustarResult.entryName}`);
+        }
+        return ustarResult;
+    }
     try {
         const view = new DataView(zipBuffer);
         

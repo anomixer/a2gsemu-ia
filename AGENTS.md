@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 216 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 220 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (216 games with English/Chinese names)
+- **Game Database**: `games.js` (220 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -76,7 +76,7 @@ GS²'s `bazfast3` supports `.woz` directly. When the original WOZ is available, 
   - Run: `python tools/woz2po.py <in.woz> <out.po>` (Windows: pass the full temp path, since Python's `/tmp` maps to a nonexistent `C:\TMP`).
 - **4th & Inches** uses the original `"file": "00playable.woz"` entry from `origin/v0.284`; it is fetched through the proxy and mounted unchanged.
 - The previous `4th-and-inches.po` experiment was a bad conversion and has been removed from the repository.
-- **Local screenshots**: all 216 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
+- **Local screenshots**: all 220 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
 
 ### COOP/COEP (required for SharedArrayBuffer / pthreads)
 GS² is compiled with pthreads, which needs Cross-Origin Isolation. Both are set in `server.js` (applied to every response) and, for Cloudflare Pages, in the repo-root `_headers`:
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript); Triple-Kernel selector (GS² / MAME / Apple2GTS iframe) and per-core disk/URL adapters
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (216 games)
+- `games.js` - Game database (220 games)
 - `package.json` - Dependencies and scripts
 - `logo/apple2ts.png` - Apple2TS running-person kernel mark (copied from Apple2TS `public/logo512.png`)
 
@@ -289,7 +289,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 - `gs2/coi-serviceworker.js` - COI service worker (for hosts that can't set COOP/COEP)
 - `_headers` - Cloudflare Pages COOP/COEP headers (required for `SharedArrayBuffer`)
 - `00playable.woz` - Archive.org disk asset fetched at launch for 4th & Inches (its screenshot is now local under `screenshots/`)
-- `screenshots/` - Local screenshots for all 216 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
+- `screenshots/` - Local screenshots for all 220 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
 - `roms/SystemDisk.po` - 1,024,000-byte GS/OS `SystemDisk.po` extracted from Apple2TS `public/disks/SystemDisk.po.zip`; mounted at S7D1 for Colors By Deluxe.
 - `roms/timepilot_gs_v1.6.po` - 1,638,400-byte Time Pilot GS disk copied from StewBC/Time-Pilot release `V1.91`; mounted at S7D1 for Time Pilot GS after GitHub release-asset downloads through `/proxy/url` intermittently returned HTTP 429.
 - `roms/defender800.2mg` - 819,264-byte Defender 800K 2MG disk copied from StewBC/defender release `V1.0.0`; mounted at S7D1 for Defender to avoid the same GitHub release-asset HTTP 429 path.
@@ -335,7 +335,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
   descCh: "400字中文描述",        // Chinese description
   file: "disk1.woz",             // Primary game file (name, full URL, or "zip.zip/inner.po")
   file2: "disk2.woz",            // Secondary game file (optional)
-  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 216 screenshots are under screenshots/)
+  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 220 screenshots are under screenshots/)
 }
 ```
 
@@ -542,7 +542,7 @@ const actualUncompressedSize = uncompressedSize || view.getUint32(offset + 24, t
 - **GS² needs Cross-Origin Isolation** (COOP/COEP) for `SharedArrayBuffer` (pthreads); without it the core won't run — set in `server.js` and `_headers`
 - **The "browser virtual FS" already exists** — `index.html` fetches the disk (including `.woz`) and `FS.writeFile`s the unchanged bytes into `/uploads/`, then mounts with `-ds…=`
 - **Canvas sizing for GS²**: the canvas must keep the IIgs `1288:928` (≈1.39) landscape ratio; forcing `width:100%` *and* `height:100%` in a tall wrapper makes GS² letterbox into a tiny band (and a missing definite width collapses it to `1x1` → black screen). Keep a definite width and derive height from the aspect ratio.
-- **archive.org download endpoints are flaky** (intermittent 502/503), GitHub release-asset downloads through `/proxy/url` can hit HTTP 429 rate limits, and third-party image hosts can move or delete assets: for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/` or `/proxy/url/`. All 216 game screenshots are now local under `screenshots/`; refresh them with `node tools/download-screenshots.js`
+- **archive.org download endpoints are flaky** (intermittent 502/503), GitHub release-asset downloads through `/proxy/url` can hit HTTP 429 rate limits, and third-party image hosts can move or delete assets: for critical assets (disks, screenshots) prefer a **local copy** in the repo served by `express.static('.')`, referenced by a leading-`/` path, rather than a bare filename routed through `/proxy/game/` or `/proxy/url/`. All 220 game screenshots are now local under `screenshots/`; refresh them with `node tools/download-screenshots.js`
 - **Cross-origin iframes under COEP**: this app serves COOP `same-origin` + COEP `require-corp` for GS² SharedArrayBuffer. A normal `<iframe>` to `apple2gts.com` is rejected and displays Chrome's sad-page icon; the iframe must set `credentialless`, which asks the embedder to load it without credentials and is supported by Chromium. Also, disk URLs passed to the HTTPS apple2gts.com iframe must be HTTPS; `http://localhost` disk URLs are blocked as mixed content, so local http development routes disks through the deployed `https://a2gsemu-ia.pages.dev` proxy (`GTS_DISK_BASE`).
 - **Apple2GTS params**: title links accept `machine=iigs`, `boot=1`, `appmode=embed`, `speed=1.02mhz|2.8mhz|7.1mhz|14.3mhz|ludicrous`, `rom=rom01|rom03`, `monitormode=rgb`, plus one value per drive (`s7d1`/`s7d2`/`s5d1`/`s5d2`/`s6d1`/`s6d2`). Multiple disks on one drive use `{url1,url2,...}`; `appmode=embed` hides the drive UI, so swapper games must omit it.
 - **Windows + Python**: `/tmp` maps to a nonexistent `C:\TMP`; pass the real temp path (`%LOCALAPPDATA%\Temp`) when running `tools/woz2po.py`
@@ -909,6 +909,15 @@ unless a regression investigation specifically requires it.
   - **Root cause**: `c:\dev\gssquared` previously passed `0x0` to `SDL_CreateWindow()` under `__EMSCRIPTEN__`. SDL 3.4 clamps `0x0` to `1x1` and, whenever `external_size` is false with `devicePixelRatio != 1.0` or resize races, `Emscripten_HandleResize` writes inline `style="width: 1px; height: 1px;"` onto `<canvas id="canvas">`—making the emulator play sound while showing only a 1px dot in the center.
   - **GS² Core Sync (`gs2/`)**: Copied the rebuilt WebAssembly artifacts (`GSSquared.js`, `GSSquared.wasm`, `GSSquared.data`) from `c:\dev\gssquared\build-web\` (`cd4fe5d8`, `src/videosystem.cpp` using initial window size `1288x928` + `51c85c4c` canvas sizing fix).
   - **`index.html` Guard**: Updated `fitCanvasToViewport()` to clear any stale `<= 2px` inline `width`/`height` when in Native 1x mode, and invoked `fitCanvasToViewport()` right before appending `gs2/GSSquared.js` so `#canvas` has valid CSS dimensions prior to `SDL_CreateWindow`.
+
+- **v2.9 Addition: 4 Late-2026 Releases & GS² `1.2.2319+0334cd84` Update (total: 220 entries)**:
+  - **GS² Core Sync (`gs2/`)**: Updated `GSSquared.{js,wasm,data}` from `c:\dev\gssquared\build-web\` to `1.2.2319+0334cd84` (`upstream/main` + `1.3/main`: AY-3-8913 timing/readback, SSI-263 fixes, Windows paste & Copy Text Screen, single-line input selection/clipboard).
+  - **Remote `.gs2pack` Support (`index.html`)**: Added `extractUstarEntry()` in `extractZipEntry()` and matched `.(zip|gs2pack)/` in `pushDisk()` so GS² and MAME can extract `.2mg` images directly from uncompressed POSIX ustar `.gs2pack` bundles served by `arqyv.net`.
+  - **4 New 2026 Titles in `games.js`** (with verified local screenshots under `screenshots/`):
+    - **Missile Command GS** (`missile_command_gs`, v0.9, `arqyv.net/titles/missile-command-gs.gs2pack/disks/MissileCommand.2mg`, `s7d1`, `platform: "apple2gs"`, `/screenshots/missile_command_gs.png`).
+    - **Pac-Man GS** (`pac_man_gs`, v1.0, `arqyv.net/titles/pac-man-gs.gs2pack/disks/PacMan.2mg`, `s7d1`, `platform: "apple2gs"`, `/screenshots/pac_man_gs.png`).
+    - **Track & Field II GS** (`track_and_field_ii_gs`, v0.4, `/roms/SystemDisk.2mg` `s7d1` + `dipaola.me/IIGS/files/Track2GS.zip/Track2GS-20261224-0821-ec821ca.2mg` `s7d2`, `speed: "14.3mhz"`, `/screenshots/track_and_field_ii_gs.png`).
+    - **Leisure Suit Larry 2 (Larry 2 GS)** (`larry_2_gs`, v0.8b10, `whatisthe2gs.com/files/Larry2GS/2Image/Larry2-20261227-1525-29036ca.2mg.zip/Larry2-20261227-1525-29036ca.2mg`, `s7d1`, `speed: "14.3mhz"`, `/screenshots/larry_2_gs.png`).
 
 ---
 

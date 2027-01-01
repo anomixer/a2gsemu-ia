@@ -200,27 +200,82 @@ app.get(['/proxy/zip/:zipUrl/:filename', '/proxy/zip/:zipUrl/*'], async (req, re
         }
 
         const zipBuffer = await response.buffer();
-        console.log(`📦 ZIP [${reqId}] ✅ Downloaded ZIP: ${(zipBuffer.length / 1024 / 1024).toFixed(2)} MB`);
+        console.log(`📦 ZIP [${reqId}] ✅ Downloaded archive: ${(zipBuffer.length / 1024 / 1024).toFixed(2)} MB`);
 
-        // 解析 ZIP 檔案
-        const zip = new AdmZip(zipBuffer);
-        const zipEntries = zip.getEntries();
-        
-        // 尋找目標檔案
-        const targetEntry = zipEntries.find(entry => {
-            const entryName = entry.entryName;
-            // 支援完整路徑匹配或檔名匹配
-            return entryName === filename || entryName.endsWith('/' + filename) || entryName.endsWith('\\' + filename);
-        });
+        let fileBuffer = null;
+        let resolvedEntryName = filename;
 
-        if (!targetEntry) {
-            console.error(`📦 ZIP [${reqId}] ❌ File not found in ZIP: ${filename}`);
-            console.log(`📦 ZIP [${reqId}] Available files:`, zipEntries.map(e => e.entryName));
-            return res.status(404).send(`File '${filename}' not found in ZIP archive`);
+        // 支援未壓縮 POSIX ustar (.gs2pack)
+        if (zipBuffer.length >= 263 && zipBuffer.subarray(257, 262).toString('ascii') === 'ustar') {
+            const readStr = (start, len) => {
+                let end = start;
+                const limit = start + len;
+                while (end < limit && zipBuffer[end] !== 0) end++;
+                return zipBuffer.subarray(start, end).toString('utf8').trim();
+            };
+            const targetFull = filename.replace(/^\/+/, '').toLowerCase();
+            const targetBase = path.basename(targetFull);
+            let offset = 0;
+            const diskCandidates = [];
+            while (offset + 512 <= zipBuffer.length) {
+                let allZero = true;
+                for (let i = 0; i < 512; i++) {
+                    if (zipBuffer[offset + i] !== 0) { allZero = false; break; }
+                }
+                if (allZero) break;
+                const name = readStr(offset, 100);
+                const prefix = readStr(offset + 345, 155);
+                const fullName = prefix ? `${prefix}/${name}` : name;
+                const size = parseInt(readStr(offset + 124, 12), 8) || 0;
+                const typeFlag = zipBuffer[offset + 156];
+                const dataStart = offset + 512;
+                const dataEnd = dataStart + size;
+                if (dataEnd > zipBuffer.length) break;
+                if (typeFlag === 0 || typeFlag === 48) {
+                    const lowerFull = fullName.toLowerCase();
+                    const lowerBase = path.basename(lowerFull);
+                    if (lowerFull === targetFull || lowerBase === targetBase) {
+                        fileBuffer = zipBuffer.subarray(dataStart, dataEnd);
+                        resolvedEntryName = fullName;
+                        break;
+                    }
+                    if (/\.(?:2mg|po|woz|hdv|dsk)$/i.test(lowerBase)) {
+                        diskCandidates.push({ fullName, dataStart, dataEnd });
+                    }
+                }
+                offset = dataStart + Math.ceil(size / 512) * 512;
+            }
+            if (!fileBuffer && diskCandidates.length === 1) {
+                const c = diskCandidates[0];
+                fileBuffer = zipBuffer.subarray(c.dataStart, c.dataEnd);
+                resolvedEntryName = c.fullName;
+            }
+            if (!fileBuffer) {
+                console.error(`📦 TAR [${reqId}] ❌ File not found in .gs2pack: ${filename}`);
+                return res.status(404).send(`File '${filename}' not found in .gs2pack archive`);
+            }
+        } else {
+            // 解析 ZIP 檔案
+            const zip = new AdmZip(zipBuffer);
+            const zipEntries = zip.getEntries();
+
+            // 尋找目標檔案
+            const targetEntry = zipEntries.find(entry => {
+                const entryName = entry.entryName;
+                // 支援完整路徑匹配或檔名匹配
+                return entryName === filename || entryName.endsWith('/' + filename) || entryName.endsWith('\\' + filename);
+            });
+
+            if (!targetEntry) {
+                console.error(`📦 ZIP [${reqId}] ❌ File not found in ZIP: ${filename}`);
+                console.log(`📦 ZIP [${reqId}] Available files:`, zipEntries.map(e => e.entryName));
+                return res.status(404).send(`File '${filename}' not found in ZIP archive`);
+            }
+
+            // 提取檔案內容
+            fileBuffer = zip.readFile(targetEntry);
+            resolvedEntryName = targetEntry.entryName;
         }
-
-        // 提取檔案內容
-        const fileBuffer = zip.readFile(targetEntry);
         const ms = Date.now() - t0;
         const mb = (fileBuffer.length / 1024 / 1024).toFixed(2);
         
@@ -254,7 +309,7 @@ app.get(['/proxy/zip/:zipUrl/:filename', '/proxy/zip/:zipUrl/*'], async (req, re
         res.set('Cache-Control', 'public, max-age=86400');
         res.set('X-Proxy-Request-Id', reqId);
         res.set('X-Zip-Source', zipUrl);
-        res.set('X-Zip-Entry', targetEntry.entryName);
+        res.set('X-Zip-Entry', resolvedEntryName);
 
         return res.send(fileBuffer);
 
