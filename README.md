@@ -18,8 +18,8 @@
 
 - ⚡ **三核心切換架構 Triple-Kernel (GS² + MAME + Apple2GTS)** - 預設採用輕巧極速的 **GS² (GSSquared)** 核心；右上角提供一鍵切換的 GS² / MAME / Apple2GTS 三個品牌圖標（選中為彩色發光，未選中為灰色），可自由切換為經典完整相容的 **MAME** 核心（支援 TAB 選單、F7 存檔讀檔與 ZipGS 16MHz 加速），或直接呼叫 **Apple2GTS** 核心（`apple2gts.com` 的 TypeScript 原生 65816 模擬器，支援 1.02MHz / 2.8MHz / 7.1MHz / 14.3MHz / Ludicrous 即時速度切換、ROM 01/03、Slot 5/7 磁碟與多片換片清單）。核心設定自動以 localStorage 與 URL 參數持久化！
 - 🧩 **完整 ADB SRQ 支援與依遊戲指定核心 (`requiredCore`)** - GS²/GSSquared 核心已補上 Apple ADB `ENABLE/DISABLE SRQ ON DEVICE` 命令，解決《捍衛者 Defender (2026)》鍵盤接管失敗、啟動後閃退回 GS/OS 桌面的問題；Defender 條目設定 `requiredCore: "gs2"`，以 14.3MHz GS² 核心執行，優先於 localStorage 與 URL 的 mame/gts 設定。
-- 🎯 **220款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《田徑大賽2 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《幻想空間2 GS (2026)》、《GS/OS95 (Win95 桌面系統)》、《捍衛者 Defender (2026)》、《電梯重製版 Elevator Redux (2026)》、《阿茲特克 gS (2026)》、《色彩盛宴 By Deluxe (2026)》、《鋼鐵前線 Iron Front (2026)》、《飛彈指揮官 GS (2026)》、《小精靈 GS (2026)》等
-- 🖼️ **本機遊戲截圖** - 220 款遊戲截圖全部下載並託管於本地 `screenshots/`，點選遊戲立即顯示、不再因外部圖床改址或 404 破圖；可用 `node tools/download-screenshots.js` 批次下載缺少的遠端截圖並改寫 `games.js` 路徑
+- 🎯 **224款精選遊戲** - 包含經典 RPG、動作、益智（新增 *Out of This World*、*The Immortal*、*Kaboom!*、*Bouncing Bluster II*、*Space Harrier FTA*、*保皇騎士 Defender of the Crown*、*Test Drive II*、*Déjà Vu*、*Cryllan Mission 2088*、*Spirit of Excalibur*），以及近年最新移植與自製作品《俠盜蘋果 (2026)》、《終極動員令 GS (2026)》、《方塊小鎮 (2026)》、《魔界村 GS (2026)》、《田徑大賽 GS (2026)》、《田徑大賽2 GS (2026)》、《閃回 Flashback (2026)》、《雙截龍2 (2026)》、《戰棋 (2026)》、《猴島小英雄 (2026 Remix)》、《創世紀6 (2026 Remix)》、《XT/GS (2026 PC XT 模擬器)》、《瘋狂大樓 / 扎克·麥克萊肯 (2026)》、《幻想空間2 GS (2026)》、《GS/OS95 (Win95 桌面系統)》、《捍衛者 Defender (2026)》、《電梯重製版 Elevator Redux (2026)》、《阿茲特克 gS (2026)》、《色彩盛宴 By Deluxe (2026)》、《鋼鐵前線 Iron Front (2026)》、《飛彈指揮官 GS (2026)》、《小精靈 GS (2026)》等
+- 🖼️ **本機遊戲截圖** - 224 款遊戲截圖全部下載並託管於本地 `screenshots/`，點選遊戲立即顯示、不再因外部圖床改址或 404 破圖；可用 `node tools/download-screenshots.js` 批次下載缺少的遠端截圖並改寫 `games.js` 路徑
 - 🔊 **完整音效支援** - 透過代理後端（Cloudflare Pages / 本地 server.js）完整輸出聲音
 - 📱 **響應式設計 & 雙側滑動抽屜** - 支援桌面和行動裝置；全新設計的左右側邊欄抽屜佈局，支援滑鼠拖曳調整寬度、桌面小螢幕（寬度 < 1200px）自動收合優化
 - 🔍 **畫面比例切換** - 右上方控制列新增「切到原生模式1x / 切到縮放適應」一鍵切換，支援設定記憶持久化與完美的 RWD 比例縮放
@@ -157,11 +157,11 @@ python -m http.server 8000
 - **模擬** - Pirates!、Balance of Power 等
 
 ### 📊 統計資訊
-- **總計**: 220款遊戲與軟體
+- **總計**: 224款遊戲與軟體
 - **年代**: 1986-2026年
 - **語言**: 單鍵切換的完整中英文雙語介面
 - **描述**: 每款遊戲都有詳細的400字介紹
-- **截圖**: 220款遊戲截圖全部託管於本地 `screenshots/`
+- **截圖**: 224款遊戲截圖全部託管於本地 `screenshots/`
 - **代理支援**: 44個完整 URL 已轉換為 `/proxy/url/` 格式，提升載入穩定性
 
 ---
@@ -222,7 +222,7 @@ a2gsemu-ia/
 ├── 📄 核心檔案
 │   ├── index.html              # 主應用程式 (完整功能)
 │   ├── server.js               # Node.js 後端伺服器 (代理服務)
-│   ├── games.js               # 遊戲資料庫 (220 款遊戲)
+│   ├── games.js               # 遊戲資料庫 (224 款遊戲)
 │   └── package.json           # 專案配置與依賴
 │
 ├── 🎮 GS² 核心 (`main` 分支)
@@ -241,7 +241,7 @@ a2gsemu-ia/
 │   ├── roms/GSOS601.zip       # 壓縮後的 ProDOS 硬碟映像（載入時解壓）
 │   ├── roms/SystemDisk.2mg    # ProDOS / GS/OS 系統開機磁碟
 │   ├── roms/SystemDisk.po     # 1 MB GS/OS SystemDisk.po（Colors By Deluxe 等雙磁碟遊戲用）
-│   └── screenshots/           # 本機託管全部 220 款遊戲截圖（tools/download-screenshots.js 批次更新）
+│   └── screenshots/           # 本機託管全部 224 款遊戲截圖（tools/download-screenshots.js 批次更新）
 │
 ├── 🛠️ 開發工具
 │   ├── tools/download-screenshots.js  # 下載遠端截圖到 screenshots/ 並改寫 games.js
@@ -294,7 +294,7 @@ a2gsemu-ia/
 #### 🎯 主要檔案
 - **`index.html`** - 主應用程式，搭配代理後端提供完整功能
 - **`server.js`** - Node.js 後端伺服器，提供 `/proxy/*` 代理服務和完整功能
-- **`games.js`** - 遊戲資料庫，包含 220 款遊戲的完整資訊
+- **`games.js`** - 遊戲資料庫，包含 224 款遊戲的完整資訊
 - **簡易版 (無後端)** - 位於獨立的 `OneHtmlFile` 分支，純靜態部署
 
 #### 🔧 技術檔案

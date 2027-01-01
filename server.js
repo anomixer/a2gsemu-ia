@@ -3,6 +3,7 @@ const cors = require('cors');
 const fetch = require('node-fetch');
 const compression = require('compression');
 const path = require('path');
+const fs = require('fs');
 const AdmZip = require('adm-zip');
 
 const app = express();

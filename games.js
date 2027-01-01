@@ -369,7 +369,7 @@ window.games = [
   {
     "id": "a2gs_Cogito_1992_Brutal_Deluxe_FW",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Cogito",
     "year": "1992",
@@ -385,7 +385,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/cogitoreturn.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/Cogito2.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Cogito Return",
@@ -401,7 +401,7 @@ window.games = [
   {
     "id": "wozaday_Columns_IIgs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Columns GS",
     "year": "1991",
     "type": "game",
@@ -534,7 +534,7 @@ window.games = [
   {
     "id": "a2gs_Dueltris_1992_DreamWorld_FW_a_non_boot",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "DuelTris",
     "year": "1992",
     "type": "game",
@@ -620,7 +620,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/thirdparties/fmp/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/thirdparties/fmp/bss_fmp_en.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Full Metal Planet",
@@ -679,7 +679,7 @@ window.games = [
   {
     "id": "a2gs_Cribbage_Gin_King_1990_The_Software_Toolworks",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Cribbage King / Gin King",
     "year": "1990",
     "type": "game",
@@ -982,7 +982,7 @@ window.games = [
   {
     "id": "wozaday_Mazer_II_IIgs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Mazer II",
     "year": "1992",
     "type": "game",
@@ -997,7 +997,7 @@ window.games = [
   {
     "id": "a2gs_Milestones_2000_1990_Franklin_Ken_FW",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://archive.org/download/a2gs_Milestones_2000_1990_Franklin_Ken_FW/Milestones_2000_1990_Franklin_Ken_FW.2mg",
     "name": "Milestones 2000",
     "year": "1990",
@@ -1056,7 +1056,7 @@ window.games = [
   {
     "id": "https://rmprod.itch.io/montezuma-reboot",
     "emu": "apple2gs",
-    "file": "/roms/MontezumaGS-V5-Bootable-800K.po",
+    "file": "/roms/MontezumaGS-V5-Bootable-800K.po.zip/MontezumaGS-V5-Bootable-800K.po",
     "diskSlots": ["s7d1"],
     "name": "Montezuma's Revenge GS",
     "year": "2026",
@@ -1391,7 +1391,7 @@ window.games = [
   {
     "id": "a2gs_Shadowgate_1988_Mindscape",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "Shadowgate_1988_Mindscape.2mg",
     "name": "Shadowgate",
     "year": "1988",
@@ -1435,7 +1435,7 @@ window.games = [
   {
     "id": "a2gs_Shufflepuck_Cafe_1990_Broderbund_non_boot_unreleased",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Shufflepuck Cafe",
     "year": "1990",
     "type": "game",
@@ -1465,7 +1465,7 @@ window.games = [
   {
     "id": "https://github.com/lscharen/silky-gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/lscharen/silky-gs/releases/latest/download/Classics.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "SilkyGS",
@@ -1511,7 +1511,7 @@ window.games = [
   {
     "id": "https://github.com/uraniumgun/sinistar-gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/uraniumgun/sinistar-gs/releases/latest/download/sinistargs.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Sinistar.gs",
@@ -1541,7 +1541,7 @@ window.games = [
   {
     "id": "a2gs_Solarian_1992_Coloreez_SW",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Solarian",
     "year": "1992",
     "type": "game",
@@ -1584,7 +1584,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/spaceace/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/spaceace/SpaceAceHD.zip/SpaceAce.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Space Ace (HD)",
@@ -1671,7 +1671,7 @@ window.games = [
   {
     "id": "wozaday_Tarot_IIgs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Tarot",
     "year": "1990",
     "type": "game",
@@ -1729,7 +1729,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/lecimetieredesocelots/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/lecimetieredesocelots/lecimetieredesocelots_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Ocelot Cemetery, The",
@@ -1789,7 +1789,7 @@ window.games = [
   {
     "id": "https://github.com/StewBC/Time-Pilot",
     "emu": "apple2gs",
-    "file": "/roms/timepilot_gs_v1.6.po",
+    "file": "/roms/timepilot_gs_v1.6.po.zip/timepilot_gs_v1.6.po",
     "name": "Time Pilot GS",
     "year": "2024",
     "type": "game",
@@ -1805,7 +1805,7 @@ window.games = [
   {
     "id": "a2gs_Tinies_The_1994_Brutal_Deluxe_FW",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "name": "Tinies, The",
     "year": "1994",
     "type": "game",
@@ -1954,7 +1954,7 @@ window.games = [
   {
     "id": "a2gs_Vindicators_1989_Tengen_Atari_Games_unreleased",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "Vindicators_1989_Tengen_Atari_Games_unreleased.2mg",
     "diskSlots": [
       "s7d1",
@@ -2182,7 +2182,7 @@ window.games = [
   {
     "id": "msdos_Space_Ace_II_-_Borfs_Revenge_1991",
     "emu": "apple2gs",
-    "hard1": "/roms/SystemDisk.2mg",
+    "hard1": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "hard2": "https://www.brutaldeluxe.fr/products/apple2gs/spaceace2/SpaceAce2HD.zip/SpaceAce2.po",
     "name": "Space Ace II: Borf's Revenge",
     "year": "1991 / 2022",
@@ -2197,7 +2197,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/affaireveracruz/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/affaireveracruz/AffaireVeraCruz_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Vera Cruz, The",
@@ -2213,7 +2213,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/affairesydney/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/affairesydney/AffaireSydney_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Sydney Affair, The",
@@ -2229,7 +2229,7 @@ window.games = [
   {
     "id": "https://brutaldeluxe.fr/products/apple2gs/affairesantafe/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://brutaldeluxe.fr/products/apple2gs/affairesantafe/AffaireSantaFe_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Santa Fe Case, The",
@@ -2245,7 +2245,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/anubis/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/anubis/LeSecretdAnubis_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Secret of Anubis, The",
@@ -2261,7 +2261,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/hexapucchu/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/hexapucchu/Hexapucchu_en.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Hexapucchu",
@@ -2293,7 +2293,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/labellezohra/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/labellezohra/labellezohra.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "La Belle Zohra (FR)",
@@ -2309,7 +2309,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/retourdrgenius/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/retourdrgenius/leretourdudrgenius_en.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Return of Dr. Genius, The",
@@ -2325,7 +2325,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/toutadisparu/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/toutadisparu/toutadisparu_fr.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Tout a disparu (FR)",
@@ -2341,7 +2341,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/appleiigskarate/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/appleiigskarate/AppleIIgsKarate.zip/AppleIIgsKarate.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Apple IIgs Karate",
@@ -2357,7 +2357,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/canalmeurtre/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/canalmeurtre/canalmeurtre.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Canal Meurtre",
@@ -2373,7 +2373,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair/DragonsLairHD.zip/DragonsLair.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Dragon's Lair",
@@ -2389,7 +2389,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair1/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair1/DragonsLair1HD.zip/DragonsLair1.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Dragon's Lair: Escape from Singe's Castle",
@@ -2405,7 +2405,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair2/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair2/DragonsLair2HD.zip/DragonsLair2.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Dragon's Lair II: Time Warp",
@@ -2421,7 +2421,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair3/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/dragonslair3/DragonsLair3HD.zip/DragonsLair3.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Dragon's Lair III: The Curse of Mordread",
@@ -2452,7 +2452,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv2/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv2/lpdv2%20master.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Passengers on the Wind II",
@@ -2468,7 +2468,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/lpdv/lpdv2021%20master.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Passengers on the Wind",
@@ -2484,7 +2484,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/billpalmer/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/billpalmer/Bill%20Palmer%20Master%20EN.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Bill Palmer",
@@ -2515,7 +2515,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/opale.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/OpaleVA.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Opale",
@@ -2531,7 +2531,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/blockade.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/Blockade.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Blockade",
@@ -2562,7 +2562,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/athanor/index.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/athanor/athanor_gb.po",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Athanor 1: l'éveil",
@@ -2578,7 +2578,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/utopia/index.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/utopia/utopia.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Utopia",
@@ -2594,7 +2594,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/futuria/index.html",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/futuria/futuria.2mg",
     "diskSlots": ["s7d1", "s7d2"],
     "name": "Futuria",
@@ -2641,7 +2641,7 @@ window.games = [
   {
     "id": "https://github.com/vavruska/GalagaGS",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/vavruska/GalagaGS/releases/download/V1.0/GalagaGS1.0.po",
     "name": "Galaga GS",
     "year": "2026",
@@ -2658,7 +2658,7 @@ window.games = [
   {
     "id": "https://github.com/dmalec/Wordle.GS",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/dmalec/Wordle.GS/releases/latest/download/WordleGS.2mg",
     "name": "WORDLE GS",
     "year": "2022",
@@ -2674,7 +2674,7 @@ window.games = [
   {
     "id": "https://github.com/peterhirschberg/GS.Adventure",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/peterhirschberg/GS.Adventure/releases/latest/download/GS.Adventure.po",
     "name": "GS.Adventure",
     "year": "2021",
@@ -2705,7 +2705,7 @@ window.games = [
   {
     "id": "https://github.com/peterhirschberg/GS.Pacman",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/peterhirschberg/GS.Pacman/releases/latest/download/GS.Pacman.2mg",
     "name": "Pac-Man",
     "year": "2021",
@@ -2782,7 +2782,7 @@ window.games = [
   {
     "id": "https://github.com/Micheledipaola/silky-gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://whatisthe2gs.com/files/GhostsGS/2Image/GhostsGS.zip/GhostsGS.2mg",
     "name": "Ghosts'n Goblins GS",
     "year": "2026",
@@ -2799,7 +2799,7 @@ window.games = [
   {
     "id": "https://github.com/Micheledipaola/SCUMM.GS",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://whatisthe2gs.com/files/SCUMMv2/2Image/SCUMM-IIGS.zip/SCUMM-IIGS.2mg",
     "name": "Maniac Mansion / Zak McKracken (SCUMM v2)",
     "year": "2026",
@@ -2846,7 +2846,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/orphee/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/orphee/orphee_fr.po",
     "name": "Orphée: voyage aux enfers",
     "year": "2026",
@@ -2862,7 +2862,7 @@ window.games = [
   {
     "id": "https://github.com/vavruska/Sokoban",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://github.com/vavruska/Sokoban/releases/latest/download/sokobanv10.po",
     "name": "Sokoban",
     "year": "2025",
@@ -2909,7 +2909,7 @@ window.games = [
   {
     "id": "out_of_this_world",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://whatisthe2gs.com/files/OutofthisWorld/2Image/Out_of_this_World.zip/Out%20of%20this%20World/Out%20of%20this%20World%20Dk1.2mg",
     "file3": "https://whatisthe2gs.com/files/OutofthisWorld/2Image/Out_of_this_World.zip/Out%20of%20this%20World/Out%20of%20this%20World%20Dk2.2mg",
     "name": "Out of This World",
@@ -2960,7 +2960,7 @@ window.games = [
   {
     "id": "bouncing_bluster_ii",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://whatisthe2gs.com/files/BouncingBlusterII/2Image/Bouncing_Bluster_II.zip/Bouncing%20Bluster%20II/Bouncing%20Bluster%20II%20English%20v2.0.3%20Dk%201.2mg",
     "file3": "https://whatisthe2gs.com/files/BouncingBlusterII/2Image/Bouncing_Bluster_II.zip/Bouncing%20Bluster%20II/Bouncing%20Bluster%20II%20English%20v2.0.3%20Dk%202.2mg",
     "name": "Bouncing Bluster II",
@@ -3035,7 +3035,7 @@ window.games = [
   {
     "id": "deja_vu_gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://whatisthe2gs.com/files/DejaVu/2Image/Deja_Vu.zip/Deja%20Vu/Deja%20Vu.2mg",
     "name": "Déjà Vu: A Nightmare Comes True",
     "year": "1988",
@@ -3138,7 +3138,7 @@ window.games = [
   {
     "id": "ultima_vi",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://ballmerpeak.org/ultima6/ultima6.po",
     "name": "Ultima VI: The False Prophet (Remix)",
     "year": "2026",
@@ -3171,7 +3171,7 @@ window.games = [
   {
     "id": "flashback",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://ericdonadieu.fr/flashback/download.php?f=jeu#FLASHBACK-FINAL.2mg",
     "name": "Flashback: The Quest for Identity",
     "year": "2026",
@@ -3187,7 +3187,7 @@ window.games = [
   {
     "id": "track_and_field_gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.dipaola.me/IIGS/files/TrackGS.zip/TrackGS-20261214-0947-f171828.2mg",
     "name": "Track & Field GS",
     "year": "2026",
@@ -3204,7 +3204,7 @@ window.games = [
   {
     "id": "https://github.com/StewBC/defender",
     "emu": "apple2gs",
-    "file": "/roms/defender800.2mg",
+    "file": "/roms/defender800.2mg.zip/defender800.2mg",
     "name": "Defender",
     "year": "2026",
     "type": "game",
@@ -3254,7 +3254,7 @@ window.games = [
   {
     "id": "https://www.brutaldeluxe.fr/products/apple2gs/colorsbydeluxe/",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.po",
+    "file": "/roms/SystemDisk.po.zip/SystemDisk.po",
     "file2": "https://www.brutaldeluxe.fr/products/apple2gs/colorsbydeluxe/ColorsByDeluxe.zip/ColorsByDeluxe.po",
     "name": "Colors By Deluxe",
     "year": "2026",
@@ -3318,7 +3318,7 @@ window.games = [
   {
     "id": "track_and_field_ii_gs",
     "emu": "apple2gs",
-    "file": "/roms/SystemDisk.2mg",
+    "file": "/roms/SystemDisk.2mg.zip/SystemDisk.2mg",
     "file2": "https://www.dipaola.me/IIGS/files/Track2GS.zip/Track2GS-20261224-0821-ec821ca.2mg",
     "name": "Track & Field II GS",
     "year": "2026",
@@ -3347,6 +3347,66 @@ window.games = [
     "nameCh": "幻想空間2 GS",
     "diskSlots": ["s7d1"],
     "speed": "14.3mhz"
+  },
+  {
+    "id": "abadia_apple2gs",
+    "emu": "apple2gs",
+    "file": "/roms/abadia_iigs_v1.20.po.zip/abadia_iigs_v1.20.po",
+    "name": "The Abbey of Crime (La Abadía del Crimen)",
+    "year": "2026",
+    "type": "game",
+    "desc": "La Abadía del Crimen (The Abbey of Crime) v1.20 is VnomiS's 2026 Apple IIgs port of Paco Menéndez and Juan Delcán's 1987 Opera Soft isometric mystery classic. Supports English and Spanish, four graphics modes (Medieval, Enhanced, Film, and Original), three speeds, weather, light, sound, and direct or classic controls. Self-boots on S7D1 (or S5D1); requires 1 MB fast RAM and a writable disk.",
+    "descCh": "《修道院疑案》(La Abadía del Crimen / The Abbey of Crime, v1.20) 是 VnomiS 於 2026 年移植至 Apple IIgs 的經典等距視角推理冒險名作（原作為 Opera Soft 1987 年作品）。內建英文與西班牙文雙語，提供四種畫面風格（Medieval、Enhanced、Film、Original）、三段速度與直接／經典操作切換；預設掛載於 `s7d1` 自開機（亦支援 `s5d1`，需 1 MB Fast RAM 且不可寫保護）。操作：方向鍵移動、空白鍵／Open Apple 放下物品、Option + 方向鍵移動阿德索、ESC / P 暫停選單。",
+    "developer": "VnomiS (Original: Paco Menéndez & Juan Delcán / Opera Soft)",
+    "publisher": "VnomiS",
+    "screenshot": "/screenshots/abadia-apple2gs.png",
+    "nameCh": "修道院疑案",
+    "diskSlots": ["s7d1"]
+  },
+  {
+    "id": "tenth_sun_gs",
+    "emu": "apple2gs",
+    "file": "/roms/tenthsun.po.zip/tenthsun.po",
+    "name": "Tenth Sun",
+    "year": "2026",
+    "type": "game",
+    "desc": "Tenth Sun by portwally (2026) is a brand-new side-scrolling shoot 'em up written in 65816 assembly for the Apple IIgs. Features ten distinct worlds, ten bosses, smooth 30 fps Super Hi-Res action, and Ensoniq sound. Self-booting 800K ProDOS image (S7D1); requires 2 MB RAM.",
+    "descCh": "《第十太陽》(Tenth Sun) 是 portwally 於 2026 年以原生 65816 組合語言打造的 Apple IIgs 橫向捲軸射擊遊戲！收錄 10 個風格迥異的世界與 10 場頭目戰，以流暢 30fps Super Hi-Res 畫面與 Ensoniq 音效呈現。採 800K 自開機 ProDOS 映像檔（`s7d1`），需 2 MB 記憶體。",
+    "developer": "portwally",
+    "publisher": "portwally",
+    "screenshot": "/screenshots/tenth-sun.png",
+    "nameCh": "第十太陽",
+    "diskSlots": ["s7d1"]
+  },
+  {
+    "id": "orbweaver_gs",
+    "emu": "apple2gs",
+    "file": "/roms/orbweaver.po.zip/orbweaver.po",
+    "name": "Orbweaver",
+    "year": "2026",
+    "type": "game",
+    "desc": "Orbweaver by portwally (2026) is a chain-of-orbs arcade puzzle game (Zuma-style) written from scratch in 65816 assembly for the Apple IIgs. Rotate the central spider across 256 angles to shoot and match three or more jewels before the chain reaches home. Runs at a smooth 60 fps in Super Hi-Res with Ensoniq music and sound effects.",
+    "descCh": "《織珠者》(Orbweaver) 是 portwally 於 2026 年以原生 65816 組合語言從零打造的 Apple IIgs 祖瑪式連珠消除街機益智遊戲！操作畫面中央的蜘蛛 256 角度旋轉射擊寶珠，湊滿 3 顆同色即可消除並觸發連鎖。以 60fps Super Hi-Res 超流暢運行，搭配 Ensoniq 原創配樂與音效。",
+    "developer": "portwally",
+    "publisher": "portwally",
+    "screenshot": "/screenshots/orbweaver.png",
+    "nameCh": "織珠者",
+    "diskSlots": ["s7d1"]
+  },
+  {
+    "id": "singularity_gs",
+    "emu": "apple2gs",
+    "file": "/roms/SINGULARITY_BOOTABLE.2mg.zip/SINGULARITY_BOOTABLE.2mg",
+    "name": "Singularity GS",
+    "year": "2026",
+    "type": "special",
+    "desc": "Singularity_GS (V2, Sept 2026) by rmprod is a high-end audiovisual demoscene production celebrating 40 years of the Apple IIgs at stock 2.8 MHz. Controls: Left/Right arrows for previous/next scene, 1–8 for direct chapter access, A to resume auto-play.",
+    "descCh": "《Singularity GS》(V2, 2026) 是 rmprod 為慶祝 Apple IIgs 誕生 40 週年打造的頂級視聽 Demoscene 作品，在原生 2.8 MHz 時脈下展現驚人特效！操作：`←` / `→` 切換上／下一個場景、`1`–`8` 直接跳轉章節、`A` 恢復自動播放。",
+    "developer": "rmprod",
+    "publisher": "rmprod",
+    "screenshot": "/screenshots/singularity-gs.png",
+    "nameCh": "奇點展示",
+    "diskSlots": ["s7d1"]
   }
 ];
 

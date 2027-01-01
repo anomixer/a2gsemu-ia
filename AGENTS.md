@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 220 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
+This is an Apple IIgs online emulator project that allows users to play classic Apple IIgs games directly in their web browser. The project has evolved through multiple iterations and now serves 224 carefully curated games with rich descriptions, modern web features, and full Cloudflare Pages deployment support.
 
 ## Architecture
 
 ### Frontend
 - **Main File**: `index.html` (renamed from `index_emularity_v8.html`)
-- **Game Database**: `games.js` (220 games with English/Chinese names)
+- **Game Database**: `games.js` (224 games with English/Chinese names)
 - **Emulator core**:
   - **`mame0239` branch**: Emularity framework with the MAME Apple IIgs core (`mameapple2gs.js.gz` / `mameapple2gs.wasm.gz`, ~66 MB).
   - **`main` branch (this branch)**: **GS² (GSSquared)** Apple IIgs core compiled to WebAssembly — `gs2/GSSquared.js` + `gs2/GSSquared.wasm` + `gs2/GSSquared.data` (~4.9 MB wasm + ~3 MB data, SIMD). Fast, native ProDOS/WOZ support, no BIOS mount needed (BIOS is baked into `GSSquared.data`). See the [GS² Engine](#gs2-gssquared-engine---main-branch) section for the full dev process.
@@ -76,7 +76,7 @@ GS²'s `bazfast3` supports `.woz` directly. When the original WOZ is available, 
   - Run: `python tools/woz2po.py <in.woz> <out.po>` (Windows: pass the full temp path, since Python's `/tmp` maps to a nonexistent `C:\TMP`).
 - **4th & Inches** uses the original `"file": "00playable.woz"` entry from `origin/v0.284`; it is fetched through the proxy and mounted unchanged.
 - The previous `4th-and-inches.po` experiment was a bad conversion and has been removed from the repository.
-- **Local screenshots**: all 220 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
+- **Local screenshots**: all 224 game screenshots are stored under `screenshots/` and referenced as `/screenshots/<name>.<ext>`. Do not add remote `screenshot` URLs back into `games.js`; run `node tools/download-screenshots.js` to download missing remote images and rewrite the fields to local paths. The screenshot loader in `index.html` has a local-path branch (`screenshot.startsWith('/')`) that serves from the repo root — the same convention `buildFileUrl` uses for disks.
 
 ### COOP/COEP (required for SharedArrayBuffer / pthreads)
 GS² is compiled with pthreads, which needs Cross-Origin Isolation. Both are set in `server.js` (applied to every response) and, for Cloudflare Pages, in the repo-root `_headers`:
@@ -280,7 +280,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 ### Core Application (repository root)
 - `index.html` - Main application (HTML + CSS + JavaScript); Triple-Kernel selector (GS² / MAME / Apple2GTS iframe) and per-core disk/URL adapters
 - `server.js` - Local backend proxy server
-- `games.js` - Game database (220 games)
+- `games.js` - Game database (224 games)
 - `package.json` - Dependencies and scripts
 - `logo/apple2ts.png` - Apple2TS running-person kernel mark (copied from Apple2TS `public/logo512.png`)
 
@@ -289,7 +289,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
 - `gs2/coi-serviceworker.js` - COI service worker (for hosts that can't set COOP/COEP)
 - `_headers` - Cloudflare Pages COOP/COEP headers (required for `SharedArrayBuffer`)
 - `00playable.woz` - Archive.org disk asset fetched at launch for 4th & Inches (its screenshot is now local under `screenshots/`)
-- `screenshots/` - Local screenshots for all 220 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
+- `screenshots/` - Local screenshots for all 224 games, referenced from `games.js` as `/screenshots/<name>.<ext>`
 - `roms/SystemDisk.po` - 1,024,000-byte GS/OS `SystemDisk.po` extracted from Apple2TS `public/disks/SystemDisk.po.zip`; mounted at S7D1 for Colors By Deluxe.
 - `roms/timepilot_gs_v1.6.po` - 1,638,400-byte Time Pilot GS disk copied from StewBC/Time-Pilot release `V1.91`; mounted at S7D1 for Time Pilot GS after GitHub release-asset downloads through `/proxy/url` intermittently returned HTTP 429.
 - `roms/defender800.2mg` - 819,264-byte Defender 800K 2MG disk copied from StewBC/defender release `V1.0.0`; mounted at S7D1 for Defender to avoid the same GitHub release-asset HTTP 429 path.
@@ -335,7 +335,7 @@ Verify in the console: `typeof SharedArrayBuffer !== 'undefined'` must be `true`
   descCh: "400字中文描述",        // Chinese description
   file: "disk1.woz",             // Primary game file (name, full URL, or "zip.zip/inner.po")
   file2: "disk2.woz",            // Secondary game file (optional)
-  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 220 screenshots are under screenshots/)
+  screenshot: "/screenshots/<id>.png",  // Local screenshot (all 224 screenshots are under screenshots/)
 }
 ```
 
@@ -918,6 +918,16 @@ unless a regression investigation specifically requires it.
     - **Pac-Man GS** (`pac_man_gs`, v1.0, `arqyv.net/titles/pac-man-gs.gs2pack/disks/PacMan.2mg`, `s7d1`, `platform: "apple2gs"`, `/screenshots/pac_man_gs.png`).
     - **Track & Field II GS** (`track_and_field_ii_gs`, v0.4, `/roms/SystemDisk.2mg` `s7d1` + `dipaola.me/IIGS/files/Track2GS.zip/Track2GS-20261224-0821-ec821ca.2mg` `s7d2`, `speed: "14.3mhz"`, `/screenshots/track_and_field_ii_gs.png`).
     - **Leisure Suit Larry 2 (Larry 2 GS)** (`larry_2_gs`, v0.8b10, `whatisthe2gs.com/files/Larry2GS/2Image/Larry2-20261227-1525-29036ca.2mg.zip/Larry2-20261227-1525-29036ca.2mg`, `s7d1`, `speed: "14.3mhz"`, `/screenshots/larry_2_gs.png`).
+
+- **v2.10 Addition: 4 itch.io Local Titles, `roms/*.zip` Compression, and `server.js` `fs` Fix (total: 224 entries)**:
+  - **itch.io Local Hosting Convention**: Because itch.io download URLs require CSRF/cookie negotiation and return 60-second signed Cloudflare R2 links, free itch.io Apple IIgs releases are localized directly under `roms/*.zip` and `screenshots/` (same reliability pattern as `defender800.2mg` and `timepilot_gs_v1.6.po`).
+  - **4 New Titles in `games.js`** (all mounted at `s7d1` with compressed local `.zip` images and verified screenshots):
+    - **The Abbey of Crime (La Abadía del Crimen)** (`abadia_apple2gs`, v1.20 by VnomiS, `/roms/abadia_iigs_v1.20.po.zip/abadia_iigs_v1.20.po`, `/screenshots/abadia-apple2gs.png`, `修道院疑案`).
+    - **Tenth Sun** (`tenth_sun_gs`, 2026 by portwally, `/roms/tenthsun.po.zip/tenthsun.po`, `/screenshots/tenth-sun.png`, `第十太陽`).
+    - **Orbweaver** (`orbweaver_gs`, 2026 by portwally, `/roms/orbweaver.po.zip/orbweaver.po`, `/screenshots/orbweaver.png`, `織珠者`).
+    - **Singularity GS** (`singularity_gs`, V2 2026 `special` by rmprod, `/roms/SINGULARITY_BOOTABLE.2mg.zip/SINGULARITY_BOOTABLE.2mg`, `/screenshots/singularity-gs.png`, `奇點展示`).
+  - **`roms/` ZIP Compression**: Compressed all 9 uncompressed disk images (`SystemDisk.2mg`, `SystemDisk.po`, `defender800.2mg`, `timepilot_gs_v1.6.po`, `MontezumaGS-V5-Bootable-800K.po`, and the 4 new titles) with `ZIP_DEFLATED` level 9 (8,396,992 → 3,733,886 bytes, **55.5% saved**) and updated all 66 `/roms/` references in `games.js` to `/roms/<name>.zip/<name>`. All three cores already handle local `.zip/<entry>` natively (GS²/MAME via `extractZipEntry()`, Apple2GTS via `<archive>::<member>`). Note: local `http://` runs point Apple2GTS's `GTS_DISK_BASE` to `https://a2gsemu-ia.pages.dev` to avoid HTTPS iframe mixed-content blocks, so newly added/renamed `roms/*.zip` files take effect on Apple2GTS after deployment.
+  - **`server.js` Fix**: Added missing `const fs = require('fs');` used by the local `/roms/` check in `/proxy/bios/:filename`.
 
 ---
 
